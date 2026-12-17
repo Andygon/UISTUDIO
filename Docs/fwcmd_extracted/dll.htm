@@ -1,0 +1,111 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<script type="text/javascript" src="helpman_topicinit.js"></script>
+
+   <title>DLL</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="DLL" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+</head>
+<body style="margin:0px 0px 0px 0px; background:#FFFFE1;">
+
+
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%; background:#D4D0C8;">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <p class="p_Heading1"><span class="f_Heading1">DLL</span></p>
+
+    </td>
+    <td style="text-align:right">
+     <span style="font-size:9pt">
+     <a href="introduction.htm">Top</a>&nbsp;
+     <a href="dialogs.htm">Previous</a>&nbsp;
+     <a href="dountil.htm">Next</a>
+     </span>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p><span class="f_Heading1">&nbsp;</span></p>
+<p><span style="font-weight: bold;">Defining a external DLL function to be called at RunTime&nbsp;&nbsp;&nbsp;&nbsp; </span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">DLL </span>[STATIC] FUNCTION <span style="font-weight: bold;">&lt;FuncName&gt;</span> ( ;[ <span style="font-weight: bold;">&lt;Param1&gt;</span> AS <span style="font-weight: bold;">&lt;Type1&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ <span style="font-weight: bold;">&lt;ParamN&gt;</span> AS <span style="font-weight: bold;">&lt;TypeN&gt;</span> ] ) ;</p>
+<p style="margin: 0px 0px 0px 94px;">AS <span style="font-weight: bold;">&lt;return&gt;</span> [PASCAL] [ FROM <span style="font-weight: bold;">&lt;SymName&gt;</span> ] LIB <span style="font-weight: bold;">&lt;DllName&gt;</span></p>
+<p style="margin: 0px 0px 0px 94px;"><span style="font-weight: bold;">&nbsp;</span></p>
+<p><span style="font-weight: bold;">To access a 32 bits DLL function</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">DLL32&nbsp; </span>[STATIC] FUNCTION <span style="font-weight: bold;">&lt;FuncName&gt;</span> ( ;[ <span style="font-weight: bold;">&lt;Param1&gt;</span> AS <span style="font-weight: bold;">&lt;Type1&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ <span style="font-weight: bold;">&lt;ParamN&gt;</span> AS <span style="font-weight: bold;">&lt;TypeN&gt;</span> ] ) ;</p>
+<p style="margin: 0px 0px 0px 94px;">AS <span style="font-weight: bold;">&lt;return&gt;</span> [PASCAL] [ FROM <span style="font-weight: bold;">&lt;SymName&gt;</span> ] LIB <span style="font-weight: bold;">&lt;DllName&gt;</span></p>
+<p style="margin: 0px 0px 0px 94px;"><span style="font-weight: bold;">&nbsp;</span></p>
+<p>FiveWin lets you declare an external DLL function to be called at RunTime by its own name! See DllCall.prg example.</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;FuncName&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The name of the DLL function. Remember Clipper only uses 10 characters maximum length.</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;Param1&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;</span>Name of a parameter.</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;Type&gt;,&lt;return&gt; &nbsp; &nbsp; &nbsp; &nbsp;</span>BYTE, CHAR</p>
+<p> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;WORD, BOOL, HANDLE, HWND, HDC</p>
+<p> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;LONG, STRING, LPSTR, PTR, DOUBLE</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;SymName&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The name of the DLL function to execute. By default the same DLL FUNCTION &lt;name&gt; is used.</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;DllName&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;</span>Name of the DLL.</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold; color: #000080;">CLAUSES</span></p>
+<p><span style="font-weight: bold; color: #000080;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #800000;">FROM &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>To specify a different DLL function name to access. Please review SOURCE\WINAPI\*.prg code samples.</p>
+<p><span style="font-weight: bold; color: #000080;">&nbsp;</span></p>
+<p>We recommend to develop a C language based connection functions when you are going to develop an intensively work with some DLLs. See &quot;using Windows API&quot;. Examples:</p>
+<p>&nbsp;</p>
+<p>Calling SndPlaySound() at <span style="font-weight: bold;">RunTime:</span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p><span style="font-family: 'Courier New'; color: #800000;">#include &quot;FiveWin.ch&quot;</span></p>
+<p><span style="font-family: 'Courier New'; color: #800000;">&nbsp;</span></p>
+<p><span style="font-family: 'Courier New'; color: #800000;">function Main()</span></p>
+<p><span style="font-family: 'Courier New'; color: #800000;"> &nbsp;&nbsp; SndPlaySound( &quot;tada.wav&quot;, 0 )</span></p>
+<p><span style="font-family: 'Courier New'; color: #800000;">return</span></p>
+<p><span style="font-family: 'Courier New'; color: #800000;">&nbsp;</span></p>
+<p><span style="font-family: 'Courier New'; color: #800000;">DLL FUNCTION SndPlaySound( cFile AS LPSTR, nType AS WORD );</span></p>
+<p style="margin: 0px 0px 0px 48px;"><span style="font-family: 'Courier New'; color: #800000;">AS BOOL PASCAL LIB &quot;MMSYSTEM.DLL&quot;</span></p>
+<p><span style="font-family: 'Courier New'; color: #800000;">&nbsp;</span></p>
+<p>Designing the same DLL connection using <span style="font-weight: bold;">C language</span>:</p>
+<p>&nbsp;</p>
+<p><span style="font-family: 'Courier New'; color: #800000;">#include &lt;WinTen.h&gt;</span></p>
+<p><span style="font-family: 'Courier New'; color: #800000;">#include &lt;Windows.h&gt;</span></p>
+<p><span style="font-family: 'Courier New'; color: #800000;">#include &lt;MMSystem.h&gt;</span></p>
+<p><span style="font-family: 'Courier New'; color: #800000;">#include &lt;ClipApi.h&gt;</span></p>
+<p><span style="font-family: 'Courier New'; color: #800000;">&nbsp;</span></p>
+<p><span style="font-family: 'Courier New'; color: #800000;">CLIPPER SNDPLAYSOU()&nbsp;&nbsp; // ND()</span></p>
+<p><span style="font-family: 'Courier New'; color: #800000;">{</span></p>
+<p><span style="font-family: 'Courier New'; color: #800000;"> &nbsp; _retl( sndPlaySound( _parc( 1 ), _parni( 2 ) ) );</span></p>
+<p><span style="font-family: 'Courier New'; color: #800000;">}</span></p>
+<p><span style="font-family: 'Courier New'; color: #800000;">&nbsp;</span></p>
+<p>In this situation it is necessary to use a specific LIB so the linker will know how the DLL connection must be done at RunTime. Example:</p>
+<p>&nbsp;</p>
+<p>TEST.DLL &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;// Is a commercial DLL we are going to use</p>
+<p>IMPDEF.EXE TEST.DEF TEST.DLL &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;// IMPDEF.EXE is a tool Microsoft and</p>
+<p> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;// Borland provides</p>
+<p>&nbsp;</p>
+<p>Now, edit TEST.DEF -which it is an ascii file- and rename the symbols with 10  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;characters or less with an underscore:</p>
+<p>&nbsp;</p>
+<p>LESS10&nbsp;&nbsp; ---&gt;&nbsp;&nbsp; _LESS10</p>
+<p>&nbsp;</p>
+<p>Then do:</p>
+<p>&nbsp;</p>
+<p>IMPLIB.EXE TEST.LIB TEST.DEF</p>
+<p>&nbsp;</p>
+<p>When linking use that .LIB !</p>
+<p>&nbsp;</p>
+<p>Review our \WinApi directory C -only registered users- source code to see a lot of examples of doing this.</p>
+<p>&nbsp;</p>
+<p><span style="font-style: italic; font-weight: bold; color: #ff0000;">Warning</span>: SndPlaySound() is already built inside FiveWin.lib. It has been used just in this example for learning purposes.</p>
+<p>&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

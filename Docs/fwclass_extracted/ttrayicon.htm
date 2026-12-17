@@ -1,0 +1,88 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<html>
+<head>
+   <title>TTrayIcon</title>
+   <meta name="generator" content="Help & Manual">
+   <meta name="keywords" content="TTrayIcon">
+</head>
+
+
+
+<body bgcolor="#FFFFE1">
+
+
+<table width="100%" border="0" cellspacing="0" cellpadding="2" bgcolor="#C0C0C0">
+  <tr>
+    <td align="left">
+      
+<span style="font-family:Courier New; font-size:12pt; color:#000000"><b>TTrayIcon</b><b>
+<br>
+</b></span>
+    </td>
+    <td align="right">
+     <font face="Arial" size="2">
+     <a href="ttrackbar.htm">Previous</a>&nbsp;
+     <a href="tacctable.htm">Top</a>&nbsp;
+     <a href="ttreeitem.htm">Next</a>
+     </font>
+    </td>
+  </tr>
+</table>
+<br>
+
+
+<span style="font-family:Courier New; font-size:10pt; color:#000000"><b>
+<br>
+Tray icon management
+<br>
+
+<br>
+</b><span style="font-family:Courier New; font-size:10pt; color:#0000FF"><b>DATA
+<br>
+
+<br>
+</b></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>oTray&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Tray object structure
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>oWnd&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Owner window object
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>oIcon&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Tray icon object
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>cCaption&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Tray icon tooltip
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>bLClicked&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Action to perform when left mouse clicking
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>bRClicked&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Action to perform when right mouse clicking
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>bMMoved&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Action to perform when mouse moving
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>bLDblClick&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Action to perform when left mouse double clicking
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>bLButtonUp&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Action to perform when left mouse releasing
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>bRButtonUp&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Action to perform when right mouse releasing
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#0000FF"><b>
+<br>
+METHODS
+<br>
+
+<br>
+</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>New&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Constructor from source code
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>End&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Destroys the tray icon
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Refresh&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Refreshes the tray icon
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SetIcon&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Sets a new tray icon and tooltip
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SetText&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Sets a new tray icon tooltip
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Command&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Command event handler
+<br>
+
+<br>
+</span></span></span>
+
+</body>
+</html>
+

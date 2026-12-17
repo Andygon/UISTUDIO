@@ -1,0 +1,353 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML//EN">
+<html>
+
+<head>
+	<meta name="generator" content="HelpNDoc Personal Edition 8.3.1.337">
+</head>
+
+<body>
+
+	<object type="text/site properties">
+		<param name="Font" value="Arial,8,0">
+		<param name="Window Styles" value="0x800025">
+	</object>
+    
+	<ul>
+
+	
+
+			<li> <object type="text/sitemap">
+				<param name="Name" value="Introduction">
+				
+					<param name="Local" value="Introduction.htm">
+				
+					<param name="ImageNumber" value="11">
+				
+			</object>
+
+	</li>
+
+			<li> <object type="text/sitemap">
+				<param name="Name" value="Building MySql application">
+				
+					<param name="Local" value="BuildingMySqlapplication.htm">
+				
+					<param name="ImageNumber" value="11">
+				
+			</object>
+
+	</li>
+
+			<li> <object type="text/sitemap">
+				<param name="Name" value="Connection Object">
+				
+					<param name="Local" value="ConnectionObject.htm">
+				
+			</object>
+
+	<ul>
+
+			<li> <object type="text/sitemap">
+				<param name="Name" value="Connecting to Server">
+				
+					<param name="Local" value="ConnectingtoServer.htm">
+				
+					<param name="ImageNumber" value="11">
+				
+			</object>
+
+	</li>
+
+			<li> <object type="text/sitemap">
+				<param name="Name" value="Connecting to an Embedded Server">
+				
+					<param name="Local" value="ConnectingtoanEmbeddedServer.htm">
+				
+					<param name="ImageNumber" value="11">
+				
+			</object>
+
+	</li>
+
+			<li> <object type="text/sitemap">
+				<param name="Name" value="DATAs">
+				
+					<param name="Local" value="DATAs.htm">
+				
+					<param name="ImageNumber" value="11">
+				
+			</object>
+
+	</li>
+
+			<li> <object type="text/sitemap">
+				<param name="Name" value="METHODs">
+				
+					<param name="Local" value="METHODs.htm">
+				
+			</object>
+
+	<ul>
+
+			<li> <object type="text/sitemap">
+				<param name="Name" value="LANGUAGE">
+				
+					<param name="Local" value="LANGUAGE.htm">
+				
+			</object>
+
+	<ul>
+
+			<li> <object type="text/sitemap">
+				<param name="Name" value="SetMsgLang( cLang )">
+				
+					<param name="Local" value="SetMsgLangcLang.htm">
+				
+					<param name="ImageNumber" value="11">
+				
+			</object>
+
+	</li>
+
+			<li> <object type="text/sitemap">
+				<param name="Name" value="GetLocale()">
+				
+					<param name="Local" value="GetLocale.htm">
+				
+					<param name="ImageNumber" value="11">
+				
+			</object>
+
+	</li>
+
+			<li> <object type="text/sitemap">
+				<param name="Name" value="SetLocale( cLang )">
+				
+					<param name="Local" value="SetLocalecLang.htm">
+				
+					<param name="ImageNumber" value="11">
+				
+			</object>
+
+	</li></ul></li>
+
+			<li> <object type="text/sitemap">
+				<param name="Name" value="SWITCHES and SETTINGS">
+				
+					<param name="Local" value="SWITCHESandSETTINGS.htm">
+				
+			</object>
+
+	<ul>
+
+			<li> <object type="text/sitemap">
+				<param name="Name" value="SetMultiStatement( lOnOf )">
+				
+					<param name="Local" value="SetMultiStatementlOnOf.htm">
+				
+					<param name="ImageNumber" value="11">
+				
+			</object>
+
+	</li>
+
+			<li> <object type="text/sitemap">
+				<param name="Name" value="SetAutoCommit( lOnOff)">
+				
+					<param name="Local" value="SetAutoCommitlOnOff.htm">
+				
+					<param name="ImageNumber" value="11">
+				
+			</object>
+
+	</li>
+
+			<li> <object type="text/sitemap">
+				<param name="Name" value="MYSQL_TinyIntAsLogical( lOnOff )">
+				
+					<param name="Local" value="MYSQL_TinyIntAsLogicallOnOff.htm">
+				
+					<param name="ImageNumber" value="11">
+				
+			</object>
+
+	</li>
+
+			<li> <object type="text/sitemap">
+				<param name="Name" value="MYSQL_MaxPadLimit( nNew )">
+				
+					<param name="Local" value="MYSQL_MaxPadLimitnNew.htm">
+				
+					<param name="ImageNumber" value="11">
+				
+			</object>
+
+	</li></ul></li></ul></li>
+
+			<li> <object type="text/sitemap">
+				<param name="Name" value="TABLE STRUCTURE MAINTENANCE">
+				
+					<param name="Local" value="TABLESTRUCTUREMAINTENANCE.htm">
+				
+					<param name="ImageNumber" value="11">
+				
+			</object>
+
+	</li></ul></li>
+
+			<li> <object type="text/sitemap">
+				<param name="Name" value="Rowset Object">
+				
+					<param name="Local" value="RowsetObject.htm">
+				
+			</object>
+
+	<ul>
+
+			<li> <object type="text/sitemap">
+				<param name="Name" value="Creating a RowSet">
+				
+					<param name="Local" value="CreatingaRowSet.htm">
+				
+					<param name="ImageNumber" value="11">
+				
+			</object>
+
+	</li>
+
+			<li> <object type="text/sitemap">
+				<param name="Name" value="Navigation methods and datas">
+				
+					<param name="Local" value="Navigationmethodsanddatas.htm">
+				
+					<param name="ImageNumber" value="11">
+				
+			</object>
+
+	</li>
+
+			<li> <object type="text/sitemap">
+				<param name="Name" value="Sorting and Searching">
+				
+					<param name="Local" value="SortingandSearching.htm">
+				
+					<param name="ImageNumber" value="11">
+				
+			</object>
+
+	</li>
+
+			<li> <object type="text/sitemap">
+				<param name="Name" value="Filtering RowSet">
+				
+					<param name="Local" value="FilteringRowSet.htm">
+				
+					<param name="ImageNumber" value="11">
+				
+			</object>
+
+	</li>
+
+			<li> <object type="text/sitemap">
+				<param name="Name" value="ReQuery(), Refresh() and ReSync()">
+				
+					<param name="Local" value="ReQueryRefreshandReSync.htm">
+				
+					<param name="ImageNumber" value="11">
+				
+			</object>
+
+	</li>
+
+			<li> <object type="text/sitemap">
+				<param name="Name" value="Transaction support">
+				
+					<param name="Local" value="Transactionsupport1.htm">
+				
+					<param name="ImageNumber" value="11">
+				
+			</object>
+
+	</li>
+
+			<li> <object type="text/sitemap">
+				<param name="Name" value="RowSet in Batchmode">
+				
+					<param name="Local" value="RowSetinBatchmode.htm">
+				
+					<param name="ImageNumber" value="11">
+				
+			</object>
+
+	</li>
+
+			<li> <object type="text/sitemap">
+				<param name="Name" value="Editing joined Tables">
+				
+					<param name="Local" value="EditingjoinedTables.htm">
+				
+			</object>
+
+	</li></ul></li>
+
+			<li> <object type="text/sitemap">
+				<param name="Name" value="Backup and Restore">
+				
+					<param name="Local" value="BackupandRestore.htm">
+				
+			</object>
+
+	<ul>
+
+			<li> <object type="text/sitemap">
+				<param name="Name" value="Backup">
+				
+					<param name="Local" value="Backup.htm">
+				
+					<param name="ImageNumber" value="11">
+				
+			</object>
+
+	</li>
+
+			<li> <object type="text/sitemap">
+				<param name="Name" value="Restore">
+				
+					<param name="Local" value="Restore.htm">
+				
+					<param name="ImageNumber" value="11">
+				
+			</object>
+
+	</li>
+
+			<li> <object type="text/sitemap">
+				<param name="Name" value="Silent Automatic Daily Backups">
+				
+					<param name="Local" value="SilentAutomaticDailyBackups.htm">
+				
+					<param name="ImageNumber" value="11">
+				
+			</object>
+
+	</li>
+
+			<li> <object type="text/sitemap">
+				<param name="Name" value="Encrypted Backup files">
+				
+					<param name="Local" value="EncryptedBackupfiles.htm">
+				
+					<param name="ImageNumber" value="11">
+				
+			</object>
+
+	</li></ul></li>
+	
+	</ul>
+    
+</body>
+
+</html>
+

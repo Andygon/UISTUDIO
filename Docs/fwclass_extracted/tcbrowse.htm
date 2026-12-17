@@ -1,0 +1,182 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<html>
+<head>
+   <title>TCBrowse</title>
+   <meta name="generator" content="Help & Manual">
+   <meta name="keywords" content="TCBrowse">
+</head>
+
+
+
+<body bgcolor="#FFFFE1">
+
+
+<table width="100%" border="0" cellspacing="0" cellpadding="2" bgcolor="#C0C0C0">
+  <tr>
+    <td align="left">
+      
+<span style="font-family:Courier New; font-size:12pt; color:#000000"><b>TCBrowse
+<br>
+</b></span>
+    </td>
+    <td align="right">
+     <font face="Arial" size="2">
+     <a href="tbuttonbmp.htm">Previous</a>&nbsp;
+     <a href="tacctable.htm">Top</a>&nbsp;
+     <a href="tccolumn.htm">Next</a>
+     </font>
+    </td>
+  </tr>
+</table>
+<br>
+
+
+<span style="font-family:Courier New; font-size:12pt; color:#000000"><b>
+<br>
+</b><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>Browse with colum objects
+<br>
+
+<br>
+Inherits from TWBrowse</b></span><span style="font-family:Courier New; font-size:12pt; color:#000000"><span style="font-family:Courier New; font-size:12pt; color:#010100">
+<br>
+</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>
+<br>
+</b><span style="font-family:Courier New; font-size:10pt; color:#0000FF"><b>DATA
+<br>
+
+<br>
+</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>aColumns&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Array of TcColumn objects&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>aArray&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Array of data when browsing an array&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lNoHScroll&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">If .t. No Horizontal scrollbar &nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lNoLiteBar&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">If .t. No lite bar&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lNoGrayBar&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">If .t. No gray bar&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lLogicDrop&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Use crazy logic dropbox&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nAdjColumn&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Column expand to flush table window right&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lRePaint&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Bypass paint if false&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nFreeze&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Freezes left most column&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>oDbf&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Database object&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>oCtx&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Context object&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lColDrag&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Drag column&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lLineDrag&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Drag line&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nDragCol&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Drag column number&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lAutoCtx&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">If .t. auto context&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>hBmpCursor&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Bitmap cursor for first column&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>bSeekChange&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Code block that is evaluated when the seek expression&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>cSeek&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">String to seek&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nColOrder&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Ordered column number&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nOClrForeHead&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Color for ordered columns foreground&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nOClrBackHead&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Color for ordered columns background&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>cOrderType&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Order type (C, N, D, L)&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>aImages&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Array with bitmap names&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>aBitmaps&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Array with bitmap handles&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#0000FF"><b>
+<br>
+METHODS
+<br>
+
+<br>
+</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>New&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Constructor from source code.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Redefine&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Constructor from resource&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>AddColumn&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Adds a column object to the browse&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>BeginPaint&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Automatically called when the control is to be painted&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Default&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Default initialization of the control&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Destroy&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Destroy the control&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>DrawHeaders&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Draws the header line of the browse&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>DrawLine&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Draws a given row of the browse&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>DrawSelect&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Draws the selected row of the browse&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>EndPaint&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Automatically called when ending painting&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Exchange(nCol1, nCol2)</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Switches two columns, refreshes the TCBrowse and set focus to it&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>GoDown&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Move the cursor one row down&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>GotFocus&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Gotfocus event handler&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>GoUp&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Move the cursor one row up&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Inspect&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Object inspector&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>KeyChar&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Keychar event handler&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>LButtonDown&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Left mouse click event handler&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>LButtonUp&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Left mouse release event handler&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>LDblClick&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Left mouse double click event handler&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lEditCol&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Activates the editing mode for the cell at the current row and at the given column&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>LoadFields&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Adds all the TcColumn objects&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>LostFocus&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Lostfocus event handler&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>MouseMove&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Mouse move event handler&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nAtCol&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Returns the browse column corresponding to a given horizontal pixel coordinate&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>PageDown&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Move the cursor one page down&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>PageUp&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Move the cursor one page up&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Paint&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Paints the control&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Report&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Prints a quick report of the data in the browse&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Reset&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Resets the browse to its starting cell&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>ResetSeek&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Resets Seek&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>ResetBarPos&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Resets the bar position&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Seek&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Incremental seek&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SetArray&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Sets the array to browse&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SetContext&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Sets a new context&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SetoDBF&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Sets a new database object&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SetOrder&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Sets the column to be used as the controlling order&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SwichCols(nCol1, nCol2)</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Switches two columns&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>VertLine&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Hilites a column (used during column resize)&nbsp;&nbsp;&nbsp;
+<br>
+</span></span></span>
+
+</body>
+</html>
+

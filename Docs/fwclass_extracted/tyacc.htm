@@ -1,0 +1,122 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<html>
+<head>
+   <title>TYacc</title>
+   <meta name="generator" content="Help & Manual">
+   <meta name="keywords" content="TYacc">
+</head>
+
+
+
+<body bgcolor="#FFFFE1">
+
+
+<table width="100%" border="0" cellspacing="0" cellpadding="2" bgcolor="#C0C0C0">
+  <tr>
+    <td align="left">
+      
+<span style="font-family:Courier New; font-size:12pt; color:#000000"><b>TYacc
+<br>
+</b></span>
+    </td>
+    <td align="right">
+     <font face="Arial" size="2">
+     <a href="txbrwcolumn.htm">Previous</a>&nbsp;
+     <a href="tacctable.htm">Top</a>&nbsp;
+     <a href="tapplication.htm">Next</a>
+     </font>
+    </td>
+  </tr>
+</table>
+<br>
+
+
+<span style="font-family:Courier New; font-size:12pt; color:#000000"><b>
+<br>
+</b><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>FiveWin YACC Machine
+<br>
+
+<br>
+</b><span style="font-family:Courier New; font-size:10pt; color:#0000FF"><b>DATA
+<br>
+
+<br>
+</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>oLex&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">TLex object&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lDebug&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Debug mode&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nErrors</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">
+<br>
+</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nErrFlag</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">
+<br>
+</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nToken&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Last token&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nTheState&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Actual state&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nState&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Index into aStates&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nProduction&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Current production rule&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lAccept&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Accept mode&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nValue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Index into aValues&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>aStates</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">
+<br>
+</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>aLen&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">N&#186; of rules of each state&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>aValues</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">
+<br>
+</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>aDefRed</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">
+<br>
+</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>aSIndex&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Array of shift indexes&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>aRIndex&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Array of reduce indexes&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>aGIndex&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Array of goto indexes&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>aDGoto</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">
+<br>
+</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>aTable</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">
+<br>
+</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>aLHS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Left hand side&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>aCheck</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">
+<br>
+</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>aRules</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">
+<br>
+</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>uLValue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Last left value&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>uValue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Last right value&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>bShift</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">
+<br>
+</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>bReduce</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">
+<br>
+</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#0000FF"><b>
+<br>
+METHODS 
+<br>
+
+<br>
+</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>New&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Constructor from source code&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Parse&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Starts processing an input stream (file or string)&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Shift&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Shifts to a new state&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Reduce&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Reduces from a state and executes the production rule if defined&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Error&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Error manager.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>ProdValue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Returns the value of a production member.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Accept&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">General acceptacion process when parsing is completed.&nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+</span></span></span>
+
+</body>
+</html>
+

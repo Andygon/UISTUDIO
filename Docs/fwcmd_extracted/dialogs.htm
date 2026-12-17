@@ -1,0 +1,120 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<script type="text/javascript" src="helpman_topicinit.js"></script>
+
+   <title>Dialogs</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="Dialogs" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+</head>
+<body style="margin:0px 0px 0px 0px; background:#FFFFE1;">
+
+
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%; background:#D4D0C8;">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <p class="p_Heading1"><span class="f_Heading1">Dialogs</span><span style="font-weight: bold;">  </span></p>
+
+    </td>
+    <td style="text-align:right">
+     <span style="font-size:9pt">
+     <a href="introduction.htm">Top</a>&nbsp;
+     <a href="default.htm">Previous</a>&nbsp;
+     <a href="dll.htm">Next</a>
+     </span>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p><span style="font-weight: bold;">DialogBox creation from source code and redefinition for resources&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">DEFINE DIALOG</span> <span style="font-weight: bold;">&lt;oDlg&gt;</span> ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ NAME | RESNAME | RESOURCE <span style="font-weight: bold;">&lt;cResName&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ TITLE <span style="font-weight: bold;">&lt;cTitle&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ FROM <span style="font-weight: bold;">&lt;nTop&gt;,</span> <span style="font-weight: bold;">&lt;nLeft&gt;</span> TO <span style="font-weight: bold;">&lt;nBottom&gt;,</span> <span style="font-weight: bold;">&lt;nRight&gt;</span>] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ SIZE <span style="font-weight: bold;">&lt;nWidth&gt;,</span> <span style="font-weight: bold;">&lt;nHeight&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 94px;">[ LIBRARY | DLL <span style="font-weight: bold;">&lt;hResources&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ VBX ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ STYLE <span style="font-weight: bold;">&lt;nStyle&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ COLOR | COLORS <span style="font-weight: bold;">&lt;nClrText&gt;</span> [<span style="font-weight: bold;">,&lt;nClrBack&gt;</span> ] ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ BRUSH <span style="font-weight: bold;">&lt;oBrush&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ WINDOW | DIALOG | OF <span style="font-weight: bold;">&lt;oWnd&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ PIXEL ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ICON <span style="font-weight: bold;">&lt;oIco&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ FONT <span style="font-weight: bold;">&lt;oFont&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ HELP | HELPID <span style="font-weight: bold;">&lt;nHelpId&gt;</span> ] </p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold;">Making the DialogBox work</span> &nbsp;&nbsp;&nbsp; </p>
+<p>&nbsp;</p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">ACTIVATE DIALOG</span> <span style="font-weight: bold;">&lt;oDlg&gt;</span> ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ CENTER | CENTERED ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ NOWAIT | NOMODAL ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ WHEN <span style="font-weight: bold;">&lt;uWhen&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ VALID <span style="font-weight: bold;">&lt;uValid&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON [ LEFT ] CLICK <span style="font-weight: bold;">&lt;uClick&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON INIT <span style="font-weight: bold;">&lt;uInit&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON MOVE <span style="font-weight: bold;">&lt;uMoved&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON PAINT <span style="font-weight: bold;">&lt;uPaint&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON RIGHT CLICK <span style="font-weight: bold;">&lt;uRClicked&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ RESIZE16 ]</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oDlg&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The variable that is going to hold the DialogBox object. It is a 'reference' to the DialogBox object. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cResName&gt;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The name of the DialogBox inside resource. The resource may be stored in a .RC file or in a .DLL file. Normally you use the 'Rename' option from a resource editor to give a name to the resource element. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cTitle&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The title of the DialogBox. You may also change the title of a resource DialogBox. This means that you may use the same DialogBox for different purposes by just changing its title. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nTop&gt;, &lt;nLeft&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The coordinates of the DialogBox when creating the DialogBox&nbsp; from source code.  &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nRight&gt; &lt;nBottom&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The right and bottom coordinates of the DialogBox. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nWidth&gt;&lt;nHeight&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The width and height dimensions of the DialogBox. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;hResources&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An optional handle to a resource DLL. This is useful when using several DLLs at the same time that hold different resources. By default this handle is the application handle (when using .RC) or the handle of the DLL when using SET RESOURCES TO... &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nStyle&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An optional DialogBox style. There are several samples in the SAMPLES\ subdirectory showing you how to manipulate this value. If you are using a DialogBox from a resource then you have to select the style from inside the resource editor. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nClrText&gt;, &lt;nClrBack&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The fore and back colors of the DialogBox. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oBrush&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An optional brush to use to fill the surface of the DialogBox.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oWnd&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An optional container object of the DialogBox. By default we use the window that is currently active. If you want to show DialogBoxes control messages on the bottom line of the screen you have to specify its container. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oIco&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An optional ICON to show when the DialogBox has been minimized.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oFont&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An optional Font to use for all the DialogBoxes. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uWhen&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>WHEN clause that permits the DialogBox to start executing. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uValid&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>VALID clause to control the ending of the DialogBox. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nHelpId&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The Help topic identifier of the dialog. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uClick&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Optional action to perform when the left mouse button is clicked over the DialogBox surface. Three parameters: nRow, nCol, nFlags are automatically supplied: &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;nRow &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;The row position (in pixels) where the mouse was when it was clicked. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;nCol&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; The col position (in pixels) where the mouse was when it was clicked. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Nflags &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;A numeric flag which contains information about special keys being pressed at the same time: (values are'ORed') Value&nbsp;&nbsp; Description &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>MK_CONTROL &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Set if CTRL key is down. MK_MBUTTON &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Set if middle button is down. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>MK_RBUTTON &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Set if right button is down.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; MK_SHIFT &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Set if SHIFT key is down. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;#define MK_LBUTTON &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;0x0001 &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;#define MK_RBUTTON &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;0x0002 &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>#define MK_CONTROL &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;0x0008 #define MK_MBUTTON &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;0x0010 &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;You may inspect them using FiveWin lAnd() function:  &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span> &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;if lAnd( nFlags, MK_CONTROL ) &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;If lAnd( nFlags, MK_SHIFT, MK_CONTROL ) &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>... &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uInit&gt;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An optional action to perform when the DialogBox is created but not shown on the screen. In this situation the DialogBox behaves like a Window, and we may do all kind of operations as we do with a window, (like placing a ButtonBar on it!) &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uMoved&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An optional action to be performed when the DialogBox is moved.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uPaint&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An optional action to be performed when the DialogBox has just been painted. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uRClicked&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An optional action to be performed when the right mouse button has been clicked on the DialogBox surface.&nbsp; You can use the same three parameters as in &lt;uClick&gt;. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold; color: #000080;">CLAUSES</span></p>
+<p><span style="font-weight: bold; color: #000080;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #800000;">VBX&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>You may specify this when using a VBX control in the DialogBox. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">PIXEL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>When you want the DialogBox coordinates (creating the DialogBox  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;from source code) to be in pixels. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">CENTER CENTERED &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>If you want the DialogBox to appear centered on the screen. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">NOWAIT NOMODAL  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>If the DialogBox has to behave NonModal. NonModal means that other DialogBoxes may be working at the&nbsp; same time! NonModal programming requires some special care: &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span><span style="font-weight: bold; color: #ff0000;">Warning: &nbsp; &nbsp; &nbsp; &nbsp;</span></p>
+<p> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial';">&#8226; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Take care of local variables: If you are using some locals then remember you will go out of the scope of the function where the DialogBox nonmodal has&nbsp; been created and this may cause problems (only if you don't remember it). Clipper works perfectly in&nbsp; these circumstances as it keeps 'live references' of the local variables inside the codeblocks. But only these will be 'alive' out of the function. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial';">&#8226; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The same DialogBox may be executed several times. Be aware of your DBF management. In these circums- tances your computer is like a NetWork! because&nbsp;&nbsp;&nbsp; a DBF may be opened several times. It is a good idea to start learning NetWork programming -it is really easy!- &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<span style="font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial';">&#8226; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Normally we recommend that you not develop NonModal applications for novice Windows-users. As soon as your clients get more and more used to Windows,&nbsp; NonModal programming is highly recommended. See&nbsp; MDI programming (in this documentation) for a very elegant and powerful NonModal programming style. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">RESIZE16 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>If the DialogBox has to be resized in 32 bit for mimicking the 16 bit metrics</p>
+<p><span style="font-weight: bold; color: #000080;">&nbsp;</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

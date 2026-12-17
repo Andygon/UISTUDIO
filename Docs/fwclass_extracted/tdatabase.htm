@@ -1,0 +1,208 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<html>
+<head>
+   <title>TDatabase</title>
+   <meta name="generator" content="Help & Manual">
+   <meta name="keywords" content="TDatabase">
+</head>
+
+
+
+<body bgcolor="#FFFFE1">
+
+
+<table width="100%" border="0" cellspacing="0" cellpadding="2" bgcolor="#C0C0C0">
+  <tr>
+    <td align="left">
+      
+<span style="font-family:Courier New; font-size:12pt; color:#000000"><b>TDatabase
+<br>
+</b></span>
+    </td>
+    <td align="right">
+     <font face="Arial" size="2">
+     <a href="tcursor.htm">Previous</a>&nbsp;
+     <a href="tacctable.htm">Top</a>&nbsp;
+     <a href="tdatepick.htm">Next</a>
+     </font>
+    </td>
+  </tr>
+</table>
+<br>
+
+
+<span style="font-family:Courier New; font-size:12pt; color:#000000"><b>
+<br>
+</b><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>DataBases management as objects. DataBase OOPS management
+<br>
+
+<br>
+</b><span style="font-family:Courier New; font-size:10pt; color:#0000FF"><b>DATA
+<br>
+
+<br>
+</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>cAlias&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The workarea alias where the DataBase object has been created&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>cFile&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The name of the DBF file associated&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>cDriver&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The name of the driver associated&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lShared&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">If the workarea is shared&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lReadOnly&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">If the workarea is readonly&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>bBoF&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">CodeBlock to execute when BoF()&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>bEoF&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">CodeBlock to execute when EoF()&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>bNetError&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">CodeBlock to execute when Net error&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nArea&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The workarea order used  (i.e.: 1,2,3, ... )&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lBuffer&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">To use or not a buffer. It is a must for NetWorking!&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>aBuffer&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">An editing buffer holding fields temporary data.
+<br>
+
+<br>
+The big benefit of using a TDataBase object is the editing where we may drastically reduced our source code size. aBuffer keeps an array with the same number of elements as fields are on the workarea. This buffer may be loaded from the record or saved to the record. So there is no need to work with local variables (normally used with this same purpose, to work as a field buffer), and just one TDataBase object will be enough and perfect to hold all temporary fields values.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lOemAnsi&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Oem to Ansi translation&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lTenChars&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">If fields have ten chars, used internally&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>aFldNames&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Array with all the field names&nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#0000FF"><b>METHODs
+<br>
+
+<br>
+</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>New&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Constructor&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Activate&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Select its workarea as the one currently active&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>AddIndex&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Adds a new index&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Append&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Adds a new record&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>AnsiToOem&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Ansi to Oem translation&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Blank&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Empties the editing buffer&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Bof&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Checks if beginning of file&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Close&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Closes the workarea&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>CloseIndex&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Closes an index&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Commit&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Flushes pending file buffers&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Create&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Creates a new database&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>CreateIndex&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Creates a new Index&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>ClearRelation&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Clear active relations&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>DeActivate&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Closes the database. It acts like DbCloseArea()&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>DbCreate&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Creates the DBF file from its structure in a array&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Delete&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Mark a record for deletion&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Deleted&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Return the deleted status of the current record&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>DeleteIndex&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Remove a specified order from an order bag&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Eof&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Determine when End of file is encountered&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Eval&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Evaluates a codeblock for records matching a scope/condition&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>FCount&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Return the number of fields in the current DBF file&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>FieldGet&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Retrieve the value of a field variable&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>FieldName(nField)&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Name of the field at nField position&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>FieldPos(cField)&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Position of the field cField&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>FieldPut&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Set the value of a field variable&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Found&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Determine if the previous search operation succeeded&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>GoTo&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Move to the record having the specified record number&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>GoTop&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Move to the first logical record&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>GoBottom&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Move to the last logical record&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>IndexKey&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Return the key expression of a specified index&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>IndexName&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Return the name of an order in the Order list&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>IndexBagName&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Return the Order bag name of a specified Order&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>LastRec&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Determine the number of records in the current DBF file&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>IndexOrder&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Return the position of an Order in the current Order List&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Lock&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Lock an open and shared database file&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Load&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Loads the record contents into the editing buffer&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>ReCall&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Restore records marked for deletion&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Modified&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">If .t. the database buffer hasa been modified&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>OemToAnsi&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Oem to Ansi translation&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>OnError&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Error handler&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Pack&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Removes all record marked for deletion&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>RecCount&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Determine the number of records in the current DBF file&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>RecLock&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Lock the current record&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>RecNo&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Return the current record number&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Save&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Saves the editing buffer contents into the DBF file&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SetBuffer&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Activates/Deactivates the editing buffer
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000"> </span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oWrk&gt;:SetBuffer( &lt;lOnOff&gt; ) \\ &lt;lPrevious&gt;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b> &lt;lOnOff&gt;</b> A logical value to activate or deactivate the workarea  associates editing buffer
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000"> </span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">A logical value indicating if the buffer is or not active
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Seek&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Move to the record having the specified key value&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SetOrder&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Set focus to an order in an Order list&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SetRelation&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Relate two work areas&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Skip&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Move relative to the current record&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Skipper&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Move relative to the current record using _DbSkipper()&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>UnLock&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Release all locks for the current work area&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Zap&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Remove all records from the current database file&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Used&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Determine whether a database file is in USE&nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+</span></span></span>
+
+</body>
+</html>
+

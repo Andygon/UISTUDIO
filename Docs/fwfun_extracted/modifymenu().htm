@@ -1,0 +1,175 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<html>
+<head>
+   <title>ModifyMenu()</title>
+   <meta name="generator" content="Help & Manual">
+   <meta name="keywords" content="ModifyMenu()">
+</head>
+
+
+
+<body bgcolor="#FFFFE1">
+
+
+<table width="100%" border="0" cellspacing="0" cellpadding="2" bgcolor="#C0C0C0">
+  <tr>
+    <td align="left">
+      
+<span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+<span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><b>ModifyMenu()
+<br>
+</b></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><b> 
+<br>
+</b></span></span></span>
+    </td>
+    <td align="right">
+     <font face="Arial" size="2">
+     <a href="mimeext().htm">Previous</a>&nbsp;
+     <a href="introduction.htm">Top</a>&nbsp;
+     <a href="moreheap().htm">Next</a>
+     </font>
+    </td>
+  </tr>
+</table>
+<br>
+
+
+<span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><b> 
+<br>
+</b><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><b>
+<br>
+</b></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><b> 
+<br>
+</b></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">Change a menuitem
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>Syntax:</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">          
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+ 
+<br>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000">ModifyMenu(&nbsp;&lt;hMenu&gt;,&nbsp;&lt;nIdItem&gt;,&nbsp;&lt;nFlags&gt;,&nbsp;&lt;nIdNewItem&gt;,&nbsp;&lt;cnNewItem&gt;&nbsp;)&nbsp;--&gt;&nbsp;lSuccess
+&nbsp;<br>
+</span></span></span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Courier New; font-size:10pt; color:#800000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#800000"> 
+&nbsp;<br>
+</span></span></span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#800000"></span></td></tr></table><span style="font-family:Helvetica,Arial; font-size:1pt; color:#800000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#800000"> 
+<br>
+</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000">
+<br>
+</span></span></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#800000"> 
+<br>
+</span></span></span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>Parameters:
+<br>
+</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#0000FF"><b> 
+<br>
+</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>
+<br>
+</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#0000FF"><b> 
+<br>
+ 
+<br>
+</b><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#0000FF"></span></span></span></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><b><i>&lt;hMenu&gt;</i></b>          Handle of the menu that is owner of the menuitem
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><b><i>&lt;nIdItem&gt;</i></b>        It indicates the menuitem to change. Depending of if in  the one parameter nFlags is MF_BYCOMMAND 0 or MF_BYPOSITION 1024 nIdItem will be the identifier of the menuitem or the position of the menuitem inside the menu proprietor counting from zero.
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><b><i>&lt;nFlags&gt;</i></b>         It indicates as interpreting the parameter nIdItem.
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><b><i>&lt;nIdNewItem&gt;</i></b>     New order identifier for the menuitem. If in nFlags appears MF_POPUP 16 in this parameter it should to be indicated the handle of a submen&#250;.
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></td></tr></table><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><b><i>&lt;cnNewItem&gt;</i></b>      If nFlags is MF_STRING 0 here there will be a text string If nFlags is MF_BITMAP 4 here there will be a bitmap handle. If nFlags is MF_OWNERDRAW 256 this element will be included in the structures DRAITEMSTRUCT and MEASUREITEMSTRUCT that they spend from the window to the menu so that she paints those menuitems.
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></td></tr></table><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>Returns:
+<br>
+</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#0000FF"><b> 
+<br>
+</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>
+<br>
+</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#0000FF"><b> 
+<br>
+ 
+<br>
+</b><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#0000FF"></span></span></span></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><b><i>&lt;lSuccess&gt;</i></b>       Return .t. if the function is success.
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></td></tr></table><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>Sample:
+<br>
+</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#0000FF"><b> 
+<br>
+</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>
+<br>
+</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#0000FF"><b> 
+<br>
+</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>Source Code:</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">     
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+ 
+<br>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">SOURCE\FUNCTION\MENUS.C
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></span></span></td></tr></table>
+
+</body>
+</html>

@@ -1,0 +1,476 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<html>
+<head>
+   <title>TWBrowse</title>
+   <meta name="generator" content="Help & Manual">
+   <meta name="keywords" content="TWBrowse">
+</head>
+
+
+
+<body bgcolor="#FFFFE1">
+
+
+<table width="100%" border="0" cellspacing="0" cellpadding="2" bgcolor="#C0C0C0">
+  <tr>
+    <td align="left">
+      
+<span style="font-family:Courier New; font-size:12pt; color:#000000"><b>TWBrowse
+<br>
+</b></span>
+    </td>
+    <td align="right">
+     <font face="Arial" size="2">
+     <a href="tview.htm">Previous</a>&nbsp;
+     <a href="tacctable.htm">Top</a>&nbsp;
+     <a href="twebclient.htm">Next</a>
+     </font>
+    </td>
+  </tr>
+</table>
+<br>
+
+
+<span style="font-family:Courier New; font-size:12pt; color:#000000"><b>
+<br>
+</b><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>Class TWBrowse  Inherits from </b><b><a href=tcontrol.htm>TControl</a></b></span><span style="font-family:Courier New; font-size:12pt; color:#000000"><span style="font-family:Courier New; font-size:12pt; color:#010100">
+<br>
+</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>
+<br>
+</b><span style="font-family:Courier New; font-size:10pt; color:#0000FF"><b>DATA
+<br>
+</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"> 
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lRegistered&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">A CLASSDATA value. See TWindow:lRegistered.  &nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>cAlias&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The workarea alias where the browse was created  By default cAlias contains the workarea name where the browse object is created. When browsing an array, cAlias contains "ARRAY". When browsing a tree, cAlias contains "TREE".  If cAlias is nil, then the current selected row is not repainted again. ( this is to avoid default Windows repainting when a popup is covering the browse -for example, when ending a MDIChild window which contains a browse object- ).  The method :lCloseArea() closes the current area and makes nil :cAlias, thus avoiding the browse to be repainted again (when you open the sysmenu of a MdiChild window it causes a repaint when being closed, that is why we need to make the :cAlias nil and avoid that final repainted that would cause a Clipper error (alias does not exist).  See IDE\SOURCE\*.prg for some samples about using :lCloseArea()&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>cField&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">SELECT clause expression in SELECT ... FOR ... TO ...   FiveWin implements a powerful system based on indexes to simulate subindexes when working with standard NTX indexes.  If you are using Comix or SixDriver then you should use those drivers ...SetScope( ... ) functions as they are faster and more efficient. But if you need to keep working with standard NTX files, then the FiveWin scope system will help you avoiding a lot of work on your side.  Imagine you have a Customer DataBase indexed by Last + First names, and you want to review just customers from 'D' up to 'L'. Clipper does not offer you a way to do it (except using Comix or SixDriver), lets see how you may browse only those customers with FiveWin:  REDEFINE LISTBOX oBrw ;  FIELDS Customer\\Last, Customer\\First ; HEADERS "Last", "First" ; ID ... OF oDlg ; SELECT Customer\\Last + Customer\\First FOR "D" TO "L"  Remember that SELECT must be based on the active index of the used DataBase. FiveWin does a SEEK of the FOR clause expression, and checks on each SKIP that the current record matches the SELECT expression specified.  If you don't specify the TO clause, then FiveWin will keep skipping while the FOR clause is matched. i.e.: In the above sample if you only specify the FOR "D", FiveWin will skip up to the "E" which follows the "D".  Have a look at SAMPLES\FwBorl2.prg for a working sample.  You may dynamically change the current selection set to your browse. See the explanation for :Select() METHOD in this section also.  &nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>uValue1&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">FOR clause expression in SELECT ... FOR ... TO ...     An expression used by the SELECT clause of the browse to perform a SEEK when doing a go top in the browse.  Important: This expression will be seeked on the active index of the Database! The browse will seek for it based on the index!&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>uValue2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">TO clause expression in SELECT ... FOR ... TO ...    The expression used by the SELECT clause of the browse to keep looking for while it skips. If it is found, it will mean that it has reached the end of the selection.  By default, if not specified this clause, the SELECT clause ends when the current index associated value has changed. i.e.: If FOR clause is 'L', the browse will end when 'M' is reached.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>bLine&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Retrieves an array of expressions for each column.   FiveWin actual browse differs from the MsDos version that it does not manage column objects (we will soon have a powerful column based one!).  The bLine DATA is a codeblock that will return an Array. We use that array to paint each row of the browse. We adopted this system to obtain the highest execution speed, though lately we have been able to get the same speed working on column based one (the one we are developing now).  When you specify the clause:  REDEFINE LISTBOX ... ; FIELDS &lt;Expression1, Expression2, ..., ExpressionN&gt; ;           ...  We are building automatically through the pre-processor the following codeblock:  &lt;oBrw&gt;:bLine = { || { &lt;Expression1&gt;, &lt;Expression2&gt;, ..., &lt;ExpressionN&gt; } }  As you see, we generate a CodeBlock that returns an array that holds that list of expressions.  If you don't supply those expressions, FiveWin will automatically generate a :bLine based on the fields of the selected workarea. See WBROWSE.prg function _aFields().  You may freely modify the :bLine codeblock even during the execution of a browse!  i.e.: If you want to exchange two columns of the browse, you just need to change the :bLine to return a different array:  &lt;oBrw&gt;:bLine = { || { &lt;Expression2&gt;, &lt;Expression1&gt;, ..., &lt;ExpressionN&gt; } }  We plan to offer backwards compatibility with this current browse, though shortly we will implement a column based one. &nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>bSkip&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Like Clipper TBrowse:skipBlock. We provide a default one The :bSkip DATA keeps a codeblock that is used in the same way as the standard MsDos Clipper.  When evaluated it will receive a numeric value indicating how many rows the browse wants to skip, and it will return in fact how many have to be skipped (this happens exactly the same in the MsDos Clipper browse):  &lt;oBrw&gt;:bSkip = { | &lt;nRowsWanted&gt; | ... &lt;nRowsToDo&gt; }  By default we supply a standard :bSkip block that calls a very fast C routine to skip records as fast as possible!  When you want to browse an array you need to supply a special bSkip. See SAMPLES\TestArr....prg. Anyhow, we supply a METHOD :SetArray() that automatically generate this complex :bSkip.  Manage the :bSkip DATA as you manage it in your MsDos applications!&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>bGoTop&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Like Clipper TBrowse:goTopBlock. We provide a default one It keeps the codeblock to evaluate when doing a &lt;oBrw&gt;:GoTop(). By default it does a ( &lt;oBrw&gt;:cAlias )-&gt;( DbGoTop() ), unless you are managing a SELECT ... FOR ... TO ... browse clause, if so, it does a SEEK of the FOR &lt;expression&gt; specified.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>bGoBottom&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Like Clipper TBrowse:goBottomBlock. We provide a default one_ It keeps the codeblock to evaluate when doing a &lt;oBrw&gt;:GoBottom(). By default it does a ( &lt;oBrw&gt;:cAlias )-&gt;( DbGoBottom() ), unless you are managing a SELECT ... FOR ... TO ... browse clause, if so, it does a SEEK of the TO &lt;expression&gt; specified, or it does a SEEK for the next key of the index after the FOR &lt;expression&gt; specified one. &nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>bLogicLen&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">CodeBlock that retrieves de length of the Data. We supply one It keeps a codeblock that returns the total number of records managed by the browse.   By default it returns the ( &lt;oBrw&gt;:cAlias )-&gt;( RecCount() ), or if you are doing a SELECT ... FOR ... TO ... clause just the number of records that matched that SELECTion.  Important: The browse object uses the numeric value returned by this codeblock to show the proper range represented by the vertical scrollbar of the browse. If you are managing DELETEd records, then you may cause a variation between the records displayed (if SET DELETED is OFF), and the range represented by the scrollbar.  To avoid this you need to use Comix or SixDrivers, because they supply functions to calculate the number of records that matched a specific index. If you index by NO DELETED, then those drivers will report how many records are NOT deleted, and this will be the value to be returned by this codeblock:  &lt;oBrw&gt;:bLogicLen = { || ...NumberOfRecordsNotDeleted() }  In Comix the function is called CmxKeyCount().&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>bChange&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">CodeBlock to perform when moving from row to row This codeblock is evaluated every time you select a different row on the browse.  Any browse method that changes the current selected browse row, will cause this codeblock to be evaluated.  This codeblock gets assigned on the clause ON CHANGE ... when declaring the browse in your source code.           &nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>bAdd&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The codeblock to execute for adding a new record   A codeblock to execute when using the :RecAdd() METHOD.  The METHOD :RecAdd() is called automatically from inside the FiveWin automatic Browse() function. See SOURCE\FUNCTION\Browse.prg.  By default :bAdd calls ( &lt;oBrw&gt;:cAlias )-&gt;( DbAppend() )&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nRowPos&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The row which has the focus.  The number of the row that is currently focused in the browse. nRowPos is in the range 1 up to ::nRowCount() which is a METHOD that returns the number of visible rows of the browse.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nColPos&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The left column visible on screen. A numeric value that automatically keeps the leftmost visible column of the browse.  FiveWin columns are simulated and they are not real columns (by now). Next release of FiveWin will contain a full featured column based browse, as much compatible as possible with the actual one.  nColPos indicates the number of columns that have already been scrolled to the left.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nLen&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The number of elements. By default is Eval( ::bLogicLen )   nLen keeps a numeric value with the total number of logical rows (not only the visible ones) manipulated by the browse.  By default it keeps the value returned by evaluating the ::bLogicLen codeblock of the browse.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nAt&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The array element currently selected when browsing arrays FiveWin browses implements in the METHOD :SetArray() a way to automatically browse an array. In these occasions, the DATA :nAt holds the current selected element of the array  See in this section the explanation for the :SetArray() METHOD.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nColAt&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Actual column selected&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nMaxFilter&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Maximum number or records to count  on indexed filters&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lHitTop&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Like Clipper TBrowse:hitTop. A logical value automatically managed by the browse, that holds if the browse reached BoF or the TOP expression if the SELECT ... FOR ... TO ... clause in its latest operation.  As soon as the browse is moved again, this value will be modified to be .f. if no BoF or TOP conditions are matched. &nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lHitBottom&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Like Clipper TBrowse:hitBottom.  A logical value automatically managed by the browse, that holds if the browse reached EoF or the FOR expression if the SELECT ... FOR ... TO ... clause in its latest operation.  As soon as the browse is moved again, this value will be modified to be .f. if no EoF or FOR conditions are matched.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lCaptured&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">If the mouse is being captured  (resizing columns)  A logical value that stays .t. while the user is resizing a column with the mouse.  As soon as the user releases the resizing, lCaptured DATA is .f. again.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lMChange&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">If it is allowed to resize columns. A logical value indicating if the user may automatically resize or not the columns with the mouse.  By default it is .t.. Turn it into .f. to avoid automatic resizing: &lt;oBrw&gt;:lMChange = .f.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lAutoEdit&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">If .t. then autoedit enabled&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lAutoSkip&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">If .t. then autoedit jumps to the next field or record &nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lCellStyle&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Cell style navigation mode&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>aHeaders&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Array of cText for the Header of each column.    An array with all the headers strings to be used to paint each column header.  If not specified in the clause HEADERS ..., FiveWin uses the name of the fields of the :cAlias kept by the browse object.  See SOURCE\CLASSES\WBrowse.prg function _aFields() for the default initialization.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>aColSizes&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Array of nSize for each column.   An array of numeric values used to calculate the width of each browse displayed column.  By default, FiveWin uses the width of the letter "B" plus the len of the expression being displayed.  There is a good trick when building browses to automatically calculate the proper width of the browse columns: 1. Make your browse without considering the COLSIZES ... values. </span><span style="font-family:Symbol; font-size:10pt; color:#000000">2. </span><span style="font-family:Courier New; font-size:10pt; color:#000000">Specify the following ON DBLCLICK clause:  REDEFINE LISTBOX oBrw FIELDS ... ; ON DBLCLICK AEval( oBrw:aColSizes, { | nSize | MsgInfo( nSize ) } ). 3</span><span style="font-family:Symbol; font-size:10pt; color:#000000">. </span><span style="font-family:Courier New; font-size:10pt; color:#000000">Execute your browse and resize with the mouse the columns widths to the desired well-looking values. </span><span style="font-family:Symbol; font-size:10pt; color:#000000">4. </span><span style="font-family:Courier New; font-size:10pt; color:#000000">Double Click on the browse to see the currently selected :aColSizes values. </span><span style="font-family:Symbol; font-size:10pt; color:#000000">5. </span><span style="font-family:Courier New; font-size:10pt; color:#000000">Review again your source code and place there the values you obtained! in the COLSIZES ... clause!  This is the easiest way! &nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nClrBackHead&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Header background color. A numeric value representing the RGB color used to display the background color of the headers of the browse.  By default FiveWin uses the background color of the captions of the windows.  Manipulate it directly to change its value:  &lt;oBrw&gt;:nClrBackHead = nRGB( 123, 244, 37 )   // Just a sample! &nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nClrForeHead&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Header foreground color. A numeric value representing the RGB color used to display the text color of the headers of the browse.  By default FiveWin uses the text color of the captions of the windows.  Manipulate it directly to change its value:  &lt;oBrw&gt;:nClrForeHead = nRGB( 123, 244, 37 )   // Just a sample! &nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nClrBackFocus&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Focused line background color A numeric value representing the RGB color used to display the background color of the focused row of the browse.  By default FiveWin uses Dark Cyan.  Manipulate it directly to change its value:  &lt;oBrw&gt;:nClrBackFocus = nRGB( 123, 244, 37 )   // Just a sample! &nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nClrForeFocus&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Focused line foreground color. A numeric value representing the RGB color used to display the text color of the focused row of the browse.  By default FiveWin uses white.  Manipulate it directly to change its value:  &lt;oBrw&gt;:nClrForeFocus = nRGB( 123, 244, 37 )   // Just a sample! &nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>aJustify&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">An array of logical elements, one per column, for right justify An array of logical values indicating which ones must be right justified.  By default FiveWin makes the numeric values right justified.  To right justify a value manipulate the :aJustify array directly:  &lt;oBrw&gt;:aJustify = { .f., .f., .f., .t., .f. }&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>aActions &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">An array of codeblocks actions for clicking header An array of codeblocks to execute the corresponding when mouse clicking on a column header. It is ideal for Seeking a specific expression, for changing the active Tag, etc...&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>oGet&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">TGet control to use for editing in line&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nLineStyle&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Browse line style #define LINES_NONE 0, #define LINES_BLACK 1, #define LINES_GRAY 2, #define LINES_3D 3, #define LINES_DOTED 4
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lIconView&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">To activate the iconview mode
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>aIcons&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Array of icons to show in iconview mode
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>bIconDraw&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The action to perform when drawing the icons
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>bIconText&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The action to perform when drawing the texts of the icons
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nIconPos&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The currently selected icon position
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nVScrollPos&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The current vertical scrollbar position
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#0000FF"><b>METHODS
+<br>
+
+<br>
+</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>New&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Constructor from source code
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000">TWBrowse</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">:New( nRow, nCol, nWidth, nHeight, bLine, aHeaders, aColSizes, oWnd, cField, uVal1, uVal2, bChange, bLDblClick, bRClick, oFont, oCursor, nClrFore, nClrBack, cMsg, lUpdate, cAlias,  lPixel, bWhen, lDesign, bValid, bLClick )  <b>&lt;nRow&gt;, &lt;nCol&gt;</b> The coordinates where to place the browse. They are simulated text coordinates unless you specify the PIXEL clause to treat them as pixels.  <b>&lt;nWidth&gt;, &lt;nHeight&gt;</b> The dimensions in pixels of the browse.  <b>&lt;bLine&gt;</b>  A codeblock that returns an array with the expressions to display the contents of the selected row.  <b>&lt;aHeaders&gt; </b>An array of string expressions with the headers ofeach column.  <b>&lt;aColSizes&gt; </b>An array of numeric values with the width of each column.  <b>&lt;oWnd&gt; </b>The container object of the browse. Normally it is the window or the dialog where the browse is placed.  <b>&lt;cField&gt; </b>The expression for the SELECT &lt;cField&gt; FOR ... TO ... clause. It is a string expression.  <b>&lt;uVal1&gt;</b> The expression for the SELECT ... FOR &lt;uVal1&gt; TO ... clause.It may be of any type and it is used to perform a SEEK of it when doing the &lt;oBrw&gt;:GoTop()  <b>&lt;uVal2&gt;</b> The expression for the SELECT ... FOR ... TO &lt;uVal2&gt; clause.It may be of any type and it is used to look or the latest selected value. By default FiveWin will look for the nearest value where the index key changes.  <b>&lt;bChange&gt;</b> A codeblock to evaluate every time a new row in the browse is selected.  <b>&lt;bLDblClick&gt; </b>A codeblock to evaluate when left double clicking with the mouse on the browse.  <b>&lt;bRClick&gt;</b> A codeblock to evaluate when right clicking with the mouse on the browse.  <b>&lt;oFont&gt; </b>The font object to use to display the text of the rows. By default it takes the font of its container object.  <b>&lt;oCursor&gt; </b>An optional cursor object to change the appearance of the mouse when the mouse is over the browse. By default the mouse will look with the standard arrow.  <b>&lt;nClrFore&gt;</b> A numeric value indicating the RGB color to use for the text color of the browse.  <b>&lt;nClrBack&gt;</b> A numeric value indicating the RGB color to use for the background color of the browse.  <b>&lt;cMsg&gt;</b> An optional message to display on the buttonbar -if the defined- of its container object.  <b>&lt;lUpdate&gt;</b> A logical value indicating that this control must be automatically :Refresh() ed when doing a &lt;oDlg&gt;:Update() to its container object.  <b>&lt;cAlias&gt;</b> The alias where this browse must operate. By default the browse assumes the current selected workarea.  <b>&lt;lPixel&gt;</b> If the coordinates nRow and nCol supplied should be considered as pixels.  <b>&lt;bWhen&gt;</b> A codeblock to evaluate to enable or disable the control.  <b>&lt;lDesign&gt;</b> If the browse should be moved around when clicking the mouse over it. By default is .f.. If you change it into.t., even at run-time- you will be able to drag around the control with the click of the mouse.  <b>&lt;bValid&gt;</b> A codeblock to control if this control should leave or not the focus.  <b>&lt;bLClick&gt; </b>A codeblock to evaluate when left clicking the mouse over it. This codeblock will be evaluated besides changing the selected browse row.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>ReDefine&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Constructor from resources
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000">TWBrowse:</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">ReDefine( nId, bLine, oDlg, aHeaders, aColSizes, cField, uVal1,uVal2, bChange, bLDblClick, bRClick, oFont, oCursor, nClrFore, nClrBack, cMsg, lUpdate, cAlias, bWhen )  <b>&lt;nId&gt; </b>The numeric ID of the control inside the DialogBox.  <b>&lt;bLine&gt; </b>A codeblock that returns an array with the expressions to display the contents of the selected row.  <b>&lt;oDlg&gt; </b>The container dialog object of the browse.  <b>&lt;aHeaders&gt;</b> An array of string expressions with the headers of each column.  <b>&lt;aColSizes&gt; </b>An array of numeric values with the width of each column.  <b>&lt;cField&gt; </b>The expression for the SELECT &lt;cField&gt; FOR ... TO ... clause. It is a string expression.  <b>&lt;uVal1&gt;</b> The expression for the SELECT ... FOR &lt;uVal1&gt; TO ... clause. It may be of any type and it is used to perform a SEEK of it when doing the &lt;oBrw&gt;:GoTop()  <b>&lt;uVal2&gt;</b> The expression for the SELECT ... FOR ... TO &lt;uVal2&gt; clause. It may be of any type and it is used to look or the latest selected value. By default FiveWin will look for the nearest value where the index key changes.  <b>&lt;bChange&gt; </b>A codeblock to evaluate every time a new row in the browse is selected.  <b>&lt;bLDblClick&gt; </b>A codeblock to evaluate when left double clicking with the mouse on the browse.  <b>&lt;bRClick&gt;</b> A codeblock to evaluate when right clicking with the mouse on the browse.  <b>&lt;oFont&gt;</b> The font object to use to display the text of the rows. By default it takes the font of its container object.  <b>&lt;oCursor&gt;</b> An optional cursor object to change the appearance of the mouse when the mouse is over the browse. By default the mouse will look with the standard arrow.  <b>&lt;nClrFore&gt; </b>A numeric value indicating the RGB color to use for the text color of the browse.  <b>&lt;nClrBack&gt; </b>A numeric value indicating the RGB color to use for the background color of the browse.  <b>&lt;cMsg&gt;</b> An optional message to display on the buttonbar -if the defined- of its container object.  <b>&lt;lUpdate&gt; </b>A logical value indicating that this control must be automatically :Refresh() ed when doing a &lt;oDlg&gt;:Update() to its container object.  <b>&lt;cAlias&gt;</b> The alias where this browse must operate. By default the browse assumes the current selected workarea.  <b>&lt;bWhen&gt; </b>A codeblock to evaluate to enable or disable the control.  <b>&lt;bValid&gt;</b> A codeblock to control if this control should leave or not the focus.  <b>&lt;bLClick&gt; </b>A codeblock to evaluate when left clicking the mouse over it. This codeblock will be evaluated besides changing the selected browse row
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SetArray&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Automatically sets an array to be browsed
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000">TWBrowse:</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">SetArray( &lt;aArray&gt; )  <b>&lt;aArray&gt;</b> An array to be browsed.  If you want to browse a multidimensional array you could use this METHOD to set the GoTop, Skip and GoBottom codeblocks properly and later change the :bLine of the browse to display some specific values.  i.e.:  local aArray := { { 1, 2, 3 }, { 4, 5, 6 },  ... }  oBrw:SetArray( aArray )  oBrw:bLine = { || aArray[ oBrw:nAt ][ 2 ] }  You will see: 2, 5.<span style="font-family:Courier New; font-size:10pt; color:#008000"> </span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#FF0000">Important</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">: This METHOD sets the DATA :cAlias of the browse to "ARRAY" to internally know that it is browsing an array.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SetTree&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Automatically sets a tree to be browsed
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000">TWBrowse</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">:SetTree( &lt;oTree&gt; )  <b>&lt;oTree&gt;</b> A reference to a FiveWin TLinkList object ( a tree ) built with the TREE ... ENDTREE clauses, or with the proper classes calls.  Important: This METHOD sets the DATA :cAlias of the browse to "TREE" to internally know that it is browsing an array.  See IDE\SOURCE\Menus.prg for a working sample.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Set3DStyle&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">To change the look of browses to the old Fivewin 3D style&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SetDefStyle&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">To change to the default new Fivewin look style if changed via the Set3DStyle() method&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lCloseArea&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Closes the associated area of the browse
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000">TWBrowse</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">:lCloseArea() \\--&gt; nil  This method closes the workarea specified in the DATA :cAlias of the browse and empty the DATA :cAlias of the browse. It returns .t. if the operation was successful.  You should use this METHOD when validating a MdiChild window that keeps a browse as its :oControl main control reviewed, to avoid drawing problems when the sysmenu of the MdiChild is being closed after selecting ending the MdiChild window. (Windows issues a WM_PAINT after closing the sysmenu, but if the alias has already been closed before you will get an error because the browse will not find the :cAlias anymore. This method mainly avoids these problems). See IDE\SOURCE\*.prg for working samples.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>LDblClick&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Left double click events management
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000">TWBrowse</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">::LDblClick( &lt;nRow&gt;, &lt;nCol&gt;, &lt;nKeyFlags&gt; )  This METHOD is automatically called by FiveWin when the user left double click the mouse over the browse.  The :bLDblClick codeblock will be evaluated, if defined, and &lt;nRow&gt;, &lt;nCol&gt; and &lt;nKeyFlags&gt; will be automatically supplied to the codeblocks are parameters:  <b>&lt;nRow&gt;, &lt;nCol&gt; </b>The coordinates where the mouse was double clicked.  <b>&lt;nKeyFlags&gt;</b> Some flags indicating the status of the keyboard.See TWindow METHOD LDblClick for an explanation of these values.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Default&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Default initialization
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000">TWBrowse</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">::Default() \\--&gt; nil  This METHOD is automatically called by FiveWin when the browse objectis being created. It sets some browse specific values.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>VertLine&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Vertical resizing of the columns
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000">TWBrowse</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">::VertLine( nColPos, nColInit )  This METHOD is automatically invoked when the user resizes a column with the mouse.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>BugUp&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Corrects the painting when very few records are browsed
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000">TWBrowse</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">::BugUp() \\--&gt; nil  This METHOD has the same functionality (it is the same but with a  different name) as the :UpStable METHOD.  See :UpStable() explanation in this section.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lEditCol&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Edits a cell of the browse in modal mode
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000">TWBrowse</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">::lEditCol( nCol, uVar, cPicture, bValid, nClrFore, nClrBack )  This METHOD lets make a cell editing of any cell of the browse, at the currently selected row. It automatically creates a DialogBox with no border or caption, and that keeps one GET and one "OK" button. Only the GET will be visible and will fit exactly at the surface of the cell. <b>&lt;nCol&gt;</b> The column to be edited. <b>&lt;uVar&gt;</b> The initial variable value to be edited. You should provide the same value that it is being displayed at the browse. <span style="font-family:Courier New; font-size:10pt; color:#FF0000">Important</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">: It has to supplied by reference: @&lt;uValue&gt;  <b>&lt;cPicture&gt; </b>The PICTURE clause to be used at the GET.  <b>&lt;bValid&gt;</b> The VALID clause to be used at the GET, supplied as a CodeBlock.  <b>&lt;nClrFore&gt; </b>A numeric value indicating the RGB text color for the GET.  <b>&lt;nClrBack&gt;</b> A numeric value indicating the RGB background color for the GET.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>EditCol&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Edits a cell of the browse in non modal mode
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000">TWBrowse</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">::lEditCol( nCol, uVar, cPicture, bSave, nClrFore, nClrBack )  This METHOD lets make a cell editing of any cell of the browse, at the currently selected row. <b>&lt;nCol&gt;</b> column to be edited. <b>&lt;uVar&gt;</b> The initial variable value to be edited. You should provide the same value that it is being displayed at the browse. <b>&lt;cPicture&gt; </b>The PICTURE clause to be used at the GET.  <b>&lt;bSave&gt;</b> The post-process codeblock. This codeblock is the responsable of saving the new value, since this method is no-modal. The codeblock receives two parameters the current get value and the last key processed For example:  <span style="font-family:Courier New; font-size:10pt; color:#800000">oBrw:EditCol(1, xVar, "@K !!!!!!!!!!"   ,  {|v,k|  xVar := v }) </span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"> <b>&lt;nClrFore&gt; </b>A numeric value indicating the RGB text color for the GET.  <b>&lt;nClrBack&gt;</b> A numeric value indicating the RGB background color for the GET.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>GetDlgCode&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Returns the GetDlgCode associated
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000">TWBrowse</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">:GetDlgCode( &lt;nLastKey&gt; ) \\nil  This METHOD is automatically called by Windows to know the type of behavior that the browse will have respected the DialogBox. See TWindow Class for a full explanation of this METHOD
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>GoUp&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Goes up one line. <span style="font-family:Courier New; font-size:10pt; color:#008000">TWBrowse</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">:GoUp() \\nil  Makes the browse go up one row.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>GoDown&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Goes down one line. <span style="font-family:Courier New; font-size:10pt; color:#008000">TWBrowse</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">:GoDown() \\nil  Makes the browse go down one row.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>GoLeft&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Goes left one column. <span style="font-family:Courier New; font-size:10pt; color:#008000">TWBrowse:</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">GoLeft() \\nil  Makes the browse scroll one column to the right.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>GoRight&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Goes right one column. <span style="font-family:Courier New; font-size:10pt; color:#008000">TWBrowse:</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">GoRight() \\nil  Makes the browse scroll one column to the left.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>GoTop&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Goes to the first element browsed. <span style="font-family:Courier New; font-size:10pt; color:#008000">TWBrowse</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">:GoTop() \\nil  Makes the browse go to the first row.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>GoBottom&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Goes to the last element browsed. <span style="font-family:Courier New; font-size:10pt; color:#008000">TWBrowse</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">:GoBottom() \\nil  Makes the browse go to the last row.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>HandleEvent&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Specific browses HandleEvent METHOD.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000">TWBrowse</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">:HandleEvent( nMsg, nWParam, nLParam )  Specific HandleEvent() METHOD of the browse. Called automatically  from FiveWin.  See Class TWindow METHOD HandleEvent() for a full explanation.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>HScroll&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Horizontal scrollbars events manager
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000">TWBrowse</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">:HScroll( nWParam, nLParam )  This METHOD is automatically called by FiveWin when the horizontal   scrollbar is managed by the user.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Initiate&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Initialization process
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000">TWBrowse</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">:Init( &lt;hDlg&gt; )  This METHOD is automatically called by FiveWin during a DialogBox   initialization to properly initialize the control.  See Class TControl METHOD Initiate() for a full explanation.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>PageUp&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Goes up one page
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000">TWBrowse</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">:PageUp( &lt;nLines&gt; )  Makes the browse do a page up.  &lt;nLines&gt;  The number of rows to skip when doing the page up. By default it is the value returned by :nRowCount() METHOD.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>PageDown&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Goes down one page
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000">TWBrowse</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">:PageDown( &lt;nLines&gt; )  Makes the browse do a page down.  &lt;nLines&gt;  The number of rows to skip when doing the page up. By default it is the value returned by :nRowCount() METHOD.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>KeyDown&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Method to handle WM_KEYDOWN events.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000">TWBrowse</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">:KeyDown( &lt;nKey&gt;, &lt;nFlags&gt; )  This METHOD is automatically called by FiveWin when the user pressa key.  See Class TWindow METHOD KeyDown() for a full explanation.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>KeyChar&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Method to handle WM_CHAR events.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000">TWBrowse:</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">KeyChar( &lt;nKey&gt;, &lt;nFlags&gt; )  This METHOD is automatically called by FiveWin when the user has   pressed a button and this generate a key to be processed.  See Class TWindow METHOD KeyChar() for a full explanation.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>LButtonDown&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Left mouse click events manager
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000">TWBrowse</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">:LButtonDown( &lt;nRow&gt;, &lt;nCol&gt;, &lt;nKeyFlags&gt; )  This METHOD is automatically called by FiveWin when the user left click  the mouse over the browse.  See Class TWindow METHOD LButtonDown() for a full explanation.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>LButtonUp&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Left mouse releasing events manager
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000">TWBrowse:</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">LButtonUp( &lt;nRow&gt;, &lt;nCol&gt;, &lt;nKeyFlags&gt; )  This METHOD is automatically called by FiveWin when the user left   releases the mouse over the browse.  See Class TWindow METHOD LButtonUp() for a full explanation.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>MouseMove&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Mouse Movements events manager
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000">TWBrowse</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">:MouseMove( &lt;nRow&gt;, &lt;nCol&gt;, &lt;nKeyFlags&gt; )  This METHOD is automatically called by FiveWin when the user moves the mouse over the browse.  See Class TWindow METHOD MouseMove() for a full explanation.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Paint&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Painting method
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000">TWBrowse:</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Paint() \\nil  This METHOD is automatically called by FiveWin to display the surfaceof the browse.  Don't call it directly. Do a &lt;oBrowse&gt;:Refresh() to force a repainted  of the control.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>VScroll&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Vertical scrollbar events manager
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000">TWBrowse</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">:VScroll( &lt;nWParam&gt;, &lt;nLParam&gt; )  This METHOD is automatically called by FiveWin when the user   manages the vertical scrollbar of the browse.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Skip&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Moves the cursor up or down.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000">TWBrowse</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">:Skip( &lt;nRows&gt; )  Makes the browse to skip &lt;nRows&gt; rows.  It will evaluate the :bSkip codeblock.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>DrawLine&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Redraws a specific row without input focus look       <span style="font-family:Courier New; font-size:10pt; color:#008000">TWBrowse</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">:DrawLine( &lt;nRow&gt; )  Paints the &lt;nRow&gt; row specified.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>DrawSelect&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Redraws cursor row with input focus look     <span style="font-family:Courier New; font-size:10pt; color:#008000">TWBrowse</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">:DrawSelect() \\nil  Paints the current selected row of the browse &nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>RecAdd&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Adds a new record evaluating the bRecAdd codeblock
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000">TWBrowse</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">:RecAdd() \\nil  Evaluates the :bAdd codeblock if defined. By default it will add a record to the &lt;oBrowse&gt;:cAlias.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SetFilter&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Changes the currently values assigned for indexed filters
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000">TWBrowse</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">::SetFilter( &lt;cField&gt;, &lt;uVal1&gt;, &lt;uVal2&gt; )  Changes dynamically the SELECT ... FOR ... TO ... clause used by the browse.  <b>&lt;cField&gt; </b>The expression for the SELECT &lt;cField&gt; FOR ... TO ... clause.It is a string expression!!! Because we build a 'macro' from  it !!!  i.e.: Use "MyArea-&gt;Name" instead of MyArea-&gt;Name.  <b>&lt;uVal1&gt; </b>The expression for the SELECT ... FOR &lt;uVal1&gt; TO ... clause.It may be of any type and it is used to perform a SEEK of it when doing the &lt;oBrw&gt;:GoTop()  <b>&lt;uVal2&gt;</b> The expression for the SELECT ... FOR ... TO &lt;uVal2&gt; clause. It may be of any type and is used to look for the latest selected value. By default FiveWin will look for the nearest value where the index key changes.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>GotFocus&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Got focus processes
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000">TWBrowse</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">:GotFocus() \\nil  This METHOD is automatically called by FiveWin when the browse receives the focus.  See Class TWindow METHOD GotFocus() for a full explanation.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>UpStable&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Forces to stabilize properly when a very records are browsed
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000">TWBrowse:</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">UpStable() \\nil  This METHOD properly stabilizes the browse when a SEEK is done and the  result may be located in the group of records displayed in the same visible screen.  Clipper browses have a bug when performing a SEEK backwards if the new record is placed in the same screen of the browse. FiveWin browse mimics the MsDos browse behaviors and cause that and also has the same bug, but this METHOD solves that problem, and will place the browse selected row properly.  You should call this METHOD after doing a SEEK that may be located backwards in the same visible screen of the browse. solves
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nRowCount&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Returns the number of visible rows on the browse
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000">TWBrowse</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">:nRowCount() \\nil   Returns the number of rows visible at the screen. The number of rows depends on the height of the browse control and on the font height being used by the browse.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>GetColSizes&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Returns an array with all the sizes of the columns
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000">TWBrowse</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">:GetColSizes() \\nil  This METHOD returns an array of the numeric widths for each column. It checks if the :aColSize is a CodeBlock or an array and evaluates it or just return its value accordingly.  You may dynamically change the column width for each row. This technique is used to browse the FiveWin trees.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>LostFocus&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Losing focus processes
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000">TWBrowse::</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">LostFocus() \\nil  This METHOD is automatically called by FiveWin when the browse control loses the focus.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nAtCol&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Returns the column placed at a specific pixel position
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000">TWBrowse:</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">nAtCol( &lt;nPixelCol&gt; ) \\&lt;nCol&gt;  This METHOD returns the column where certain pixel position corresponds.  When the mouse is being clicked on a browse, the &lt;nCol&gt; parameter   of the mouse event specifies the pixel coordinate of the click. Using   this METHOD you may know what browse column corresponds to that position.  &lt;oBrw&gt;:bLDblClick = { | nRow, nCol, nKeyFlags | ; MsgInfo( "Clicked at column:" + Str( oBrw:nAtCol( nCol ) ) ) }  This will let you easily make a :lEditCol() call to edit that specific cell.  See SOURCE\FUNCTION\Browse.prg for a working sample of how to automaticallyedit a cell when the user double clicks on a column (using this METHOD).
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nAtIcon&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Returns the icon index at the given row and column position
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Report&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Automatically generates a Report from the browse
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000">TWBrowse</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">::Report( &lt;cTitle&gt;, &lt;lRepaint&gt; )  \\nil  This METHOD will generate a full featured report, even with preview!, based on the actual information showed by the browse.  This METHOD could save you hours and hours of work, because you will automatically have all your reports from your application tables done in few minutes!  <b>&lt;cTitle&gt; </b>The title for the report. By default it uses the caption of the DialogBox that contains the browse control.  <b>&lt;lPreView&gt; </b>A logical value indicating if a preview should be done. It is .t. by default.  This METHOD is extremely useful. Use it to reduce dramatically your development time!  See SOURCE\FUNCTION\Browse.prg for a working sample. It is the  FiveWin default Browse() function!
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>IsColVisible&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Retrieves if a specific column is visible&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SetCols&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Replaces the browse columns
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000">TWBrowse</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">:SetCols(aData, aHeaders, aColSizes ) \\nil  <b>aData</b> is an array of codeblocks for the columns data <b>aHeaders</b> is an array of string for the column headers <b>aColSizes</b> is an array with all the column sizes&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>ShowSizes&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Displays a MsgInfo box with the current sizes of all the columns&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Display&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Displays the control
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>DrawIcons&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Draws the icons in iconview mode
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Edit&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Edits the given columns
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>DrawIcon&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Draws the icon with the given index
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>MouseWheel&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Mouse wheel event handler
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>RecCount&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Returns the total number of records in scope
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Resize&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Resize event handler
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>VSetPos&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Sets the vertical scrollbar position
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>VThumbPos&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Sets the vertical scrollbar thumb position
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>VGetPos&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Returns the current vertical scrollbar position
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>VSetRange&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Sets the vertical scrollbar minimum and maximum positions
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>VGetMax&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Returns the maximum position of the vertical scrollbar
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>VGoDown&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Moves the vertical scrollbar down
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>VGoUp&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Moves the vertical scrollbar up
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>VGetThumbPos&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Returns the current vertical scrollbar thumb position
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>VGoBottom&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Moves the vertical scrollbar to the maximum position
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>VGoTop&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Moves the vertical scrollbar to the minimum position
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#0000FF"><b>
+<br>
+</b></span></span></span></span></span></span>
+
+</body>
+</html>
+

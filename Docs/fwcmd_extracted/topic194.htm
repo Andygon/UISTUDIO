@@ -1,0 +1,97 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<script type="text/javascript" src="helpman_topicinit.js"></script>
+
+   <title>Selector</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="Selector" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+</head>
+<body style="margin:0px 0px 0px 0px; background:#FFFFE1;">
+
+
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%; background:#D4D0C8;">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <p class="p_Heading1"><span class="f_Heading1">Selector</span></p>
+
+    </td>
+    <td style="text-align:right">
+     <span style="font-size:9pt">
+     <a href="introduction.htm">Top</a>&nbsp;
+     <a href="say.htm">Previous</a>&nbsp;
+     <a href="serial_communications.htm">Next</a>
+     </span>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p><img src="_bm1.gif" width="32" height="32" border="0" alt="_bm1"></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p><span style="font-weight: bold;">Defining a SELECTOR object from source code:</span> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p>&nbsp;</p>
+<p> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;@ <span style="font-weight: bold;">&lt;nRow&gt;,</span> <span style="font-weight: bold;">&lt;nCol&gt;</span><span style="color: #0000ff;"> SELECTOR </span>[ <span style="font-weight: bold;">&lt;oSelec&gt;</span> VAR ] <span style="font-weight: bold;">&lt;nVar&gt;</span> ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ORIGIN ANGLE <span style="font-weight: bold;">&lt;nAngle1&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ LAST ANGLE <span style="font-weight: bold;">&lt;nAngle2&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ RANGE <span style="font-weight: bold;">&lt;nMin&gt;, &lt;nMax&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ MARKS <span style="font-weight: bold;">&lt;nMarks&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ EXACT ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ OF | WINDOW | DIALOG <span style="font-weight: bold;">&lt;oDlg&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ COLOR | COLORS <span style="font-weight: bold;">&lt;nClrFore&gt;;</span>[,<span style="font-weight: bold;">&lt;nClrBack&gt;</span>] ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ MESSAGE <span style="font-weight: bold;">&lt;cMsg&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ DESIGN ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ PIXEL ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ SIZE <span style="font-weight: bold;">&lt;nWidth&gt;,</span> <span style="font-weight: bold;">&lt;nHeight&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ UPDATE ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON CHANGE <span style="font-weight: bold;">&lt;uChange&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON THUMBPOS <span style="font-weight: bold;">&lt;uPos&gt;</span> ] </p>
+<p style="margin: 0px 0px 0px 94px;">&nbsp;</p>
+<p><span style="font-weight: bold;">Redefining a SELECTOR object from resources:</span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<span style="color: #0000ff;">REDEFINE SELECTOR </span>[ <span style="font-weight: bold;">&lt;oSelec&gt;</span> VAR ] <span style="font-weight: bold;">&lt;nVar&gt;</span> ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ID <span style="font-weight: bold;">&lt;nId&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ORIGIN ANGLE <span style="font-weight: bold;">&lt;nAngle1&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ LAST ANGLE <span style="font-weight: bold;">&lt;nAngle2&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ RANGE <span style="font-weight: bold;">&lt;nMin&gt;, &lt;nMax&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ MARKS <span style="font-weight: bold;">&lt;nMarks&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ EXACT ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ OF | WINDOW | DIALOG <span style="font-weight: bold;">&lt;oDlg&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ COLOR | COLORS <span style="font-weight: bold;">&lt;nClrFore&gt;;</span>[,<span style="font-weight: bold;">&lt;nClrBack&gt;</span>] ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ MESSAGE <span style="font-weight: bold;">&lt;cMsg&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ UPDATE ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON CHANGE <span style="font-weight: bold;">&lt;uChange&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 95px;">[ ON THUMBPOS <span style="font-weight: bold;">&lt;uPos&gt;</span> ] </p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nRow&gt;, &lt;nCol&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The coordinates of the Selector Object. We simulate Text coordinates. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oSelec&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A reference to the Selector Object. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nAngle1&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Origin angle of first selector mark in sexagesimals degree &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nAngle2&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Origin angle of last selector mark in sexagesimals degree &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nMin&gt;, &lt;nMax&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Selector range values &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nMarks&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Number of selector marks &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nClrFore&gt;, &lt;nClrBack&gt;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;</span>Selector foreground and background colors &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oWnd&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The container dialog of the Slider control. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cMsg&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The associated message of this control &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nWidth&gt;,&nbsp;&nbsp; &lt;nHeigth&gt;  &nbsp; &nbsp; &nbsp; &nbsp;</span>The dimensions of the control. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nId&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The numeric resource identifier of the Slider Object. Is has to be assigned from the resource editor. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uChange&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An action to be performed when the selector changes &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uPos&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An action to be performed when the selector is moved by the user and left on a different position. The new position is automatically provided as nPos value. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #000080;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #000080;">CLAUSES</span></p>
+<p><span style="font-weight: bold; color: #000080;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #800000;">EXACT &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>When moving the selector it readjust itself to the the nearest mark strip. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">DESIGN &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Allows the user to move and resize with the mouse &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">PIXEL &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>To use pixel coordinates instead of Text coordinates. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">UPDATE &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>This control may be updated from TDialog:Update() METHOD &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold;">Samples</span>: fw\samples\testsele.prg</p>
+
+</td></tr></table>
+
+</body>
+</html>

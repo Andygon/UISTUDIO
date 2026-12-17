@@ -1,0 +1,132 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<html>
+<head>
+   <title>TMdiChild</title>
+   <meta name="generator" content="Help & Manual">
+   <meta name="keywords" content="TMdiChild">
+</head>
+
+
+
+<body bgcolor="#FFFFE1">
+
+
+<table width="100%" border="0" cellspacing="0" cellpadding="2" bgcolor="#C0C0C0">
+  <tr>
+    <td align="left">
+      
+<span style="font-family:Courier New; font-size:12pt; color:#000000"><b>TMdiChild
+<br>
+</b></span>
+    </td>
+    <td align="right">
+     <font face="Arial" size="2">
+     <a href="tmci.htm">Previous</a>&nbsp;
+     <a href="tacctable.htm">Top</a>&nbsp;
+     <a href="tmdiclient.htm">Next</a>
+     </font>
+    </td>
+  </tr>
+</table>
+<br>
+
+
+<span style="font-family:Courier New; font-size:12pt; color:#000000"><b>
+<br>
+</b><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>MDI Child Window class
+<br>
+
+<br>
+Inherits from Class TWindow</b></span><span style="font-family:Courier New; font-size:12pt; color:#000000"><span style="font-family:Courier New; font-size:12pt; color:#010100">
+<br>
+</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>
+<br>
+</b><span style="font-family:Courier New; font-size:10pt; color:#0000FF"><b>DATA
+<br>
+
+<br>
+</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>oWndClient&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Client TWindow Object of the MDI structure&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>oControl&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">TControl object that is showed in child window&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lKeepMenu&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">If the Window menu should be destroyed when the window is destroyed&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nMenuInfo&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Position where the MDI menu info should be shown&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#0000FF"><b>
+<br>
+METHODS
+<br>
+
+<br>
+</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>New&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Generic constructor method&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Maximize&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Method to maximize the child window.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>MdiActivate&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Activates the appropriate menu.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Restore&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Method to restore the child window.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Activate&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Make this window the active child window.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>End&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Ends the MdiChild and close it if VALID is .t.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Copy&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Copy the selected text from the current control.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Cut&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Cut the selected text from the current control.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Delete&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Delete the selected text from the current control.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Paste&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Paste into the current control.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Find&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Finds the given text.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>FindNext&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Finds the next occurrence of the text.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Print&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Prints the current control.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>GotFocus&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Behavior when receiving the focus&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>HandleEvent&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Generic event handler.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Next&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Selects the next MdiChild&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Prev&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Selects the prev MdiChild&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>ReSize&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Behavior when resizing the MdiChild&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>KeyDown&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Behavior when pressing a key&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>KeyChar&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Behavior when pressing a key&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Properties&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Properties event handler.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Replace&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Replaces the selected text in the current control.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SelectAll&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Selects all text of the current control.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SetControl&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Selects which control of the MdiChild has to be resized automatically&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Center&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Centers the window on his MDIFrame Window&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SetMenu&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Sets a new menu object for the window. MDI menu info will be shown at nMenuInfo position&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SetFocus&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Setfocus event handler.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>ReDo&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Redo changes on the current control.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>UnDo&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Undo changes on the current control.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>IsZoomed&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Returns .T. if the child window is maximized.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>IsIconic&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Returns .T. if the child window is iconized.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SetSize&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Resizes the window.&nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+</span></span></span>
+
+</body>
+</html>
+

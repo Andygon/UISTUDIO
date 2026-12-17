@@ -1,0 +1,143 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<html>
+<head>
+   <title>GetSystemMenu()</title>
+   <meta name="generator" content="Help & Manual">
+   <meta name="keywords" content="GetSystemMenu()">
+</head>
+
+
+
+<body bgcolor="#FFFFE1">
+
+
+<table width="100%" border="0" cellspacing="0" cellpadding="2" bgcolor="#C0C0C0">
+  <tr>
+    <td align="left">
+      
+<span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+<span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><b>GetSystemMenu()
+<br>
+</b></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><b> 
+<br>
+</b></span></span></span>
+    </td>
+    <td align="right">
+     <font face="Arial" size="2">
+     <a href="getsysmetrics().htm">Previous</a>&nbsp;
+     <a href="introduction.htm">Top</a>&nbsp;
+     <a href="gettasks().htm">Next</a>
+     </font>
+    </td>
+  </tr>
+</table>
+<br>
+
+
+<span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><b> 
+<br>
+</b><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><b>
+<br>
+</b></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><b> 
+<br>
+</b></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">Return the handle of a copy of the System menu
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>Syntax</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">:          
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+ 
+<br>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000">GetSystemMenu(&nbsp;&lt;hWnd&gt;,&nbsp;&lt;lValue&gt;&nbsp;)&nbsp;--&gt;&nbsp;hSysMenu
+&nbsp;<br>
+</span></span></span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Courier New; font-size:10pt; color:#800000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#800000"> 
+&nbsp;<br>
+</span></span></span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#800000"></span></td></tr></table><span style="font-family:Helvetica,Arial; font-size:1pt; color:#800000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#800000"> 
+<br>
+</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000">
+<br>
+</span></span></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#800000"> 
+<br>
+</span></span></span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>Parameters:
+<br>
+</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#0000FF"><b> 
+<br>
+</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>
+<br>
+</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#0000FF"><b> 
+<br>
+ 
+<br>
+</b><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#0000FF"></span></span></span></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><b><i>&lt;hWnd&gt;</i></b>    Handle of the window that contains the menu If it is .f. the function returns the handle of the copy of the one system menu in use at the moment, if it is .t. in the event of that the menu of the system exists it is destroyed and the function it  returns</span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b> </b></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"> a null value.
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></td></tr></table><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>Returns:
+<br>
+</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#0000FF"><b> 
+<br>
+</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>
+<br>
+</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#0000FF"><b> 
+<br>
+ 
+<br>
+</b><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#0000FF"></span></span></span></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><b><i>&lt;hMenu&gt;</i></b>  Handle of the menu of the system or null if the parameter lValue you initializes .t.
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></td></tr></table><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>Sample:
+<br>
+</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#0000FF"><b> 
+<br>
+</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>
+<br>
+</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#0000FF"><b> 
+<br>
+</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>Source Code:</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">     
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+ 
+<br>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">SOURCE\FUNCTION\MENUS.C
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></td></tr></table><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span></span></span>
+
+</body>
+</html>

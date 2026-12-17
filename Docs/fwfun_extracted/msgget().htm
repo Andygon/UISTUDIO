@@ -1,0 +1,117 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<html>
+<head>
+   <title>MsgGet()</title>
+   <meta name="generator" content="Help & Manual">
+   <meta name="keywords" content="MsgGet()">
+</head>
+
+
+
+<body bgcolor="#FFFFE1">
+
+
+<table width="100%" border="0" cellspacing="0" cellpadding="2" bgcolor="#C0C0C0">
+  <tr>
+    <td align="left">
+      
+<span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+<span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><b>MsgGet()
+<br>
+</b></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><b> 
+<br>
+</b></span></span></span>
+    </td>
+    <td align="right">
+     <font face="Arial" size="2">
+     <a href="msgdate().htm">Previous</a>&nbsp;
+     <a href="introduction.htm">Top</a>&nbsp;
+     <a href="msginfo().htm">Next</a>
+     </font>
+    </td>
+  </tr>
+</table>
+<br>
+
+
+<span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">General one-line input message.
+<br>
+
+<br>
+<span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>Syntax:</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">              
+<br>
+
+<br>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000">MsgGet(&nbsp;&lt;cTitle&gt;,&nbsp;&lt;cText&gt;,&nbsp;@&lt;uVar&gt;&nbsp;[,&lt;cBmpFile&gt;]&nbsp;[,&lt;cResName&gt;]&nbsp;)&nbsp;--&gt;&nbsp;lOk
+&nbsp;<br>
+</span></span></span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Courier New; font-size:10pt; color:#800000"></span></td></tr></table><span style="font-family:Courier New; font-size:10pt; color:#800000"></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000">
+<br>
+</span></span></span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>Parameters:
+<br>
+
+<br>
+</b><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"></span></span></span></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><b><i>&lt;cTitle&gt;</i></b>             The title of the DialogBox.
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><b><i>&lt;cText&gt;</i></b>              The text of the SAY besides the GET.
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><b><i>&lt;uVar&gt;</i></b>               Any variable value passed by reference.
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><b><i>&lt;cBmpFile&gt;</i></b>           The name of a BMP file to display besides  the GET.
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><b><i>&lt;cResName&gt;</i></b>           The name of a BMP resource to display besides  the GET.
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span></td></tr></table><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>Returns:
+<br>
+
+<br>
+</b><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"></span></span></span></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><b><i>&lt;lOk&gt;</i></b>                A logical value indicating if the user selected  Ok (.t.) or Cancel (.f.).  The modified value is stored in the same &lt;uVar&gt; provided by reference.
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span></td></tr></table><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>Observations:</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">        
+<br>
+
+<br>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">This is a very useful function to quickly display a DialogBox with a GET to accept some user info input. Using MsgGet() you avoid designing a DialogBox, defining it and activating it just for this same purpose. MsgGet() speed up some basic user input.
+&nbsp;<br>
+</span></span></span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span></td></tr></table><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>Sample:</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">              
+<br>
+
+<br>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">SAMPLES--&gt;TestMsg.prg
+&nbsp;<br>
+</span></span></span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span></td></tr></table><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>Source Code:</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">         
+<br>
+
+<br>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">SOURCE\FUNCTION\MsgGet.prg
+&nbsp;<br>
+</span></span></span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span></td></tr></table><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>See also:</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">            
+<br>
+
+<br>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">MsgAlert() MsgInfo() MsgStop() MsgYesNo() MsgBeep() MsgRetryCancel() MsgAbout() MsgBeep()
+&nbsp;<br>
+</span></span></span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span></td></tr></table><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span></span></span>
+
+</body>
+</html>

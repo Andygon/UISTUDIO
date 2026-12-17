@@ -1,0 +1,1 @@
+OnActivate: hWnd=  14095902 nConfigTimerID=         0 aCmdLineArgs=         0 at 06:01:56

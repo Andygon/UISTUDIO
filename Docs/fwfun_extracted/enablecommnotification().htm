@@ -1,0 +1,183 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<html>
+<head>
+   <title>EnableCommNotification()</title>
+   <meta name="generator" content="Help & Manual">
+   <meta name="keywords" content="EnableCommNotification()">
+</head>
+
+
+
+<body bgcolor="#FFFFE1">
+
+
+<table width="100%" border="0" cellspacing="0" cellpadding="2" bgcolor="#C0C0C0">
+  <tr>
+    <td align="left">
+      
+<span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+<span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><b>EnableCommNotification()
+<br>
+</b></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><b> 
+<br>
+</b></span></span></span>
+    </td>
+    <td align="right">
+     <font face="Arial" size="2">
+     <a href="emptyclipboard().htm">Previous</a>&nbsp;
+     <a href="introduction.htm">Top</a>&nbsp;
+     <a href="enablemenuitem().htm">Next</a>
+     </font>
+    </td>
+  </tr>
+</table>
+<br>
+
+
+<span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><b> 
+<br>
+</b><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><b>
+<br>
+</b></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><b> 
+<br>
+</b></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">Enables or disables WM_COMMNOTIFY message posting to the given window
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>Syntax</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">:            
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+ 
+<br>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000">EnableCommNotification(&nbsp;&lt;nComDev&gt;,&nbsp;&lt;hWnd&gt;,&nbsp;&lt;nInBytes&gt;,&nbsp;&lt;nOutBytes&gt;&nbsp;)&nbsp;--&gt;&nbsp;lSucces
+&nbsp;<br>
+</span></span></span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Courier New; font-size:10pt; color:#800000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#800000"> 
+&nbsp;<br>
+</span></span></span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#800000"></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000">
+&nbsp;<br>
+</span></span></span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Courier New; font-size:10pt; color:#800000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#800000"> 
+&nbsp;<br>
+</span></span></span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#800000"></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">If an application specifies -1 for the nInBytes parameter, the WM_COMMNOTIFY message is sent to the specified window for CN_EVENT and CN_TRANSMIT notifications but not for CN_RECEIVE notifications. If -1 is specified for the nOutBytes CN_EVENT and CN_RECEIVE notifications are sent but CN_TRANSMIT notifications are not.
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">If a timeout occurs before as many bytes as specified by the nInBytes parameter are written to the input queue, a WM_COMMNOTIFY message is sent with the CN_RECEIVE flag set. When this occurs, another message will not be sent until the n bytes in the input queue falls below the number specified in the nInBytes parameter. Similarly, a WM_COMMNOTIFY message in which the CN_RECEIVE flag is set is sent only when the output queue is larger than the number of bytes specified nOutBytes parameter.
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></td></tr></table><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>Parameters:
+<br>
+</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#0000FF"><b> 
+<br>
+</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>
+<br>
+</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#0000FF"><b> 
+<br>
+ 
+<br>
+</b><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#0000FF"></span></span></span></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><b><i>&lt;nComDev&gt;</i></b>   Communications-device identifier
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><b><i>&lt;hWnd&gt;</i></b>   Handle of window receiving messages
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><b><i>&lt;nInBytes&gt;</i></b>   Number of bytes written before notification
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><b><i>&lt;nOutBytes&gt;</i></b>   Mimum number of bytes in output queue
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></td></tr></table><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>Returns:</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">          
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+ 
+<br>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">Retrives .t. if the function is successful.
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></td></tr></table><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>Sample:
+<br>
+</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#0000FF"><b> 
+<br>
+</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>
+<br>
+</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#0000FF"><b> 
+<br>
+</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>Source Code:</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">     
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+ 
+<br>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">SOURCE\WINAPI\COMM.C
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></td></tr></table><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span></span></span>
+
+</body>
+</html>

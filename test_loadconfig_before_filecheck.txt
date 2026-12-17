@@ -1,0 +1,1 @@
+Before File() check at 14:48:24 cIni=C:\Users\Andres\AppData\Roaming\UIStudio\uistudio.ini

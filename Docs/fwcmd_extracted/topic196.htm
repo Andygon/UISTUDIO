@@ -1,0 +1,83 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<script type="text/javascript" src="helpman_topicinit.js"></script>
+
+   <title>Resources</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+</head>
+<body style="margin:0px 0px 0px 0px; background:#FFFFE1;">
+
+
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%; background:#D4D0C8;">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <p class="p_Heading1"><span class="f_Heading1">Resources</span></p>
+
+    </td>
+    <td style="text-align:right">
+     <span style="font-size:9pt">
+     <a href="introduction.htm">Top</a>&nbsp;
+     <a href="reports.htm">Previous</a>&nbsp;
+     <a href="richedit.htm">Next</a>
+     </span>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p><span style="font-size: 12pt; font-family: 'Times New Roman';">&nbsp;</span></p>
+<p>You may store your application's resources in a DLL, or embed them inside your EXE file use the Microsoft RC.EXE resource compiler.</p>
+<p>To use resources from inside a DLL:</p>
+<p>Using DLLs as resources:</p>
+<p>&nbsp;</p>
+<p style="margin: 0px 0px 0px 17px;"><span style="color: #0000ff;">SET RESOURCES TO </span><span style="font-weight: bold;">&lt;cDllName&gt;</span> [<span style="font-weight: bold;">,&lt;cDllName&gt;...</span> ]</p>
+<p>&nbsp;</p>
+<p>Selecting one of the&nbsp; opened resources</p>
+<p>&nbsp;</p>
+<p style="margin: 0px 0px 0px 17px;"><span style="color: #0000ff;">SET RESOURCES TO</span> <span style="font-weight: bold;">&lt;cDllName&gt;</span></p>
+<p>&nbsp;</p>
+<p>Ending the use of the resource</p>
+<p>&nbsp;</p>
+<p style="margin: 0px 0px 0px 17px;"><span style="color: #0000ff;">SET RESOURCES TO</span></p>
+<p><span style="color: #0000ff;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cDllName&gt;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Is the name of a DLL where resources have been placed.&nbsp; It is possible to specify multiple DLLs for resources. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;After opening several DLLs as resources it is necessary to select the one we are going to use. To do so we must again issue the command: &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;SET RESOURCES TO <span style="font-weight: bold;">&lt;TheSameResourceName&gt; &nbsp; &nbsp; &nbsp; &nbsp;</span></p>
+<p> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;It is similar to selecting a certain Work Area. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="color: #0000ff;">&nbsp;</span></p>
+<p>To use resources from inside your EXE:</p>
+<p>&nbsp;</p>
+<p>No special command is required. Just call:</p>
+<p>&nbsp;</p>
+<p>RC.EXE -K MyApp.rc MyApp.exe</p>
+<p>&nbsp;</p>
+<p>After linking your EXE, provide an RC file with all the resource definitions for your application. The SAMPLES\Build.bat we provide automatically calls RC.EXE if a RC is defined with the same name as the .prg you are building with build.bat.&nbsp; Applications requiring multiple .prgs, must have their own .rmk file or batch file to build them.&nbsp; Use the above mentioned RC.EXE syntax to embed your resources into your final .exe</p>
+<p>&nbsp;</p>
+<p>RC.EXE is the Windows resource compiler and it is a utility you may get from any Windows C/C++ compiler. FiveWin does not provide RC.EXE.</p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p><span style="font-weight: bold;">Setting a variable contents from a resource string:</span></p>
+<p><span style="color: #0000ff;">&nbsp;</span></p>
+<p><span style="color: #0000ff;">REDEFINE</span> &lt;uVar&gt;</p>
+<p style="margin: 0px 0px 0px 17px;">[ AS [ CHARACTER| NUMERIC | LOGICAL | DATE ] ];</p>
+<p style="margin: 0px 0px 0px 17px;">[ RESOURCE | RESNAME | NAME&nbsp; <span style="font-weight: bold;">&lt;nIdRes&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 1px;">&nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uVar&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The string resource identifier. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nIdRes&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The name of the Clipper variable. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p style="margin: 0px 0px 0px 1px;">&nbsp;</p>
+<p style="margin: 0px 0px 0px 1px;"><span style="font-weight: bold; color: #000080;">CLAUSES</span></p>
+<p style="margin: 0px 0px 0px 1px;"><span style="font-weight: bold; color: #000080;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #800000;">AS &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>To specify the type of the variable value we want to get. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-size: 12pt; font-family: 'Times New Roman';">&nbsp;</span></p>
+<p><span style="font-size: 12pt; font-family: 'Times New Roman';">&nbsp;</span></p>
+
+</td></tr></table>
+
+</body>
+</html>

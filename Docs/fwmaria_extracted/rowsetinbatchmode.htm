@@ -1,0 +1,120 @@
+﻿<!DOCTYPE html>
+
+<html>
+	
+<head>
+	<title>RowSet in Batchmode</title>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="description" content="" />
+    <meta name="generator" content="HelpNDoc Personal Edition 8.3.1.337" />
+	
+	
+	
+	<link type="text/css" rel="stylesheet" media="all" href="css/reset.css" />
+	<link type="text/css" rel="stylesheet" media="all" href="css/base.css" />
+	<link type="text/css" rel="stylesheet" media="all" href="css/hnd.css" />
+	<!--[if lte IE 8]>
+		<link type="text/css" rel="stylesheet" media="all" href="css/ielte8.css" />
+	<![endif]-->
+
+	<style type="text/css">
+		#topic_header
+		{
+			background-color: #EFEFEF;
+		}
+	</style>
+
+	
+
+	<script type="text/javascript" src="js/chmRelative.js"></script>
+	
+	
+</head>
+
+<body>
+
+
+
+	
+		<div id="topic_header">
+			<div id="topic_header_content">
+				<h1>RowSet in Batchmode</h1>
+				
+				
+				<div id="topic_breadcrumb">
+					<a href="RowsetObject.htm">Rowset Object</a> &rsaquo;&rsaquo; 
+				</div>
+				
+			</div>
+			
+			<div id="topic_header_nav">
+				
+				
+				<a href="RowsetObject.htm"><img src="img/arrow_up.png" alt="Parent"/></a>
+				
+				
+				
+				<a href="Transactionsupport1.htm"><img src="img/arrow_left.png" alt="Previous"/></a>
+				
+				
+				
+				<a href="EditingjoinedTables.htm"><img src="img/arrow_right.png" alt="Next"/></a>
+				
+				
+			</div>
+			
+			<div class="clear"></div>
+		</div>
+	
+	
+	<div id="topic_content">
+		
+<p class="rvps2"><span class="rvts11">In batch mode, </span><span class="rvts15">all appends, edits and deletions are only in memory</span><span class="rvts11"> and do not make any changes to the underlying table in the database. We can use RowSet in Batchmode doing this:</span></p>
+<p class="rvps2"><span class="rvts11"><br/></span></p>
+<p class="rvps2"><span class="rvts11">&nbsp; &nbsp; oRs := oCn:RowSet( .......... )</span></p>
+<p class="rvps2"><span class="rvts11">&nbsp; &nbsp; oRs:</span><span class="rvts15">SetBachMode</span><span class="rvts11">( .t. )</span></p>
+<p class="rvps2"><span class="rvts11"><br/></span></p>
+<p class="rvps2"><span class="rvts11">You can know if a rowset is in batch mode or no through </span><span class="rvts15">lBatchMode</span><span class="rvts11">.</span></p>
+<p class="rvps2"><span class="rvts11"><br/></span></p>
+<p class="rvps2"><span class="rvts11">&nbsp; &nbsp; &nbsp; ? oRs:lBatchMode // --&gt; .T. rowset is in batch mode.</span></p>
+<p class="rvps2"><span class="rvts11"><br/></span></p>
+<p class="rvps2"><span class="rvts11">Later when we want to save all the changes made, we need to do this:</span></p>
+<p class="rvps2"><span class="rvts11"><br/></span></p>
+<p class="rvps2"><span class="rvts15">&nbsp; &nbsp; &nbsp; &nbsp;oRs:SaveBatch()</span></p>
+<p class="rvps2"><span class="rvts11"><br/></span></p>
+<p class="rvps2"><span class="rvts11">or to ignore all changes made and restore the original table to the RowSet(), just do it:</span></p>
+<p class="rvps2"><span class="rvts11"><br/></span></p>
+<p class="rvps2"><span class="rvts11">&nbsp; &nbsp; &nbsp;</span><span class="rvts15"> oRs:CancelBatch()</span></p>
+<p class="rvps2"><span class="rvts11"><br/></span></p>
+<p class="rvps2"><span class="rvts11">Batch mode continues till we reset.</span></p>
+<p class="rvps2"><span class="rvts11"><br/></span></p>
+<p class="rvps2"><span class="rvts11">&nbsp; &nbsp; &nbsp; </span><span class="rvts15">oRs:SetBatchMode( .f. )</span></p>
+<p class="rvps2"><span class="rvts11"><br/></span></p>
+<p class="rvps2"><span class="rvts15">IMPORTANT CAUTION:</span></p>
+<p class="rvps2"><span class="rvts11">Even in lBatchMode, METHOD Zap() really Zaps the table in the database. Please do not use it.</span></p>
+<p class="rvps2"><span class="rvts11"><br/></span></p>
+<p class="rvps2"><span class="rvts11"></span><span class="rvts6"></span></p>
+<p class="rvps4" style="clear: both;"><span class="rvts12">Created with the Personal Edition of HelpNDoc: </span><a class="rvts13" href="https://www.helpndoc.com/help-authoring-tool">Full-featured multi-format Help generator</a></p>
+
+	</div>
+	
+	
+		<div id="topic_footer">
+
+			<div id="topic_footer_content">
+				Copyright &copy; &lt;Dates&gt; by &lt;Authors&gt;. All Rights Reserved.
+			</div>
+		</div>
+	
+
+	<div id="custom_footer"></div>
+
+	
+	
+
+	
+</body>
+	
+</html>
+

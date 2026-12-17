@@ -1,0 +1,460 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<html>
+<head>
+   <title>TControl</title>
+   <meta name="generator" content="Help & Manual">
+   <meta name="keywords" content="TControl">
+</head>
+
+
+
+<body bgcolor="#FFFFE1">
+
+
+<table width="100%" border="0" cellspacing="0" cellpadding="2" bgcolor="#C0C0C0">
+  <tr>
+    <td align="left">
+      
+<span style="font-family:Courier New; font-size:12pt; color:#000000"><b>TControl
+<br>
+</b></span>
+    </td>
+    <td align="right">
+     <font face="Arial" size="2">
+     <a href="tcomponent.htm">Previous</a>&nbsp;
+     <a href="tacctable.htm">Top</a>&nbsp;
+     <a href="tctrlsocket.htm">Next</a>
+     </font>
+    </td>
+  </tr>
+</table>
+<br>
+
+
+<span style="font-family:Courier New; font-size:12pt; color:#000000"><b>
+<br>
+</b><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>Base Class for all GUI controls
+<br>
+
+<br>
+Inherits from TWindow</b></span><span style="font-family:Courier New; font-size:12pt; color:#000000"><span style="font-family:Courier New; font-size:12pt; color:#010100">
+<br>
+</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>
+<br>
+</b><span style="font-family:Courier New; font-size:10pt; color:#0000FF"><b>DATA
+<br>
+
+<br>
+</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>bSetGet&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Code Block to manage the variable associated to the control&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>bChange&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Action to be performed when there is a major change&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>bDragBegin&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Action to be performed when there is a drag operation&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>cCaption&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Text caption of the Control&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lCaptured&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">If the control has the mouse captured&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lDrag&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">If the control should be moved around&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lMouseDown&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Is the mouse button down on the control&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lUpdate&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">If the control has to be updated when updating the Dialog&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>l3DLook&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">If the control has 3D look&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nLastRow&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The last screen row where the mouse was positioned.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nLastCol&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The last screen column where the mouse was positioned&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nMResize&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Controls resize with mouse in design mode, automatic initiated to zero&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nDlgCode&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">GetDlgCode() returned value by default nil (Default behaviour)&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>oJump&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Control to jump (set focus) after a VALID operation &nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>l97Look&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Win97 look&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nInitID&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The initial ID&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nPoint&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Internal DATA used when dragging a control&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>aDots&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Array of dots object. Used for design mode.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nTop&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Top coordinate&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nLeft&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Left coordinate&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nWidth&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Width&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nHeight&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Height&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nClientBevel&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Width in pixels of bevel for controls displayed inside a TPanel&nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#0000FF"><b>METHODS
+<br>
+
+<br>
+</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>AdjBottom&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Adjust the control to the bottom of his conteiner window or dialog&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>AdjClient&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Adjust the control to the full area of his conteiner window or dialog&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>AdjLeft&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Adjust the control to the left of his conteiner window or dialog&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>AdjRight&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Adjust the control to the right of his conteiner window or dialog&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>AdjTop&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Adjust the control to the top of his conteiner window or dialog&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Change&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Virtual Method to execute when generic changing of the control
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">This method should not be called for a TControl() object because it is in fact a VIRTUAL method, which means that is defined here because the methods that inherit from TControl() should each have it's own change()Method. If however fore some reason an inheritor  does not need the method Change(), it is here to ensure  that the 'polymorphism' of the FiveWin classes is not violated.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>ChangeFocus&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Changes the focus of the control&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Click&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Virtual Method to execute when generic clicking of the control
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">  </span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">This method should not be called for a TControl() object because it is in fact a VIRTUAL method, which means that is defined here because the methods that inherit from TControl() should each have it's own Click() method. If however fore some reason an inheritor does not need the method Click() (eg a TSay() object does not process a mouse click on it's surface) it is here to ensure that the 'polymorphism' of the FiveWin classes is not violated.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>CoorsUpdate&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Updates the internal coordinates of the control&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>cToChar&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Control Data to template convertor for creating Dialog Boxes
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">  </span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">cToChar( &lt;cCtrlClass&gt; )  \\ cTemplate
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>&lt;cCtrlClass&gt; </b>The name of the class for which this part of the structure is generated.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">  </span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">A character string which will be part of the structure generated by the cToChar() method of the TDialog() class.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">  </span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">This method returns a string with information stored inside for the template that will be built for the dialog box of which this  control will be a part of. For more info on this subject please read  the text provided by the cToChar() method of the TDialog class.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Initiate&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Generic Control initialization method
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">  </span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Init( &lt;hDlg&gt; ) \\ Nil
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000"> </span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>&lt;hDlg&gt; </b>The handle of the dialog to which this control has to be linked.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The Initiate() method will check to see if this control is actually present on the dialog box with handle &lt;hDlg&gt;. If for some reason the control can not be found the Initiate() method will issue a warning. If however the control is present, the Initiate() method will copy the actual position of the control into the instance variables ::nTop, ::nLeft, ::nBottom and ::nRight. It will also determine whether or not the control should be enabled for input, and it will associate a TFont object with this control.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Default&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Default initialization
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">  </span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Default() \\ Nil
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The Default() method is called when a control is created and will set the default values associated with the particular control. These default values can be different for different types of controls.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>EraseBkGnd&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Erase Background of control
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">  </span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"> EraseBkGnd( &lt;hDC&gt; ) \\ &lt;nuVal&gt;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>&lt;hDC&gt; </b>The 'window' handle of the control for which the background should be erased (read: repainted).
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">  The result depends on the fact if a control has a TBrush() object associated to it or not. If it has a TBrush() object associated to it, the return value will be 1. Otherwise the return value will be Nil.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The EraseBkGnd() method is normally called by the eventhandler automatically whenever needed. However you can call it yourself if you want to repaint the background of a control. If you want to do this you should pass the ::hDC instance variable of the particular control as parameter for the EraseBkGnd() method.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>FWLostFocus&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Handle losing focus by control
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">  FWLostFocus() \\ Nil
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">This method is internally used by FiveWin and should NOT be called at your convenience. It handles the losing of focus for a control and the returning of focus to the window/dialogbox the control is linked to.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>GetDlgCode&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Handle changing of controls
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">  </span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">GetDlgCode( &lt;nLastKey&gt; ) \\ Nil
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>&lt;nLastKey&gt; </b>The last key pressed.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">  This method is internally used by FiveWin and should NOT be called at your convenience. It handles the when clauses for a control.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>GetNewId&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Generates an unique control ID
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">  </span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">GetNewId() \\ nId
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">  </span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The ID for a control that is linked to a window/dialogbox.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">When a control is generated from source code, it needs an unique ID(a requirement of MS-Windows &lt;g&gt;). To make sure that all ID's are actually unique, this value is stored inside the TControl() method. This to be sure that all controls actually get an unique ID.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>GotFocus&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Action to be performed when getting the focus
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">  </span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">GotFocus() \\ Nil
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The GotFocus() method is called by the eventhandler whenever a control receives focus. It should NOT be called at your convenience. It will evaluate the ::bGotFocus instance variable if something is present there, so if you want to have an action performed when a control receives focus, you should perform that action through the ::bGotFocus code block.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>HideDots&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Hide all design dots&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>HelpTopic&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Activates the help topic page&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Inspect&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Object inspector&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>l3D&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Sets or resets 3D look of the control&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>LostFocus&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Action to be performed when losing the focus
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">  </span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">LostFocus() \\ Nil
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">This method is called by the eventhandler when the control loses focus. LostFocus() will clear the message line (if it was defined) and the calls the LostFocus() method of its ancestor (TWindow Class).
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Move&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Moves the control&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>MResize&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Controls resize in design mode&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>End&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Ends control and make it disappear
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">  </span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">End() \\ &lt;lSucces&gt;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">  </span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">This method returns .T. when the execution was successful i.e. the control could be removed. Otherwise it will return .F.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The End() method is used to remove a control. When End() is called it will look at the ::aControls instance variable of the window/dialog the control was linked to. If it can find the control it will remove itself from the ::aControls instance variable. After that it calls the End() method of its ancestor class (TWindow).
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nAlign&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Returns and optionally sets the alignment style of the control&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Notify&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Notify event handler&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>HandleEvent&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Generic control Handle Event method
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">  </span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">HandleEvent( &lt;nMsg&gt;, &lt;nWParam&gt;, &lt;nLParam&gt;  )  \\--&gt; nVal
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">This method handles all the events for a particular TControl object. It directly calls a C-function ( CtlHandleEvent( ) ). This is done to increase speed. For complete documentation on each and every value of &lt;nMsg&gt; and its associated values of &lt;nWMparam&gt; and &lt;nLParam&gt; please check out a book (or help file) on MS-Windows messages and how they are handled.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>KeyDown&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Action to be performed when pressing a control key
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">  </span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">KeyDown( &lt;nKey&gt;, &lt;nFlags&gt; )  \\ Nil
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>&lt;nKey&gt; </b>The value of the non-system key that was pressed.  <b>&lt;nFlags&gt; </b>Specifies the repeat count, scan code, extended-key flag, context code, previous key-state flag, and transition-state flag, For more information on these flags please consult the MS-Windows API documentation.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">This method handles all the WM_KEYDOWN messages Windows sends to this particular object. These messages are sent when a window has keyboard focus and when a NON-SYSTEM key (the &lt;Alt&gt; key was NOT  pressed) is pressed. This method receives both the virtual keycode and a set of flags which can be used to determine more about the non-system key that was pressed.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>KeyUp&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Action to be performed when releasing a key&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SetFocus&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Set keyboard focus to control
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">   </span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">SetFocus() \\ Nil
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">  </span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The SetFocus() method will transfer the keyboard focus to this control. However before the transfer of focus actually takes place first a call is made to the :lWhen() method. If and only if the :lWhen() method returns .T. the current window gets the keyboard focus.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>CheckDots&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Adjust design dots&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>ShowDots&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Shows design dots&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Colors&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Returns the colors of the control
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">  </span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Colors( &lt;hDC&gt; ) \\ &lt;hBrush&gt;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>&lt;hDC&gt;</b> The handle to the device context of this control.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">  </span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The Colors() method returns the handle of the brush that is used to paint the background of the control.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">  The Colors() method is called by the eventhandler of a control and should normally NOT be called by the programmer, unless she/he has an intimate knowledge of the handling of colors by MS-Windows. It sets both the foreground and the background color for the text written in the control (when applicable) and returns the handle to the brush that is used to paint the surface of the control.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>DragBegin&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Drag begin event handler&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>FillMeasure&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Generic Fill Measure method
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">  </span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">FillMeasure() \\ Nil
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">  This method is a VIRTUAL method i.e. when called from a TControl object it will do nothing. However it is added here to make the most of the polymorhism that is a big part of Object Oriented  Programming. The FillMeasure() is called by the eventhandler to check the size of the control and to check the measurements of the font associated with the control BEFORE the control is drawn.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>KillFocus&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Killfocus event handler&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Set3DLook&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Enables the 3D look
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">  </span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Set3DLook() \\ Nil
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">  When the Set3DLook() method is called it will set the '3D look' properties for this particular control. This method is needed when placing a control in a window and not on a dialogbox. Because Windows CTL3D.dll only provides automatic 3D look for controls placed onto DialogBoxes.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>VarPut&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Modify the value of the associated variable through bSetGet
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">  </span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">VarPut( &lt;uVal&gt; ) \\ &lt;uRetVal&gt;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>&lt;uVal&gt;</b> The value that should be set for the variable associated to this control.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">  Return value of the evaluation of the ::bSetGet instance variable if it is defined. If ::bSetGet is not defined VarPut() return Nil
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">  The VarPut() method is not unlike the VarPut() method of the Get class of CA-Clipper. It will accept a value that should be 'put' into the variable linked to this control. However this value will  only be 'set' if there is a codeblock in the ::bSetGet instance variable of this control. Note however that using the VarPut() method will NOT change the value of the control of the screen. This should be done by calling the Refresh() method of the control.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>VarGet&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Load again the variable value associated
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">  </span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">VarGet() \\ &lt;uRetVal&gt;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">  </span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The return value of the evaluation of the ::bSetGet instance variable when called without parameters. If the ::bSetGet variable is NOT defined the VarGet() method will return Nil.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">  This method will reload the value that was stored in the variable 'linked' to this control. However this value will only be reloaded if the ::bSetGet instance variable actually holds a codeblock. Note however that calling this method does not change the control on the screen. For the change to reflect on the screen you should call the Refresh() method.  <span style="font-family:Courier New; font-size:10pt; color:#FF0000">!seealso</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">: wincls.eho:"Refresh()"
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000">
+<br>
+</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>LButtonDown&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Action to be performed when clicking the mouse
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax:  </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">LButtonDown( nRow, nCol, nKeyFlags ) \\ Nil
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: &nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b><i>&lt;nRow&gt;</i></b>The pixel row where the mouse cursor was positioned when the mouse click occurred. <b><i>&lt;nCol&gt;</i></b> The pixel column where the mouse cursor  was positioned when the mouse click  occurred. <b><i>&lt;nKeyFlags&gt;</i></b>Indicates which virtual keys are down and if the right or the middle mouse button was pressed also. It can be a combination of the following values which have the following constant names in the MS-Windows API description: MK_RBUTTON 2 The right mouse button was pressed also. MK_SHIFT 4 The &lt;Shift&gt; key was pressed. MK_CONTROL 8 The &lt;ctrl&gt; key was pressed. MK_MBUTTON 16 The middle mouse button was pressed.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">This method is called whenever the left mouse button is pushed down. lButtonDown() will check to see if the bLClicked instance variable contains a code block. If that is the case the codeblock will be called with the parameters LButtonDown() has received.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>LButtonUp&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Action to be performed when releasing the mouse
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">  </span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">LButtonDown( nRow, nCol, nKeyFlags ) \\ Nil
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">  </span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">For a description of the parameters take a look at the IButtonDown()method
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">This method is called by the eventhandler of the control as soon as the left mouse button is release and the cursor was on the control. It should NOT be called by the programmer directly.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>MouseMove&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Action to be performed when moving the mouse over
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">  </span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">MouseMove( nRow, nCol, nKeyFlags ) \\ Nil
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">  </span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">For a description of the parameters take a look at the lButtonDown()  method
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"> This method is called by the eventhandler of the control as soon as the mouse moves over the control. It should NOT be called by the programmer directly. The MouseMove() method handles the setting of a message on the message bar if it is defined for the particular control as well as the changing of the cursor if another cursor is defined for this control.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>KeyChar&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Action to be performed when pressing a key
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">  </span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">KeyChar( &lt;nKey&gt;, &lt;nFlags&gt; ) \\ 0 or Nil
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>&lt;nKey&gt;</b> The value of the key pressed  <b>&lt;nFlags&gt; </b>Specifies the repeat count, scan code, extended-key flag, context code, previous key-state flag, and transition-state flag, For more information on these flags please consult the MS-Windows API documentation.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">  </span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The KeyChar() method returns either 0 or Nil. It will return 0 if it has handled the keystrokes and it will return the value of it's ancestors (TWindow) KeyChar() method if it has passed the parameters to that KeyChar() method
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">This method handles all the WM_CHAR messages Windows sends to this particular object. This method receives both the keycode and a set of flags which can be used to determine more about the keystroke.  For controls it will handle the messages relating the &lt;Tab&gt; and the &lt;Shift&gt; &lt;Tab&gt; keystrokes.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>ForWhen&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">WHEN clauses control
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">  </span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">ForWhen() \\ Nil
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">This method is called when this control loses focus. The ForWhen() method will check all the ::bWhen() clauses of the controls that are also associated to the window/dialog that this particular control is associated to, and it will handle the keystroke that forced this control to lose focus. It does this checking to see if any of them should be enabled/disabled as result of the value that is stored in this control. This method should NOT be called by the programmer. it is for internal use ONLY.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Display&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Displays the control. Use :Refresh() to force repaint
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">  </span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Display() \\ 0
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">This method is a VIRTUAL method i.e. when called from a TControl object it will do nothing. However it is added here to make the most of the polymorhism that is a big part of Object Oriented Programming. The purpose of this method is to paint the control and this method is called by the eventhandler. It should NOT be called by the programmer. If you want to repaint a control use the Refresh() method.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Paint&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Draws the control. This process occurs inside Display.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">  Paint() \\ Nil
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">This method is a VIRTUAL method i.e. when called from a TControl object it will do nothing. However it is added here to make the most of the polymorhism that is a big part of Object Oriented Programming. The purpose of this method is to paint the control and this method is called by the eventhandler. It should NOT be called by the programmer. If you want to repaint a control use the Refresh() method.
+<br>
+<b>
+<br>
+</b><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Redefine&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Constructor from resources&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SysCommand&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Handle system commands sent to the control
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">  </span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">SysCommand( &lt;nType&gt;, &lt;nLoWord&gt;, &lt;nHiWord&gt; ) \\Nil
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">This method is called by the eventhandler whenever the control receives a WM_SYSCOMMAND message form MS-Windows. It should therefore NOT be called by the programmer. It would be beyond the scope of This Norton Guide to completely describe the parameters. If you are interested in this method or if you want to change this method for a particular command be sure that you carefully read the documentation on the WM_SYSCOMMAND message. These messages are &nbsp;&nbsp;&nbsp;documented in any book/HLP file that describes the MS-Windows API.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SysChar&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">WM_SYSCHAR event handler
+<br>
+</span></span></span>
+
+</body>
+</html>
+

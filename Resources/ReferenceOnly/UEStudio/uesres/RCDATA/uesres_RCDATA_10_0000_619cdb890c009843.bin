@@ -1,0 +1,537 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN"
+"HTTP://WWW.W3.ORG/TR/HTML4/STRICT.DTD">
+<html>
+ <head>
+  <meta http-equiv="Content-type" content="text/html;charset=UTF-8">
+  <script src="res://uesres.dll/Javascript/#547"></script>
+  <style type="text/css">
+
+   * {
+    margin: 0;
+    padding: 0;
+    border: none;
+    font-family: Arial, Helvetica, sans-serif;
+    overflow:auto;
+   }
+
+   body {
+    margin: 0;
+    padding: 0;
+    text-align: left;
+    background: #000000 url('res://uesres.dll/PNG/#537') no-repeat center top;
+    background-position: 0px -128px;
+   }
+
+   #headertable {
+    height: 128px;
+    table-layout: fixed;
+    margin: 0 auto 31px auto;
+    background: transparent url('res://uesres.dll/PNG/#536') no-repeat center top;
+    display:none;
+    /*border: 1px solid #FFFFFF;*/
+   }
+
+   #headertable td {
+    padding: 6px;
+   }
+
+   h1, h2, h3 {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: normal;
+    letter-spacing: -1px;
+   }
+
+   h1 {
+    color: #f8d94a;
+    font-size: 190%;
+    line-height: 85%;
+   }
+
+   h2 {
+    color: #a8a5a0;
+    font-style: italic;
+    font-size: 90%;
+   }
+
+   h3 {
+    display: block;
+    margin: 0 0 1px 0;
+    padding: 0;
+    color: #9f9f9f;
+    font-size: 130%;
+    line-height: 130%;
+    border-bottom: 1px solid #444444;
+   }
+
+   .selecttable {
+     table-layout: fixed;
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+     /*width: 460px;*/
+     /*border: 1px solid #FFFFFF;*/
+   }
+
+   .selecttable td {
+    margin: 0;
+    padding: 0;
+    /*border: 1px solid #FFFFFF;*/
+   }
+
+   /*.selecttable th {
+    border: 1px solid #FFFFFF;
+   }*/
+
+   .keyword {
+    font-weight: bold;
+    color: #d5b520;
+   }
+
+   .helptext {
+    display: block;
+    font-size: 70%;
+    font-style: italic;
+    color: #626262;
+    margin: 0;
+    padding: 0;
+    line-height: 115%;
+   }
+
+   .selecttable td.options {
+    color: #9f9f9f;
+    font-size: 82%;
+    line-height: 170%;
+    font-weight: bold;
+   }
+   
+   .layout-name-sytle {
+    color: #9f9f9f;
+    font-size: 82%;
+    line-height: 170%;
+    font-weight: bold;
+   }
+   
+   .nothanks {
+    display: block;
+    font-size: 90%;
+    font-weight: normal;
+   }
+   
+   .description {
+    display: block;
+    width: 115px;
+    margin: 0;
+    padding: 0;
+    color: #626262;
+    font-size: 80%;
+    font-weight: normal;
+    line-height: 95%;
+    overflow:visible;
+   }
+   
+   .scroll-button-area {
+     margin: 0;
+     padding: 5px;
+     width:13px;
+     /*border: 1px solid #FFFFFF;*/
+   }
+
+   #scroll-layout-left a {
+     background-image:url('res://uesres.dll/PNG/#541');
+     background-repeat:no-repeat;
+     display:block;
+     height:16px;
+     text-decoration:none;
+     margin: auto;
+     overflow:hidden;
+   }
+   
+   #scroll-layout-left a.item1 {
+    background-position:0px -17px;)
+   }
+   #scroll-layout-left a:hover.item1 {
+    background-position:0px -0px;)
+   }
+
+   #scroll-layout-right a {
+     background-image:url('res://uesres.dll/PNG/#542');
+     background-repeat:no-repeat;
+     display:block;
+     height:16px;
+     text-decoration:none;
+     margin: auto;
+     overflow:hidden;
+   }
+   
+   #scroll-layout-right a.item2 {
+    background-position:0px -17px;)
+   }
+   #scroll-layout-right a:hover.item2 {
+     background-position:0px -0px;)
+   }
+
+   #scroll-theme-left a {
+     background-image:url('res://uesres.dll/PNG/#541');
+     background-repeat:no-repeat;
+     display:block;
+     height:16px;
+     text-decoration:none;
+     margin: auto;
+     overflow:hidden;
+   }
+   
+   #scroll-theme-left a.item1 {
+    background-position:0px -17px;)
+   }
+   #scroll-theme-left a:hover.item1 {
+    background-position:0px -0px;)
+   }
+
+   #scroll-theme-right a {
+     background-image:url('res://uesres.dll/PNG/#542');
+     background-repeat:no-repeat;
+     display:block;
+     height:16px;
+     text-decoration:none;
+     margin: auto;
+     overflow:hidden;
+   }
+   
+   #scroll-theme-right a.item2 {
+    background-position:0px -17px;)
+   }
+   #scroll-theme-right a:hover.item2 {
+     background-position:0px -0px;)
+   }
+   
+   .option-div {
+    margin: 0px 0px 0px 0px;
+    height: 1px;
+    width: 0px;
+    overflow: hidden;
+   }
+   
+   #theme-table {
+     box-sizing: border-box;
+   }
+
+   #submit {
+    width: 460px;
+    margin: 20px auto;
+    text-align: right;
+   }
+
+   #submit input[type="submit"] {
+    display: block;
+    float: right;
+    width: 112px;
+    margin: 0;
+    padding: 0;
+    color: #000000;
+    font-size: 90%;
+    text-align: center;
+    line-height: 27px;
+    background: #fec007 url('res://uesres.dll/PNG/#535') repeat-x center top;
+    border: 1px solid #8d8659;
+   }
+
+  </style>
+  
+  <title></title>
+ 
+  <script>
+    function SetOptionWidth()
+    {
+      var newvar = $('#scroll-layout').width();
+      $(".options").css({"min-width": newvar/3});
+      $(".option-div").width(newvar/3);
+      $(".theme-cell").width(newvar/3);
+      $(".dynamic_theme_layout").width(newvar/3);
+      $('#scroll-layout').width(newvar);
+      $('#scroll-theme').width(newvar);
+    }
+  </script>  
+ </head>
+
+ <body onload="SetOptionWidth()">
+
+   <!-- BEGIN header table-->
+  <table id="headertable" cellpadding="0" cellspacing="0">
+   <tr id="headerrow">
+    <td width="90" align="right" valign="middle">
+     <img src="res://uesres.dll/PNG/#538" alt="" title="">
+    </td>
+    <td width="3" align="center" valign="middle">
+     <img src="res://uesres.dll/PNG/#539" alt="" title="">
+    </td>
+    <td align="left" valign="middle">
+      <h1 id="header1">&iquest;C&oacute;mo desea su UltraEdit?</h1>
+      <h2 id="header2">En dos r&aacute;pidos pasos, puede dar a UltraEdit el aspecto que desea.</h2>
+    </td>
+   </tr>
+  </table>
+  <!-- END header table-->
+  
+  <div id="spacer">&nbsp;</div>
+
+  <!-- BEGIN "Select layout" table-->
+  <div id="section-layout">
+    <table class="selecttable" cellpadding="0" cellspacing="0">
+      <colgroup>
+        <col span="1">
+        <col span="1">
+        <col span="1">
+      </colgroup>
+      <tr>
+        <td valign="bottom" align="center" rowspan="3">
+          <div id="scroll-layout-left" class="scroll-button-area">
+            <a href="#" id="button-scroll-layout-left" class="item1" >&nbsp;</a>
+          </div>
+        </td>
+        <td width="80%">
+          <h3>Seleccione su <span class="keyword">dise&ntilde;o</span></h3>
+        </td>
+        <td valign="bottom" align="center" rowspan="3">
+          <div id="scroll-layout-right" class="scroll-button-area">
+            <a href="#" id="button-scroll-layout-right" class="item2">&nbsp;</a>
+          </div>
+        </td>        
+      </tr>
+      <tr>
+        <td>
+          <div class="helptext">Puede mostrar u ocultar las barras de herramientas y paneles desde el men&uacute; Ver.</div>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <div id="scroll-layout" class="scroll-layout-area" style="overflow:hidden;">
+            <table width="100%" id="layout-table" cellpadding="0" cellspacing="0">
+              <tr id="layout-options">
+                <td class="options">
+                  <input type="radio" id="layout1" class="layout-name-style" name="layout" value="Lean" checked> Lean<br>
+                </td>
+                <td class="options">
+                  <div style="margin-left:17px">
+                    <input type="radio" id="layout2" class="layout-name-style" name="layout" value="Balanced"> Balanced<br>
+                  </div>
+                </td>
+                <td class="options">
+                  <div style="margin-left:35px">
+                    <input type="radio" id="layout3" class="layout-name-style" name="layout" value="Multi-Window"> Multi-Window<br>
+                  </div>
+                </td>
+              </tr>
+              <tr id="layout-options">
+                <td align="left" class="options">
+                  <img src="res://uesres.dll/PNG/#532" alt="" title="Lean layout" width="111" height="70" >
+                  <div class="option-div"></div>
+                </td>
+                <td align="center" class="options">
+                  <img src="res://uesres.dll/PNG/#531" alt="" title="Balanced layout" width="111" height="70" >
+                  <div class="option-div"></div>
+                </td>
+                <td align="right" class="options">
+                  <img src="res://uesres.dll/PNG/#533" alt="" title="Multi-Window layout" width="111" height="70" >
+                  <div class="option-div"></div>
+                </td>
+              </tr>              
+            </table>  
+          </div>
+        </td>
+      </tr>
+      <tr>
+        <td></td>
+        <td class="options">
+          <div id="keepexistinglayout" class="nothanks">o
+            <input type="radio" id="existinglayout" name="layout" value="keepexisting"> <strong>Conservar mi dise&ntilde;o existente</strong><br>
+          </div>
+        </td>
+        <td></td>
+      </tr>
+    </table>
+  </div>
+  <!-- END "Select your layout" table -->
+  <br>
+   <!-- BEGIN "Select theme" table-->
+  <div id="section-theme">
+    <table class="selecttable" cellpadding="0" cellspacing="0">
+      <colgroup>
+        <col span="1">
+        <col span="1">
+        <col span="1">
+      </colgroup>
+      <tr>
+        <td valign="middle" align="center" rowspan="4">
+          <div id="scroll-theme-left" class="scroll-button-area">
+            <a href="#" id="button-scroll-theme-left" class="item1">&nbsp;</a>
+          </div>
+        </td>
+        <td width="80%">
+          <h3>Seleccione su <span class="keyword">tema</span></h3>
+        </td>
+        <td valign="middle" align="center" rowspan="4">
+          <div id="scroll-theme-right" class="scroll-button-area">
+            <a href="#" id="button-scroll-theme-right" class="item2">&nbsp;</a>
+          </div>
+        </td>        
+      </tr>
+      <tr>
+        <td>
+          <div class="helptext">Elija m&aacute;s temas en el men&uacute; Ver -&gt; Temas.</div>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <div id="scroll-theme" class="scroll-theme-area" style="overflow:hidden;">
+            <table width="100%" id="theme-table" cellpadding="0" cellspacing="0">
+              <tr id="scroll-theme-content">
+                <td class="options" align="left" valign="top">
+                  <table class="theme-cell" cellpadding="0" cellspacing="0">
+                    <tr>
+                      <td>
+                        <input type="radio" id="theme1" name="theme" value="Classic"> Classic<br>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <div id="theme-desc-1" class="description">marcos y colores est&aacute;ndar de Windows, panel de edici&oacute;n cl&aacute;sico</div>
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+                <td class="options" align="center" valign="top">
+                  <table class="theme-cell" cellpadding="0" cellspacing="0">
+                    <tr>
+                      <td align="left">
+                        <div style="margin-left:17px">
+                          <input type="radio" id="theme2" name="theme" value="Slate" checked> Slate
+                        </div>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td align="left">
+                        <div style="margin-left:17px">
+                          <div id="theme-desc-2" class="description">Panel de edici&oacute;n y marcos oscuros, interfaz despejada</div>
+                        </div>
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+                <td class="options" align="right" valign="top">
+                  <table class="theme-cell" cellpadding="0" cellspacing="0">
+                    <tr>
+                      <td align="left">
+                        <div style="margin-left:35px">
+                          <input type="radio" id="theme3" name="theme" value="Midnight"> Midnight
+                        </div>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td align="left">
+                        <div  style="margin-left:35px">
+                          <div id="theme-desc-3" class="description">Panel de edici&oacute;n y marcos claros, interfaz despejada</div>
+                        </div>
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+            </table>  
+          </div>
+        </td>
+      </tr>
+      <tr>
+        <td class="options">
+          <div id="keepexistingtheme" class="nothanks">o
+            <input type="radio" id="existingtheme" name="theme" value="keepexisting"> <strong>Conservar mis ajustes de color existentes</strong><br>
+           </div>
+        </td>
+      </tr>
+    </table>
+  </div>   
+  
+  <div id="submit">
+   <input type="submit" id="go" value="Ir &raquo;">
+  </div>
+
+  <script>
+    var currentLayoutPage = 0;
+    var currentThemePage = 0;
+    var numOfLayoutPages = 0;
+    var numOfThemePages = 0;
+     $('#button-scroll-layout-left').click(function() {
+        event.preventDefault ? event.preventDefault() : event.returnValue = false;
+        if (currentLayoutPage == 0) {
+          return;
+        }
+        --currentLayoutPage;
+        $('#layout-table').animate({
+          marginLeft: "+=" + $('#scroll-layout').width() + "px"
+        }, "fast");
+     });
+     $('#button-scroll-layout-right').click(function() {
+        event.preventDefault ? event.preventDefault() : event.returnValue = false;
+        if (currentLayoutPage == numOfLayoutPages - 1) {
+          return;
+        }
+        ++currentLayoutPage;
+        $('#layout-table').animate({
+          marginLeft: "-=" + $('#scroll-layout').width() + "px"
+        }, "fast");
+     });
+     $('#button-scroll-theme-left').click(function() {
+        event.preventDefault ? event.preventDefault() : event.returnValue = false;
+        if (currentThemePage == 0) {
+          return;
+        }
+        --currentThemePage;
+        $('#theme-table').animate({
+          marginLeft: "+=" + $('#scroll-theme').width() + "px"
+        }, "fast");
+     });
+     $('#button-scroll-theme-right').click(function() {
+        event.preventDefault ? event.preventDefault() : event.returnValue = false;
+        if (currentThemePage == numOfThemePages - 1) {
+          return;
+        }
+        ++currentThemePage;
+        $('#theme-table').animate({
+          marginLeft: "-=" + $('#scroll-theme').width() + "px"
+        }, "fast");
+     });
+     function IncrementLayoutPages()
+     {
+       numOfLayoutPages++;
+     }
+     function IncrementThemePages()
+     {
+       numOfThemePages++;
+     }
+     function HideScrollArrows()
+     {
+       $('#scroll-layout-left a').width(0);
+       $('#scroll-layout-left a').height(0);
+       $('#scroll-layout-right a').width(0);
+       $('#scroll-layout-right a').height(0);
+       $('#scroll-theme-left a').width(0);
+       $('#scroll-theme-left a').height(0);
+       $('#scroll-theme-right a').width(0);
+       $('#scroll-theme-right a').height(0);
+     }
+     function ShowHeadTable()
+     {
+       $('#headertable').show();
+       $('#spacer').hide();
+       $('body').css('background-position','0px 0px');
+     }
+     function GetDocumentHeight()
+     {
+       return document.documentElement.scrollHeight;
+     }
+  </script>
+
+ </body>
+
+</html>

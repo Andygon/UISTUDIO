@@ -1,0 +1,333 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<html>
+<head>
+   <title>WinExec()</title>
+   <meta name="generator" content="Help & Manual">
+   <meta name="keywords" content="WinExec()">
+</head>
+
+
+
+<body bgcolor="#FFFFE1">
+
+
+<table width="100%" border="0" cellspacing="0" cellpadding="2" bgcolor="#C0C0C0">
+  <tr>
+    <td align="left">
+      
+<span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+<span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><b>WinExec()
+<br>
+</b></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><b> 
+<br>
+</b></span></span></span>
+    </td>
+    <td align="right">
+     <font face="Arial" size="2">
+     <a href="windowfrompoint().htm">Previous</a>&nbsp;
+     <a href="introduction.htm">Top</a>&nbsp;
+     <a href="winhelp().htm">Next</a>
+     </font>
+    </td>
+  </tr>
+</table>
+<br>
+
+
+<span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><b> 
+<br>
+</b><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><b>
+<br>
+</b></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><b> 
+<br>
+</b></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">Executes another Windows application
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>Syntax:</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">              
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+ 
+<br>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000">WinExec(&nbsp;&lt;nCmdLine&gt;,&nbsp;&lt;nCmdShow&gt;&nbsp;)&nbsp;--&gt;&nbsp;hInstance
+&nbsp;<br>
+</span></span></span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Courier New; font-size:10pt; color:#800000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#800000"> 
+&nbsp;<br>
+</span></span></span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#800000"></span></td></tr></table><span style="font-family:Helvetica,Arial; font-size:1pt; color:#800000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#800000"> 
+<br>
+</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000">
+<br>
+</span></span></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#800000"> 
+<br>
+</span></span></span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>Parameters:
+<br>
+</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#0000FF"><b> 
+<br>
+</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>
+<br>
+</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#0000FF"><b> 
+<br>
+ 
+<br>
+</b><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#0000FF"></span></span></span></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><b><i>&lt;nCmdLine&gt;</i></b>   A string that contains the command line to execute. If it does not contains a path,  then Windows searches in this order:
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></td></tr></table><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+ 
+<br>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="51"></td><td width="35"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">1</span></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">&nbsp;&nbsp;&nbsp;The current directory.
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="51"></td><td width="35"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="51"></td><td width="35"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></td><td></td></tr></table><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></td></tr></table><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="51"></td><td width="35"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">2</span></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">&nbsp;&nbsp;&nbsp;The Windows directory (the directory containing WIN.COM); the GetWinDir() function retrieves the path of this directory.
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="51"></td><td width="35"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="51"></td><td width="35"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></td><td></td></tr></table><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></td></tr></table><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="51"></td><td width="35"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">3</span></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">&nbsp;&nbsp;&nbsp;The Windows system directory (the directory containing such system files as GDI.EXE); the GetSysDir() function retrieves the path of this directory.
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="51"></td><td width="35"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="51"></td><td width="35"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></td><td></td></tr></table><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></td></tr></table><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="51"></td><td width="35"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">4</span></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">&nbsp;&nbsp;&nbsp;The directory containing the executable file for the current task; the GetModuleFileName function retrieves the path of this directory.
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="51"></td><td width="35"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="51"></td><td width="35"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></td><td></td></tr></table><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></td></tr></table><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="51"></td><td width="35"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">5</span></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">&nbsp;&nbsp;&nbsp;The directories listed in the PATH environment variable.
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="51"></td><td width="35"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="51"></td><td width="35"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></td><td></td></tr></table><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></td></tr></table><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="51"></td><td width="35"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">6</span></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">&nbsp;&nbsp;&nbsp;The directories mapped in a network.
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="51"></td><td width="35"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="51"></td><td width="35"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></td><td></td></tr></table><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+ 
+<br>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><b><i>&lt;nCmdShow&gt;</i></b>    Specifies how the windows application has to be shown. See ShowWindow() for a description of all possible values.
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></td></tr></table><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>Returns:
+<br>
+</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#0000FF"><b> 
+<br>
+</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>
+<br>
+</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#0000FF"><b> 
+<br>
+</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#0000FF"><b> 
+<br>
+</b><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#0000FF"></span></span></span></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><b><i>&lt;hInstance&gt;</i></b>    The return value identifies the instance of the loaded module, if the function is successful. Otherwise, the return value is an error value less than 32:
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></td></tr></table><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+&nbsp;&nbsp;&nbsp;</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">0&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">System was out of memory, executable file was corrupt, or relocations were invalid.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">&nbsp;&nbsp;&nbsp;</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">2&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">File was not found.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">&nbsp;&nbsp;&nbsp;</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">3&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">Path was not found.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">&nbsp;&nbsp;&nbsp;</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">5&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">Attempt was made to dynamically link to a task, or there was a sharing or  network-protection error.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">&nbsp;&nbsp;&nbsp;</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">6&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">Library required separate data segments for each task.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">&nbsp;&nbsp;&nbsp;</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">8&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">There was insufficient memory to start the application.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">&nbsp;&nbsp;&nbsp;</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">10&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">Windows version was incorrect.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">&nbsp;&nbsp;&nbsp;</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">11&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">Executable file was invalid. Either it was not a Windows application or there was an error in the .EXE image.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">&nbsp;&nbsp;&nbsp;</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">12&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">Application was designed for a different operating system.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">&nbsp;&nbsp;&nbsp;</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">13&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">Application was designed for MS-DOS 4.0.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">&nbsp;&nbsp;&nbsp;</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">14&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">Type of executable file was unknown.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">&nbsp;&nbsp;&nbsp;</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">15&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">Attempt was made to load a real-mode application (developed for an earlier version  of Windows).&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">&nbsp;&nbsp;&nbsp;</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">16&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">Attempt was made to load a second instance of an executable file containing multiple data segments that were not marked read-only.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">&nbsp;&nbsp;&nbsp;</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">19&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">Attempt was made to load a compressed executable file. The file must be decompressed before it can be loaded.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">&nbsp;&nbsp;&nbsp;</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">20&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">Dynamic-link library (DLL) file was invalid.  One of the DLLs required to run this  application was corrupt.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">&nbsp;&nbsp;&nbsp;</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">21&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">Application requires 32-bit extensions.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>Observations:</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">       
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+ 
+<br>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">The LoadModule() function provides an alternative method for running an application.
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></td></tr></table><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>Sample:</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">             
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+ 
+<br>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">SAMPLES\\FwBrow.prg
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></td></tr></table><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>Source Code:</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">        
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="101"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span></span></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="101"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="101"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="101"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="101"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="101"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="101"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></td></tr></table><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="51"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">SOURCE\\WINAPI\\WinExec.c
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="51"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span></td></tr></table><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="101"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span></span></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="101"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></td></tr></table><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>See also:</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">           
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+ 
+<br>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">ShowWindow() LoadModule()
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></td></tr></table><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span></span></span>
+
+</body>
+</html>

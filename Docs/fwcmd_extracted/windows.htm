@@ -1,0 +1,106 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<script type="text/javascript" src="helpman_topicinit.js"></script>
+
+   <title>Windows</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="Windows" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+</head>
+<body style="margin:0px 0px 0px 0px; background:#FFFFE1;">
+
+
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%; background:#D4D0C8;">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <p class="p_Heading1"><span class="f_Heading1">Windows</span></p>
+
+    </td>
+    <td style="text-align:right">
+     <span style="font-size:9pt">
+     <a href="introduction.htm">Top</a>&nbsp;
+     <a href="vbxs.htm">Previous</a>&nbsp;
+     <a href="yacc.htm">Next</a>
+     </span>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p><span class="f_Heading1">&nbsp;</span></p>
+<p><span style="font-weight: bold;">Creating a new Window:</span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">DEFINE WINDOW</span> <span style="font-weight: bold;">&lt;oWnd&gt;</span> ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ FROM <span style="font-weight: bold;">&lt;nTop&gt;, &lt;nLeft&gt;</span> TO <span style="font-weight: bold;">&lt;nBottom&gt;, &lt;nRight&gt;</span> [ PIXEL ] ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ TITLE <span style="font-weight: bold;">&lt;cTitle&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ <span style="font-weight: bold;">&lt;color:</span> COLOR, COLORS&gt; <span style="font-weight: bold;">&lt;nClrFore&gt;</span> [,<span style="font-weight: bold;">&lt;nClrBack&gt;</span>] ];</p>
+<p style="margin: 0px 0px 0px 94px;">[ OF <span style="font-weight: bold;">&lt;oParent&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ BRUSH <span style="font-weight: bold;">&lt;oBrush&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ CURSOR <span style="font-weight: bold;">&lt;oCursor&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ICON&nbsp; <span style="font-weight: bold;">&lt;oIcon&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ MENU <span style="font-weight: bold;">&lt;oMenu&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ STYLE <span style="font-weight: bold;">&lt;nStyle&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ BORDER [ NONE | SINGLE ] ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ NOSYSMENU | NO SYSMENU ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ NOCAPTION | NO CAPTION | NO TITLE ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ NOICONIZE | NOMINIMIZE ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ NOZOOM | NO ZOOM | NOMAXIMIZE | NO MAXIMIZE ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ VSCROLL | VERTICAL SCROLL ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ HSCROLL | HORIZONTAL SCROLL ]</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oWnd&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A reference to the Window Object. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nTop&gt;, &lt;nLeft&gt;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;</span>Window coordinates on screen. We simulate text coordinates. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nBottom&gt;, &lt;nRight&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span></p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cTitle&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The title of the Window. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oParent&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A reference to the Parent Window. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oBrush&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An already created Brush Object to be used as background of the Window. Use DEFINE BRUSH ... to create it. This parameter is optional. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oCursor&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A reference to the Cursor Object to display over this control. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oIcon&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A reference to an Icon Object to be used by the Window. Use DEFINE ICON ... to create it. This parameter is optional. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oMenu&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An already created Menu Object. Use MENU ... ENDMENU inside a function as in examples. This parameter is optional. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nStyle&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A numeric value which indicates a special API style. [ Just for advanced FiveWin users.] &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nClrFore&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The colors to use for the windows. They may be numeric RGB colors &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nClrBack&gt;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>or xBase string colors. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold;">Activating a Window&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">ACTIVATE WINDOW</span> <span style="font-weight: bold;">&lt;oWnd&gt;</span> ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ICONIZED | NORMAL | MAXIMIZED ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON LEFT CLICK <span style="font-weight: bold;">&lt;uLClick&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON LBUTTONUP <span style="font-weight: bold;">&lt;uLButtonUp&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON RIGHT CLICK <span style="font-weight: bold;">&lt;uRClick&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON MOVE <span style="font-weight: bold;">&lt;uMove&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON RESIZE <span style="font-weight: bold;">&lt;uResize&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON PAINT <span style="font-weight: bold;">&lt;uPaint&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON KEYDOWN <span style="font-weight: bold;">&lt;uKeyDown&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON INIT <span style="font-weight: bold;">&lt;uInit&gt;</span> ]</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON UP <span style="font-weight: bold;">&lt;uUp&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON DOWN <span style="font-weight: bold;">&lt;uDown&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON PAGEUP <span style="font-weight: bold;">&lt;uPgUp&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON PAGEDOWN <span style="font-weight: bold;">&lt;uPgDn&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON LEFT <span style="font-weight: bold;">&lt;uLeft&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON RIGHT <span style="font-weight: bold;">&lt;uRight&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON PAGELEFT <span style="font-weight: bold;">&lt;uPgLeft&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON PAGERIGHT <span style="font-weight: bold;">&lt;uPgRight&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON DROPFILES <span style="font-weight: bold;">&lt;uDropFiles&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 94px;">[ VALID <span style="font-weight: bold;">&lt;uValid&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 94px;">&nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oWnd&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A reference to the Window Object. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uLClick&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An action to be performed when the left button of the mouse is clicked over the Window.</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uRClick&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An action to be performed when the right button of the mouse is clicked over the Window.</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uMove&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An action to be performed every time the Window is moved. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uResize&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An action to be performed every the Window is resized. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uPaint&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An action, generally drawing action, to be performed every the Window is painted. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uKeyDown&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;</span>An action to be performed every a key is pressed being the Window focused.</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uInit&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An action to be performed, generally some initialization, when the Window is being initialized. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p>&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

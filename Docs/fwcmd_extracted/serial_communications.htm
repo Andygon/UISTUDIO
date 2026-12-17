@@ -1,0 +1,85 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<script type="text/javascript" src="helpman_topicinit.js"></script>
+
+   <title>Serial Communications</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="Serial Communications" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+</head>
+<body style="margin:0px 0px 0px 0px; background:#FFFFE1;">
+
+
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%; background:#D4D0C8;">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <p class="p_Heading1"><span class="f_Heading1">Serial Communications</span></p>
+
+    </td>
+    <td style="text-align:right">
+     <span style="font-size:9pt">
+     <a href="introduction.htm">Top</a>&nbsp;
+     <a href="topic194.htm">Previous</a>&nbsp;
+     <a href="set_multiple.htm">Next</a>
+     </span>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p><span class="f_Heading1">&nbsp;</span></p>
+<p><span style="font-weight: bold;">Communications commands</span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 47px;"><span style="color: #0000ff;">DEFINE COMM</span> <span style="font-weight: bold;">&lt;oComm&gt;</span></p>
+<p style="margin: 0px 0px 0px 95px;">[ STOP <span style="font-weight: bold;">&lt;nStop&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ BAUD <span style="font-weight: bold;">&lt;nBaud&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ PARITY <span style="font-weight: bold;">&lt;cParity&gt;</span> ];</p>
+<p style="text-indent: -18px; margin: 0px 0px 0px 113px;">[ INSIZE <span style="font-weight: bold;">&lt;nInQueue&gt; </span>];</p>
+<p style="text-indent: -18px; margin: 0px 0px 0px 113px;">[ OUTSIZE <span style="font-weight: bold;">&lt;nOutQueue&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ DEVICE <span style="font-weight: bold;">&lt;nDevice&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ DATA <span style="font-weight: bold;">&lt;nData&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 95px;">&nbsp;</p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">DEFINE LPT</span> <span style="font-weight: bold;">&lt;oComm&gt;</span></p>
+<p style="margin: 0px 0px 0px 95px;">[ STOP <span style="font-weight: bold;">&lt;nStop&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ BAUD <span style="font-weight: bold;">&lt;nBaud&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ PARITY <span style="font-weight: bold;">&lt;cParity&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ INSIZE <span style="font-weight: bold;">&lt;nInQueue&gt; </span>];</p>
+<p style="margin: 0px 0px 0px 95px;">[ OUTSIZE <span style="font-weight: bold;">&lt;nOutQueue&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ DEVICE <span style="font-weight: bold;">&lt;nDevice&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ DATA <span style="font-weight: bold;">&lt;nData&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 95px;">&nbsp;</p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">WRITE COMM</span> <span style="font-weight: bold;">&lt;oComm&gt;</span> STRING <span style="font-weight: bold;">&lt;cString&gt;</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">CLOSE COMM</span> <span style="font-weight: bold;">&lt;oComm&gt;</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">SETUP COMM</span> <span style="font-weight: bold;">&lt;oComm&gt;</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">BREAK COMM</span> <span style="font-weight: bold;">&lt;oComm&gt;</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">UNBREAK COMM</span> <span style="font-weight: bold;">&lt;oComm&gt;</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">FLUSH COMM</span> <span style="font-weight: bold;">&lt;oComm&gt;</span> NUMBER&nbsp; <span style="font-weight: bold;">&lt;nNumber&gt;</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">ESCAPE COMM</span> <span style="font-weight: bold;">&lt;oComm&gt;</span> NUMBER <span style="font-weight: bold;">&lt;nCode&gt;</span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oComm&gt;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The variable to hold this object. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nNumber&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Number of queue to flush. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nData&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Number of bits. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nCode&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Escape code to send. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cString&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A text to send. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nDevice&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Device number. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nBaud&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Bauds speed. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nOutQueue&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Size of the out queue in bytes. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cParity&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Parity &quot;y&quot; yes or &quot;n&quot; no. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nStop&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Number of stop bytes. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p>&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

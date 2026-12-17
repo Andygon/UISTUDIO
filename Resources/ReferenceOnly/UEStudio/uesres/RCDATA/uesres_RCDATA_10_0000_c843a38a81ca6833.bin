@@ -1,0 +1,106 @@
+﻿/*
+
+"loc_langs" - the object holding all items that need localizations
+
+In order for translations to work, the string in HTML source
+should be encapsulated in a <span> with a class set to "l_"
+PLUS the unique name of the sub-object containing its
+translations.
+
+For example, to translate "Install all" in HTML source, find
+(or add) that sub-item in the langs object.  It already
+exists with a name of "installAll".  Therefore the <span>
+surrounding the text in the HTML source should be assigned a
+class of "l_installAll". Example:
+
+    <span class="l_installAll">Install all</span>
+
+It's easy enough to add new translated strings.  Simply copy
+one of the existing below, give it a unique name, and enter
+the translated strings.  Then add the "l_" + unique name
+class to a <span> around the original string in the HTML
+source.
+*/
+
+loc_supportedLangs = [
+"en", // English
+"ptb", // Portuguese (Brazilian)
+"de", // German
+"fr", // French
+"es", // Spanish
+"it", // Italian
+"ko", // Korean
+"jp", // Japanese
+"ch", // Chinese (Simplified)
+"cht" // Chinese (Traditional)
+];
+
+loc_langs = {
+
+
+  notGenuineTitle: {
+    en: 'This copy of <span id="productName"></span> is not genuine.',
+    ptb: 'Esta cópia do <span id="productName"></span> não é genuína.',
+    de: 'Diese Kopie von <span id="productName"></span> ist nicht echt.',
+    fr: 'Cette copie de <span id="productName"></span> n\'est pas authentique.',
+    es: 'Esta copia de <span id="productName"></span> no es legal.',
+    it: 'Questa copia di  <span id="productName"></span> non è originale.',
+    ko: '이 <span id="productName"></span> 복제본은 정품이 아닙니다.',
+    jp: '<span id="productName"></span>のこのコピーは不正です。',
+    ch: '此 <span id="productName"></span> 副本不是正版。',
+    cht: '此 <span id="productName"></span> 並非正版。'
+  },
+
+  notGenuineSubtitle: {
+    en: 'The license validation check has failed.',
+    ptb: 'A verificação de validação da licença falhou.',
+    de: 'Die Validierung ist fehlgeschlagen.',
+    fr: 'Le contrôle de validation de licence a échoué.',
+    es: 'Se ha producido un error al comprobar la validación de la licencia.',
+    it: 'La verifica di convalida della licenza non è riuscita.',
+    ko: '라이센스 확인에 실패했습니다.',
+    jp: 'ライセンス検証に不合格になりました。',
+    ch: '许可证验证检查失败。',
+    cht: '授權驗證檢查失敗。'
+  },
+
+  notGenuineParagraphText: {
+    en: 'We have detected that the software may be corrupted and the license is not valid.',
+    ptb: 'Foi detectado que o software pode estar corrompido ou que a licença não é válida.',
+    de: 'Wir haben festgestellt, dass die Software möglicherweise beschädigt und die Lizenz ungültig ist.',
+    fr: 'Nous avons détecté que le logiciel pouvait être corrompu et la licence invalide.',
+    es: 'Hemos detectado que el software puede estar dañado y que la licencia no es válida.',
+    it: 'È stato rilevato che il software in uso potrebbe essere corrotto e la licenza non valida.',
+    ko: '본 소프트웨어는 파손되었을 수 있으며 라이센스가 더 이상 유효하지 않습니다.',
+    jp: 'このソフトウェアは破損している事を検出しました。ライセンスは有効ではない。',
+    ch: '我们检测到软件可能已损坏且许可证无效。',
+    cht: '我們已偵測到軟體可能已經損毀，且授權是無效的。'
+  },
+
+  btnResolve: {
+    en: 'Resolve now',
+    ptb: 'Resolver agora',
+    de: 'Jetzt beheben',
+    fr: 'Résoudre maintenant',
+    es: 'Resolver ahora',
+    it: 'Risolvi ora',
+    ko: '지금 문제 해결',
+    jp: '今すぐ解決して下さい',
+    ch: '立即解决',
+    cht: '立刻解決'
+  },
+
+  enterKey: {
+    en: 'Enter authorized key',
+    ptb: 'Insira a chave autorizada',
+    de: 'Autorisierten Schlüssel eingeben',
+    fr: 'Saisir une clé autorisée',
+    es: 'Introducir clave autorizada',
+    it: 'Inserire una chiave di licenza valida',
+    ko: '인증키 입력',
+    jp: '正規なライセンスキーを入力して下さい',
+    ch: '输入授权密钥',
+    cht: '請輸入授權金鑰'
+  }
+
+};

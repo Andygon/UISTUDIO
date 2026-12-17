@@ -1,0 +1,111 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<script type="text/javascript" src="helpman_topicinit.js"></script>
+
+   <title>Outlook</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="Outlook" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+</head>
+<body style="margin:0px 0px 0px 0px; background:#FFFFE1;">
+
+
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%; background:#D4D0C8;">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <p class="p_Heading1"><span class="f_Heading1">Outlook</span></p>
+
+    </td>
+    <td style="text-align:right">
+     <span style="font-size:9pt">
+     <a href="introduction.htm">Top</a>&nbsp;
+     <a href="odbc.htm">Previous</a>&nbsp;
+     <a href="pages.htm">Next</a>
+     </span>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p><img src="_bm5.gif" width="32" height="32" border="0" alt="_bm5"></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p><span style="font-weight: bold;">Creating Outlook controls: </span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 57px;">@ &lt;<span style="font-weight: bold;">nRow</span>&gt;, &lt;<span style="font-weight: bold;">nCol</span>&gt; <span style="font-weight: bold; color: #0000ff;">OUTLOOK </span>[&lt;<span style="font-weight: bold;">oOut</span>&gt;] ;</p>
+<p style="text-indent: -1px; margin: 0px 0px 0px 77px;">[ SIZE &lt;<span style="font-weight: bold;">nWidth</span>&gt;, &lt;<span style="font-weight: bold;">nHeight</span>&gt; ] ;</p>
+<p style="text-indent: -1px; margin: 0px 0px 0px 77px;">[ &lt;color: COLOR, COLORS&gt; &lt;<span style="font-weight: bold;">nClrFore</span>&gt; [,&lt;<span style="font-weight: bold;">nClrBack</span>&gt;] ] ;</p>
+<p style="text-indent: -1px; margin: 0px 0px 0px 77px;">[ STYLE &lt;<span style="font-weight: bold;">nStyle</span>&gt; ] ;</p>
+<p style="text-indent: -1px; margin: 0px 0px 0px 77px;">[ FONT &lt;<span style="font-weight: bold;">oFont</span>&gt; ] ;</p>
+<p style="text-indent: -1px; margin: 0px 0px 0px 77px;">[ &lt;<span style="font-weight: bold;">lPixel</span>: PIXEL&gt; ] ;</p>
+<p style="text-indent: -1px; margin: 0px 0px 0px 77px;">[ &lt;of: OF, WINDOW, DIALOG&gt; &lt;<span style="font-weight: bold;">oWnd</span>&gt; ] ;</p>
+<p style="text-indent: -1px; margin: 0px 0px 0px 77px;">[ &lt;help: HELP, HELPID&gt; &lt;<span style="font-weight: bold;">nHelpId</span>&gt; ] ;</p>
+<p style="text-indent: -1px; margin: 0px 0px 0px 77px;">[ ON RIGHT CLICK &lt;<span style="font-weight: bold;">uRClicked</span>&gt; ] </p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">&nbsp;</span></p>
+<p><span style="color: #0000ff;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nRow, nCol&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Control coordinates. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oOut&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Variable that holds the control objectl. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nWidth, nHeight&gt;  &nbsp; &nbsp; &nbsp; &nbsp;</span>Control dimension &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nClrFore, nClrBack&gt; &nbsp; &nbsp; &nbsp; &nbsp;</span>Control foreground and background color &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nStyle&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;</span>Optional style for the control. Consult TWindow documentation. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uChange&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An action to perform when a different page is selected on the same pages control. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oFont&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An optional font object to be used for the control. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;lPixel&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>If coordinates and sizes are specified in pixels &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oWnd&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Window conteiner &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uRClicked&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Code to be evaluated when the mouse right button is clicked &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold;">Creating Outlook groups: </span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="font-weight: bold; color: #0000ff;">DEFINE GROUP OF OUTLOOK </span>&lt;<span style="font-weight: bold;">oOut</span>&gt; ;</p>
+<p style="margin: 0px 0px 0px 77px;">[ PROMPT &lt;<span style="font-weight: bold;">cPrompt</span>&gt; ] ;</p>
+<p style="margin: 0px 0px 0px 77px;">[ WHEN &lt;<span style="font-weight: bold;">bWhen</span>&gt; ] ;</p>
+<p style="margin: 0px 0px 0px 77px;">[ MESSAGE &lt;<span style="font-weight: bold;">cMsg</span>&gt; ] ;</p>
+<p style="margin: 0px 0px 0px 77px;">[ FONT &lt;<span style="font-weight: bold;">oFont</span>&gt; ] </p>
+<p>&nbsp;</p>
+<p><span style="color: #0000ff;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oOut&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Variable that holds the control object. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cPrompt&gt;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Button group caption &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;bWhen&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>When clause &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cMsg&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;</span>Optional message to be shown if a message bar is present on his window conteiner &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oFont&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An optional font object to be used for the control. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold;">Creating Outlook items: </span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="font-weight: bold; color: #0000ff;">DEFINE BITMAP OF OUTLOOK </span>&lt;<span style="font-weight: bold;">oOut</span>&gt; ;</p>
+<p style="margin: 0px 0px 0px 77px;">[ GROUP &lt;<span style="font-weight: bold;">nGroup</span>&gt; ] ;</p>
+<p style="margin: 0px 0px 0px 77px;">[ PROMPT &lt;<span style="font-weight: bold;">cPrompt</span>&gt; ] ;</p>
+<p style="margin: 0px 0px 0px 77px;">[ &lt;action: ACTION, ON CLICK&gt; &lt;<span style="font-weight: bold;">uAction</span>&gt; ] ;</p>
+<p style="margin: 0px 0px 0px 77px;">[ ON RIGHT CLICK &lt;<span style="font-weight: bold;">uRClicked</span>&gt; ] ;</p>
+<p style="margin: 0px 0px 0px 77px;">[ BITMAP &lt;<span style="font-weight: bold;">cBmp</span>&gt; ] ;</p>
+<p style="margin: 0px 0px 0px 77px;">[ RESOURCE &lt;<span style="font-weight: bold;">cResBmp</span>&gt; ] ;</p>
+<p style="margin: 0px 0px 0px 77px;">[ WHEN &lt;<span style="font-weight: bold;">bWhen</span>&gt; ] ;</p>
+<p style="margin: 0px 0px 0px 77px;">[ MESSAGE &lt;<span style="font-weight: bold;">cMsg</span>&gt; ] ;</p>
+<p style="margin: 0px 0px 0px 77px;">[ FONT &lt;<span style="font-weight: bold;">oFont</span>&gt; ] ;</p>
+<p style="margin: 0px 0px 0px 77px;">[ &lt;<span style="font-weight: bold;">lAdjust</span>: ADJUST&gt; ] ;</p>
+<p style="margin: 0px 0px 0px 77px;">[ &lt;<span style="font-weight: bold;">lBorder</span>: BORDER&gt; ] ;</p>
+<p style="margin: 0px 0px 0px 77px;">[ TOOLTIP &lt;<span style="font-weight: bold;">cToolTip</span>&gt; ]</p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oOut&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Variable that holds the control objectl. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nGroup&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Group where the item should be placed &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cPrompt&gt;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Button group caption &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uAction&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Action to perform when the item is clicked &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uRClicked&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Code to be evaluated when the mouse right button is clicked &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cBmp&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Bitmap file &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cResBmp&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Resource name &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;bWhen&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>When clause &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cMsg&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;</span>Optional message to be shown if a message bar is present on his window conteiner &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oFont&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An optional font object to be used for the control &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;lAdjust&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>True if the bitmap should be adjusted to his default size (36,36) &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;lBorder&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>True it the item should have always border, by default false &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cToolTip&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Tooltip to show &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p>&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<script type="text/javascript" src="helpman_topicinit.js"></script>
+
+   <title>ComboBox</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="ComboBox" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+</head>
+<body style="margin:0px 0px 0px 0px; background:#FFFFE1;">
+
+
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%; background:#D4D0C8;">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <p class="p_Heading1"><span class="f_Heading1">ComboBox</span></p>
+
+    </td>
+    <td style="text-align:right">
+     <span style="font-size:9pt">
+     <a href="introduction.htm">Top</a>&nbsp;
+     <a href="clipboard.htm">Previous</a>&nbsp;
+     <a href="cursor.htm">Next</a>
+     </span>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p><span class="f_Heading1">&nbsp;</span></p>
+<p><span style="font-weight: bold;">Creating a ComboBox&nbsp; from source code&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 57px;">@ <span style="font-weight: bold;">&lt;nRow&gt;</span>,<span style="font-weight: bold;"> &lt;nCol&gt;</span><span style="color: #0000ff;"> COMBOBOX</span> [ <span style="font-weight: bold;">&lt;oCbx&gt;</span> VAR ] <span style="font-weight: bold;">&lt;cVar&gt;</span> ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ITEMS | PROMPTS <span style="font-weight: bold;">&lt;aItems&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ SIZE <span style="font-weight: bold;">&lt;nWidth&gt;,</span> <span style="font-weight: bold;">&lt;nHeight&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ OF | WINDOW | DIALOG <span style="font-weight: bold;">&lt;oWnd&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ HELPID | HELP ID <span style="font-weight: bold;">&lt;nHelpId&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON CHANGE <span style="font-weight: bold;">&lt;uChange&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ VALID&nbsp;&nbsp; <span style="font-weight: bold;">&lt;uValid&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ COLOR | COLORS <span style="font-weight: bold;">&lt;nClrText&gt;</span>[,<span style="font-weight: bold;">&lt;nClrBack&gt;</span>] ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ PIXEL ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ FONT <span style="font-weight: bold;">&lt;oFont&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ UPDATE ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ MESSAGE <span style="font-weight: bold;">&lt;cMsg&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ WHEN <span style="font-weight: bold;">&lt;uWhen&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ DESIGN ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ BITMAPS<span style="font-weight: bold;"> &lt;acBitmaps&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON DRAWITEM <span style="font-weight: bold;">&lt;uBmpSelect&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ STYLE <span style="font-weight: bold;">&lt;nStyle&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 94px;">[ PICTURE <span style="font-weight: bold;">&lt;cPicture&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON EDIT CHANGE <span style="font-weight: bold;">&lt;uEChange&gt;</span> ]</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold;">Creating a ComboBox&nbsp; from resources&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">REDEFINE COMBOBOX</span> [ <span style="font-weight: bold;">&lt;oCbx&gt;</span> VAR ] <span style="font-weight: bold;">&lt;cVar&gt;</span> ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ITEMS | PROMPTS <span style="font-weight: bold;">&lt;aItems&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ID <span style="font-weight: bold;">&lt;nId&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ OF | WINDOW | DIALOG <span style="font-weight: bold;">&lt;oWnd&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;"><span style="font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial';">[</span> HELPID | HELP ID <span style="font-weight: bold;">&lt;nHelpId&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON CHANGE <span style="font-weight: bold;">&lt;uChange&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ VALID&nbsp;&nbsp; <span style="font-weight: bold;">&lt;ValidFunc&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ COLOR | COLORS <span style="font-weight: bold;">&lt;nClrText&gt;</span>[,<span style="font-weight: bold;">&lt;nClrBack&gt;</span>] ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ UPDATE ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ MESSAGE <span style="font-weight: bold;">&lt;cMsg&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ WHEN <span style="font-weight: bold;">&lt;uWhen&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ BITMAPS <span style="font-weight: bold;">&lt;acBitmaps&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON DRAWITEM <span style="font-weight: bold;">&lt;uBmpSelect&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ STYLE <span style="font-weight: bold;">&lt;nStyle&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ PICTURE <span style="font-weight: bold;">&lt;cPicture&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON EDIT CHANGE <span style="font-weight: bold;">&lt;uEChange&gt;</span> ] </p>
+<p style="margin: 0px 0px 0px 94px;">&nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nRow&gt;, &lt;nCol&gt; &nbsp; &nbsp; &nbsp; &nbsp;</span>The coordinates of the Button. They mimic text mode coordinates. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oCbx&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A reference to the ComboBox Object. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cVar&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A character variable which keeps the actual item selected in the ComboBox. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;aItems&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The items showed on the ComboBox. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nWidth&gt;,&lt;nHeight&gt; &nbsp; &nbsp; &nbsp; &nbsp;</span>The dimensions of the ComboBox in pixels. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oWnd&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The container window of the ComboBox. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nHelpId&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The help topic numeric identifier of the control. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uChange&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;</span>An action to be performed every time the selected item changes. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cMsg&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The associated message of this control. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;ValidFunc&gt;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;</span>An expression to validate when the control is going to lose the focus. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nClrText&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Foreground color as a RGB number, or as a xBase string. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nClrBack&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;</span>Background color defined as nClrText. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oFont&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A reference to the Font Object to be used with the Combobox. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;WhenFunc&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;</span>When expression code block. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nId&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The numeric resource identifier of the Control. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cBitmaps&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;</span>A list of the bitmaps files or resources to use on a ownerdraw ComboBox. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uBmpSelect&gt;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;</span>A codeblock to select which bitmap to paint on a ownerdraw ComboBox. By default, it uses the corresponding index in the bitmaps list. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nStyle&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>To specifiy a dropdown ComboBox style. Use: STYLE CBS_DROPDOWN &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cPicture&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The picture to use for the contained oGet DATA when using a dropdown ComBoBox, if the STYLE CBS_DROPDOWN has been specified. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uEChange&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;</span>An expression to be evaluated when the oGet DATA has changed if the STYLE CBS_DROPDOWN has been specified. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold; color: #000080;">CLAUSES</span></p>
+<p><span style="font-weight: bold; color: #000080;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #800000;">PIXEL &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>To use pixel coordinates instead of Text coordinates. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">UPDATE &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>This control may be updated from TDialog:Update() METHOD. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">DESIGN &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Allows the user to move and resize with the mouse. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p>&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

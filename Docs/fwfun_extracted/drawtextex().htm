@@ -1,0 +1,167 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<html>
+<head>
+   <title>DrawTextEx()</title>
+   <meta name="generator" content="Help & Manual">
+   <meta name="keywords" content="DrawTextEx()">
+</head>
+
+
+
+<body bgcolor="#FFFFE1">
+
+
+<table width="100%" border="0" cellspacing="0" cellpadding="2" bgcolor="#C0C0C0">
+  <tr>
+    <td align="left">
+      
+<span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><b>DrawTextEx()</b><b>
+<br>
+</b></span>
+    </td>
+    <td align="right">
+     <font face="Arial" size="2">
+     <a href="drawtext().htm">Previous</a>&nbsp;
+     <a href="introduction.htm">Top</a>&nbsp;
+     <a href="duprecord().htm">Next</a>
+     </font>
+    </td>
+  </tr>
+</table>
+<br>
+
+
+<span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">Draws formatted text into a given rectangle.
+<br>
+
+<br>
+<span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>Syntax</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">:            
+<br>
+
+<br>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000">DrawText(&nbsp;&lt;hDC&gt;,&nbsp;&lt;cText&gt;,&nbsp;&lt;aRect&gt;,&nbsp;&lt;nStyle&gt;&nbsp;)&nbsp;--&gt;&nbsp;nTextHeight
+&nbsp;<br>
+</span></span></span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Courier New; font-size:10pt; color:#800000">
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Courier New; font-size:10pt; color:#800000"></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">This function draws formatted text into the given rectangle. It formats text by expanding tabs into appropriate spaces, aligning text to the left, right, or center of the rectangle, and breaking text into lines that fit within the rectangle.
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">The DrawText function uses the device context's selected font, text color, and background color to draw the text. Unless the DT_NOCLIP format is specified, DrawText clips the text so that the text does not appear outside the given rectangle. All formatting is  assumed to have multiple lines unless the DT_SINGLELINE format is specified.
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span></td></tr></table><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>Parameters:
+<br>
+
+<br>
+</b><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"></span></span></span></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><b><i>&lt;hDC&gt;</i></b>      The handle of the device context where to paint.
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><b><i>&lt;cText&gt;</i></b>    The string to draw.
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><b><i>&lt;aRect&gt;</i></b>     A Clipper array of four elements: { nTop, nLeft, nBottom, nRight }                        
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span></td></tr></table><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><b><i>&lt;nStyle&gt;</i></b>    The style to use for drawing the text:
+&nbsp;<br>
+</span></span></span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span></td></tr></table><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+                        
+<br>
+<span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">DT_BOTTOM&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">Specifies bottom-aligned text. This  value must be combined with DT_SINGLELINE.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">DT_CALCRECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">Determines the width and height of the rectangle. If there are multiple lines of text, DrawText will use the width of the  rectangle pointed by aRect and extend the  base of the rectangle to bound the last line of text. If there is only one line of  text, DrawText will modify the right side of the rectangle so that it bounds the  last character in the line. In either case,  DrawText returns the height of the formatted text but does not draw the text.
+<br>
+<span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">DT_CENTER&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">Centers text horizontally.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">DT_EXPANDTABS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">Expands tab characters. The defaul number of characters per tab is eight.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">DT_EXTERNALLEADING&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">Includes the font external leading in line height. Normally, external leading is not included in the height of a line of text.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">DT_LEFT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">Left-aligns text.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">DT_NOCLIP&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">Draws without clipping. DrawText is somewhat faster when DT_NOCLIP is used.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">DT_NOPREFIX&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">Turns off processing of prefix characters. Normally, DrawText interprets the mnemonic &amp; as a directive to underscore the character that follows, and the mnemonic &amp;&amp; as a directive to print a single &amp;. By specifying DT_NOPREFIX, this processing is turned off.
+<br>
+<span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">DT_RIGHT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">Right-aligns text.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">DT_SINGLELINE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">Specifies single line only. Carriage returns and line-feeds do not break the line.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">DT_TABSTOP&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">Sets tab stops. The high-order byte of the fuFormat parameter is the number of characters for each tab. The default number of characters per tab is eight.
+<br>
+<span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">DT_TOP&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">Specifies top-aligned text (single line only).&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">DT_VCENTER&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">Specifies vertically centered text (single line only).&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">DT_WORDBREAK&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">Specifies word breaking. Lines are automatically broken between words if a word would extend past the edge of the rectangle specified by aRect parameter. A carriage return/line-feed sequence will also break the line.
+<br>
+
+<br>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#FF0000">Note that the </span></span></span></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">DT_CALCRECT, DT_EXTERNALLEADING,  DT_INTERNAL, DT_NOCLIP, and DT_NOPREFIX<span style="font-family:Helvetica,Arial; font-size:10pt; color:#FF0000">  values cannot be used with the </span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">DT_TABSTOP<span style="font-family:Helvetica,Arial; font-size:10pt; color:#FF0000">   value.
+&nbsp;<br>
+</span></span></span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#FF0000"></span></td></tr></table><span style="font-family:Helvetica,Arial; font-size:10pt; color:#FF0000"></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#FF0000">
+<br>
+</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">#define DT_TOP&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;0&nbsp;&nbsp;&nbsp;0x0000&nbsp;&nbsp;&nbsp;
+<br>
+#define DT_LEFT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;0&nbsp;&nbsp;&nbsp;0x0000&nbsp;&nbsp;&nbsp;
+<br>
+#define DT_CENTER&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1&nbsp;&nbsp;&nbsp;0x0001&nbsp;&nbsp;&nbsp;
+<br>
+#define DT_RIGHT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2&nbsp;&nbsp;&nbsp;0x0002&nbsp;&nbsp;&nbsp;
+<br>
+#define DT_VCENTER&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4&nbsp;&nbsp;&nbsp;0x0004&nbsp;&nbsp;&nbsp;
+<br>
+#define DT_BOTTOM&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8&nbsp;&nbsp;&nbsp;0x0008&nbsp;&nbsp;&nbsp;
+<br>
+#define DT_WORDBREAK&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;16&nbsp;&nbsp;&nbsp;0x0010&nbsp;&nbsp;&nbsp;
+<br>
+#define DT_SINGLELINE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;32&nbsp;&nbsp;&nbsp;0x0020&nbsp;&nbsp;&nbsp;
+<br>
+#define DT_EXPANDTABS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;64&nbsp;&nbsp;&nbsp;0x0040&nbsp;&nbsp;&nbsp;
+<br>
+#define DT_TABSTOP&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;128&nbsp;&nbsp;&nbsp;0x0080&nbsp;&nbsp;&nbsp;
+<br>
+#define DT_NOCLIP&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;256&nbsp;&nbsp;&nbsp;0x0100&nbsp;&nbsp;&nbsp;
+<br>
+#define DT_EXTERNALLEADING&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;512&nbsp;&nbsp;&nbsp;0x0200&nbsp;&nbsp;&nbsp;
+<br>
+#define DT_CALCRECT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1024&nbsp;&nbsp;&nbsp;0x0400&nbsp;&nbsp;&nbsp;
+<br>
+#define DT_NOPREFIX&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2048&nbsp;&nbsp;&nbsp;0x0800&nbsp;&nbsp;&nbsp;
+<br>
+#define DT_INTERNAL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4096&nbsp;&nbsp;&nbsp;0x1000&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Helvetica,Arial; font-size:10pt; color:#FF0000">
+<br>
+
+<br>
+</span></span></span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>Returns:
+<br>
+
+<br>
+</b><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"></span></span></span></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><b><i>&lt;nTextHeight&gt;</i></b>    Specifies the height of the text if the function  is successful.
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span></td></tr></table><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>Source Code:</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">         
+<br>
+
+<br>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">SOURCE\WINAPI\Text.c
+&nbsp;<br>
+</span></span></span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span></td></tr></table><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>See also:</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">            
+<br>
+
+<br>
+TextOut() ExtTextOut()
+<br>
+</span></span></span>
+
+</body>
+</html>

@@ -1,0 +1,109 @@
+﻿<!DOCTYPE html>
+
+<html>
+	
+<head>
+	<title>Connecting to an Embedded Server</title>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="description" content="" />
+    <meta name="generator" content="HelpNDoc Personal Edition 8.3.1.337" />
+	
+	
+	
+	<link type="text/css" rel="stylesheet" media="all" href="css/reset.css" />
+	<link type="text/css" rel="stylesheet" media="all" href="css/base.css" />
+	<link type="text/css" rel="stylesheet" media="all" href="css/hnd.css" />
+	<!--[if lte IE 8]>
+		<link type="text/css" rel="stylesheet" media="all" href="css/ielte8.css" />
+	<![endif]-->
+
+	<style type="text/css">
+		#topic_header
+		{
+			background-color: #EFEFEF;
+		}
+	</style>
+
+	
+
+	<script type="text/javascript" src="js/chmRelative.js"></script>
+	
+	
+</head>
+
+<body>
+
+
+
+	
+		<div id="topic_header">
+			<div id="topic_header_content">
+				<h1>Connecting to an Embedded Server</h1>
+				
+				
+				<div id="topic_breadcrumb">
+					<a href="ConnectionObject.htm">Connection Object</a> &rsaquo;&rsaquo; 
+				</div>
+				
+			</div>
+			
+			<div id="topic_header_nav">
+				
+				
+				<a href="ConnectionObject.htm"><img src="img/arrow_up.png" alt="Parent"/></a>
+				
+				
+				
+				<a href="ConnectingtoServer.htm"><img src="img/arrow_left.png" alt="Previous"/></a>
+				
+				
+				
+				<a href="DATAs.htm"><img src="img/arrow_right.png" alt="Next"/></a>
+				
+				
+			</div>
+			
+			<div class="clear"></div>
+		</div>
+	
+	
+	<div id="topic_content">
+		
+<p class="rvps2"><span class="rvts11">Also is possible to use FWMariaDB to create and use MYSQL embedded server, using&nbsp;libmysqld.dll instead of libmariadb.dll (or libmysql.dll). This Possible only with 32 bit Borland and MSVC Harbour / xHarbour. Not possible with 64 bit compliers. </span><span class="rvts15">Mysql embedded version</span><span class="rvts11">, we do not need to install any server. Stores the data in a local folder. It is easy to distribute such a program to your clients.</span></p>
+<p class="rvps2"><span class="rvts11"></span><br/><span class="rvts11">Usage:</span></p>
+<p class="rvps5"><span class="rvts11"></span><br/><span class="rvts11">1) Download&nbsp;libmysqld.dll</span><br/><span class="rvts11">2) Build implib&nbsp;libmysqld.lib for borland or msvc compiler as required.</span><br/><span class="rvts11">3) Link the application with this implib instead of libmariadb.dll (or libmysql.lib)</span><br/><span class="rvts11">4) Locate or create a folder containing "errmsg.sys" file for the language required. (cLangFolder)</span><br/><span class="rvts11">5) Creae a folder for creation of the embedded server.(cDataFolder)</span><br/><span class="rvts11">6) Use the same command for connection, specifying cDatFolder&nbsp;(with trailing backslash)&nbsp;as HOST and cLangFolder as LANGFOLDER.&nbsp;</span></p>
+<p class="rvps5"><span class="rvts15">Important:</span><span class="rvts11"> cDataFolder should contain trailing backslash.</span></p>
+<p class="rvps2"><span class="rvts6"><br/></span></p>
+<p class="rvps2"><span class="rvts11">Syntax:</span><br/><span class="rvts11"><br/></span></p>
+<p class="rvps5"><span class="rvts14">FWCONNECT oCn HOST cDataFolder&nbsp;[LANGFOLDER cLangFolder]&nbsp;[DATABASE cDatabase]</span><br/><span class="rvts14">//OR</span><br/><span class="rvts14">oCn := maria_Embedded(&nbsp;cDataFolder,&nbsp;[cDataBase],&nbsp;[cLangFolder]&nbsp;)</span></p>
+<p class="rvps5"><span class="rvts14"><br/></span></p>
+<p class="rvps2"><span class="rvts11">Notes:</span></p>
+<p class="rvps5"><span class="rvts11"></span><br/><span class="rvts11">If cDataFolder contains "errmsg.sys" file, cLangFolder can be omitted.</span><br/><span class="rvts11">All other functionality remains same as FWMARIADB server and rowsets</span></p>
+<p class="rvps5"><span class="rvts11"><br/></span></p>
+<p class="rvps2"><span class="rvts11">Unicode:</span></p>
+<p class="rvps5"><span class="rvts11"></span><br/><span class="rvts11">To work with Unicode data, set FW_SetUnicode( .T. ) and then connect to the Server. To get best results, set FW_SetUnicode( .T. ) before creating the server for the first time.</span></p>
+<p class="rvps5"><span class="rvts11"></span><span class="rvts6"></span></p>
+<p class="rvps4" style="clear: both;"><span class="rvts12">Created with the Personal Edition of HelpNDoc: </span><a class="rvts13" href="https://www.helpndoc.com/feature-tour/create-ebooks-for-amazon-kindle">Produce Kindle eBooks easily</a></p>
+
+	</div>
+	
+	
+		<div id="topic_footer">
+
+			<div id="topic_footer_content">
+				Copyright &copy; &lt;Dates&gt; by &lt;Authors&gt;. All Rights Reserved.
+			</div>
+		</div>
+	
+
+	<div id="custom_footer"></div>
+
+	
+	
+
+	
+</body>
+	
+</html>
+

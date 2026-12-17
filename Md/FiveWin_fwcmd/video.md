@@ -1,0 +1,6 @@
+[](introduction.htm)[](urllinks.htm)[](vbxs.htm)
+| Video | TopPreviousNext |
+| --- | --- |
+
+| Defining a video Control from source code@<nRow>, <nCol>VIDEO<oVideo>;[ SIZE<nWidth>,<nHeigth>] ;[ FILE | FILENAME | DISK<cAviFile>] ;[ OF | WINDOW | DIALOG<oWnd>][ NO BORDER ];Redefining a Video Control from resourcesDEFINE VIDEO<oVideo>;[ FILE | FILENAME | DISK<cAviFile>] ;[ OF | WINDOW | DIALOG<oWnd>]REDEFINE VIDEO[<oVideo>];[ ID<nId>];[ OF | WINDOW | DIALOG<oWnd>];[ WHEN<uWhen>];[ VALID<uValid>];[ FILE | FILENAME | DISK<cFilename>];Activating the VideoACTIVATE VIDEO<oVideo>Playing the VideoPLAY VIDEO<oVideo><cFileName>The name of the AVI file to play.<nRow>, <nCol>The control coordinates. We simulate Text coordinates.<oVideo>A reference to the Video Object.<nWidth>, <nHeight>The Control dimensions.<cAviFile>The name of the AVI file to be played.<oWnd>A reference to the container Window of the Control.<WhenFunc>It is an expression to evaluate indicating if the control is or not enable.<ValidFunc>An expression to validate when the control is going to lose the focus.CLAUSESNOBORDERTo avoid painting the control border. |
+| --- |

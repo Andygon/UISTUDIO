@@ -1,0 +1,185 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<script type="text/javascript" src="helpman_topicinit.js"></script>
+
+   <title>GETs</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="GETs" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+</head>
+<body style="margin:0px 0px 0px 0px; background:#FFFFE1;">
+
+
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%; background:#D4D0C8;">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <p class="p_Heading1"><span class="f_Heading1">GETs</span></p>
+
+    </td>
+    <td style="text-align:right">
+     <span style="font-size:9pt">
+     <a href="introduction.htm">Top</a>&nbsp;
+     <a href="fonts.htm">Previous</a>&nbsp;
+     <a href="graphs.htm">Next</a>
+     </span>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p><span class="f_Heading1">&nbsp;</span></p>
+<p><span style="font-weight: bold;">For editing Memos</span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 57px;">@ <span style="font-weight: bold;">&lt;nRow&gt;,</span> <span style="font-weight: bold;">&lt;nCol&gt;</span> <span style="color: #0000ff;">GET</span> [ <span style="font-weight: bold;">&lt;oGet&gt;</span> VAR ] <span style="font-weight: bold;">&lt;uVar&gt;</span> ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ OF | WINDOW | DIALOG <span style="font-weight: bold;">&lt;oWnd&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[<span style="font-weight: bold;"> </span>MULTILINE | MEMO | TEXT ];</p>
+<p style="margin: 0px 0px 0px 94px;">[ COLOR | COLORS <span style="font-weight: bold;">&lt;nClrFore&gt;;</span>[,<span style="font-weight: bold;">&lt;nClrBack&gt;</span>] ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ SIZE <span style="font-weight: bold;">&lt;nWidth&gt;,</span> <span style="font-weight: bold;">&lt;nHeight&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 94px;">[ FONT <span style="font-weight: bold;">&lt;oFont&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ HSCROLL ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ CURSOR <span style="font-weight: bold;">&lt;oCursor&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ PIXEL ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ MESSAGE <span style="font-weight: bold;">&lt;cMsg&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ UPDATE ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ WHEN <span style="font-weight: bold;">&lt;uWhen&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ CENTER | CENTERED&gt; ]; </p>
+<p style="margin: 0px 0px 0px 94px;">[ RIGHT ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ READONLY | NO MODIFY ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ VALID&nbsp;&nbsp; <span style="font-weight: bold;">&lt;uValid&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON CHANGE <span style="font-weight: bold;">&lt;uChange&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ DESIGN ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ NO BORDER | NOBORDER ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ NO VSCROLL ]</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold;">Creating a GET from source code&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 57px;">@ <span style="font-weight: bold;">&lt;nRow&gt;, &lt;nCol&gt;</span><span style="color: #0000ff;"> GET</span> [ <span style="font-weight: bold;">&lt;oGet&gt;</span> VAR <span style="font-weight: bold;">&lt;uVar&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ OF | WINDOW | DIALOG <span style="font-weight: bold;">&lt;oWnd&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ PICTURE <span style="font-weight: bold;">&lt;cPict&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 94px;">[ VALID <span style="font-weight: bold;">&lt;ValidFunc&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ COLOR | COLORS <span style="font-weight: bold;">&lt;nClrFore&gt;;</span>[,<span style="font-weight: bold;">&lt;nClrBack&gt;</span>] ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ SIZE <span style="font-weight: bold;">&lt;nWidth&gt;,</span> <span style="font-weight: bold;">&lt;nHeight&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ FONT <span style="font-weight: bold;">&lt;oFont&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ DESIGN ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ CURSOR <span style="font-weight: bold;">&lt;oCursor&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ PIXEL ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ MESSAGE <span style="font-weight: bold;">&lt;cMsg&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ UPDATE ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ WHEN <span style="font-weight: bold;">&lt;WhenFunc&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ CENTER | CENTERED ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ RIGHT ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON CHANGE <span style="font-weight: bold;">&lt;uChange&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ READONLY | NO MODIFY ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ PASSWORD];</p>
+<p style="margin: 0px 0px 0px 94px;">[ NO BORDER | NOBORDER ];</p>
+<p style="margin: 0px 0px 0px 94px;">[ HELPID | HELP ID <span style="font-weight: bold;">&lt;nHelpId&gt;</span> ]</p>
+<p style="margin: 0px 0px 0px 94px;">&nbsp;</p>
+<p style="margin: 0px 0px 0px 57px;">@ <span style="font-weight: bold;">&lt;nRow&gt;, &lt;nCol&gt;</span><span style="color: #0000ff;"> GET</span> [ <span style="font-weight: bold;">&lt;oGet&gt;</span> VAR <span style="font-weight: bold;">&lt;uVar&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ OF | WINDOW | DIALOG <span style="font-weight: bold;">&lt;oWnd&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ PICTURE <span style="font-weight: bold;">&lt;cPict&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 94px;">[ VALID <span style="font-weight: bold;">&lt;ValidFunc&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ COLOR | COLORS <span style="font-weight: bold;">&lt;nClrFore&gt;;</span>[,<span style="font-weight: bold;">&lt;nClrBack&gt;</span>] ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ SIZE <span style="font-weight: bold;">&lt;nWidth&gt;,</span> <span style="font-weight: bold;">&lt;nHeight&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ FONT <span style="font-weight: bold;">&lt;oFont&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ DESIGN ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ CURSOR <span style="font-weight: bold;">&lt;oCursor&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ PIXEL ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ MESSAGE <span style="font-weight: bold;">&lt;cMsg&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ UPDATE ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ WHEN <span style="font-weight: bold;">&lt;WhenFunc&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ CENTER | CENTERED ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ RIGHT ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON CHANGE <span style="font-weight: bold;">&lt;uChange&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ READONLY | NO MODIFY ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ HELPID | HELP ID <span style="font-weight: bold;">&lt;nHelpId&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ SPINNER [ ON UP <span style="font-weight: bold;">&lt;SpnUp&gt;</span> ] [ ON DOWN &lt; <span style="font-weight: bold;">SpnDn&gt;</span> ] [ MIN <span style="font-weight: bold;">&lt;Min&gt;</span> ] [ MAX <span style="font-weight: bold;">&lt;Max&gt;</span> ] ]</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold;">Using a GET from a&nbsp; resource Dialog Box&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">REDEFINE GET</span> [ <span style="font-weight: bold;">&lt;oGet&gt;</span> VAR ] <span style="font-weight: bold;">&lt;uVar&gt;</span> ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ID <span style="font-weight: bold;">&lt;nId&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ OF | WINDOW | DIALOG <span style="font-weight: bold;">&lt;oWnd&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ HELPID | HELP ID <span style="font-weight: bold;">&lt;nHelpId&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ VALID&nbsp;&nbsp; <span style="font-weight: bold;">&lt;ValidFunc&gt;</span> ]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ PICTURE <span style="font-weight: bold;">&lt;cPict&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ COLOR | COLORS <span style="font-weight: bold;">&lt;nClrFore&gt;; </span>[<span style="font-weight: bold;"> </span>,<span style="font-weight: bold;">&lt;nClrBack&gt;</span>] ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ FONT <span style="font-weight: bold;">&lt;oFont&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ CURSOR <span style="font-weight: bold;">&lt;oCursor&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ MESSAGE <span style="font-weight: bold;">&lt;cMsg&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ UPDATE ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ WHEN <span style="font-weight: bold;">&lt;WhenFunc&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON CHANGE <span style="font-weight: bold;">&lt;uChange&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ READONLY | NO MODIFY ] ;</p>
+<p style="margin: 0px 0px 0px 95px;">[ SPINNER [ ON UP <span style="font-weight: bold;">&lt;SpnUp&gt;</span> ] [ ON DOWN &lt; <span style="font-weight: bold;">SpnDn&gt;</span> ] [ MIN <span style="font-weight: bold;">&lt;Min&gt;</span> ] [ MAX <span style="font-weight: bold;">&lt;Max&gt;</span> ] ]</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold;"> For editing Memos&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">REDEFINE GET</span> [ <span style="font-weight: bold;">&lt;oGet&gt;</span> VAR ] <span style="font-weight: bold;">&lt;uVar&gt;</span> ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ MULTILINE | MEMO | TEXT ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ID <span style="font-weight: bold;">&lt;nId&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ OF | WINDOW | DIALOG <span style="font-weight: bold;">&lt;oWnd&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ HELPID | HELP ID <span style="font-weight: bold;">&lt;nHelpId&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ COLOR | COLORS <span style="font-weight: bold;">&lt;nClrFore&gt;</span> [,<span style="font-weight: bold;">&lt;nClrBack&gt;</span>] ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ FONT <span style="font-weight: bold;">&lt;oFont&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ CURSOR <span style="font-weight: bold;">&lt;oCursor&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ MESSAGE <span style="font-weight: bold;">&lt;cMsg&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ UPDATE ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ WHEN <span style="font-weight: bold;">&lt;WhenFunc&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ READONLY | NO MODIFY&gt; ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ VALID <span style="font-weight: bold;">&lt;ValidFunc&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON CHANGE <span style="font-weight: bold;">&lt;uChange&gt;</span> ];</p>
+<p> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nRow&gt;, &lt;nCol&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The coordinates of the GET. We simulate Text coordinates. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oGet&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A reference to the GET Object. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uVar&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The variable which the GET Object is manipulating. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oWnd&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The container window of the GET. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cPict&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Typical xBase PICTURE clause. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;ValidFunc&gt;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Validating expression or function. The same as in MsDos. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;WhenFunc&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>When Clause. Not available yet! &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cColor&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The color of the GET. Not available yet! &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nWidth&gt;, &lt;nHeight&gt;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The dimensions in pixels of the GET. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oFont&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A reference to the Font Object to be used with the GET. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oCursor&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A reference to the Cursor Object to dispay over this control. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cMsg&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The associated message of this control. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nId&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The numeric resource identifier of the Control. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nHelpId&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Help topic identifier for GETs from resources. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nClrFore&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Foreground color as a RGB number, or as a xBase string Background</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nClrBack&gt;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Color as a RGB number &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;SpnUp&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An action to perform when the GET spinner, if defined, is up pressed.</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;SpnDn&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An action to perform when the GET spinner, if defined, is down pressed.</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;Min&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The minimum value of the GET spinner, if defined. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;Max&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The maximum value of the GET spinner, if defined. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uChange&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An action to be performed when the Get changes. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold; color: #000080;">CLAUSES</span></p>
+<p><span style="font-weight: bold; color: #000080;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #800000;">MULTILINE, MEMO, TEXT &nbsp; &nbsp; &nbsp; &nbsp;</span>To use a multiple lines GET control to allow memo editing. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">UPDATE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>This control may be updated from TDialog:Update() METHOD &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">CENTER&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>If the GET containts has to appear centered &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">RIGHT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>If the GET containts has to appear right justified. Important: In order to right justify a GET from a DialogBox, it has to be defined at the resource as MultiLine and right and has to use the default font! &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">PIXEL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>To use pixel coordinates instead of Text coordinates. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">PASSWORD&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Enter as Password. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">DESIGN&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Allows the user to move and resize with the mouse &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">HSCROLL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Horizontal Scroll &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">READ ONLY&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Disables editing in this control. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">NO MODIFY &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>To set a read only GET. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">NO BORDER, NOBORDER &nbsp; &nbsp; &nbsp; &nbsp;</span>To avoid the GET border. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">HELP ID, HELPID &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An optional Help Id to request topic help. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">SPINNER  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>To show a right placed spinner. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">NO VSCROLL  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>To avoid a vertical scrollbar. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">ON UP &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>To specify an action to perform when up clicking the spinner. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">ON DOWN &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>To specify an action to perform when down clicking the spinner. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">MIN &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The minimum value of the spinner. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">MAX &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The maximum value of the spinner. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p>&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

@@ -1,0 +1,543 @@
+#line 12 "AppState.prg"
+_HB_CLASS CUIAppState ; function CUIAppState ( ... ) ; STATIC s_oClass ; LOCAL nScope, oClass, oInstance ; IF s_oClass == NIL .AND. __clsLockDef( @s_oClass ) ; BEGIN SEQUENCE ; nScope := 1 ; ( ( nScope ) ) ; oClass := iif( .F.,, HBClass():new( "CUIAppState", iif( .F., { }, { @HBObject() } ), @CUIAppState() ) ) ;
+
+
+   _HB_MEMBER { cHBRoot } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"cHBRoot"}, .F. )
+   _HB_MEMBER { cFWRoot } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"cFWRoot"}, .F. )
+   _HB_MEMBER { cMSVCRoot } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"cMSVCRoot"}, .F. )
+   _HB_MEMBER { cScintillaDLL } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"cScintillaDLL"}, .F. )
+
+
+   _HB_MEMBER { lDarkMode } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"lDarkMode"}, .F. )
+   _HB_MEMBER { cEditorFont } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"cEditorFont"}, .F. )
+   _HB_MEMBER { nEditorFontSize } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"nEditorFontSize"}, .F. )
+   _HB_MEMBER { lLineNumbers } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"lLineNumbers"}, .F. )
+   _HB_MEMBER { lFolding } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"lFolding"}, .F. )
+   _HB_MEMBER { lAutoComplete } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"lAutoComplete"}, .F. )
+   _HB_MEMBER { lCallTips } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"lCallTips"}, .F. )
+   _HB_MEMBER { nTabSize } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"nTabSize"}, .F. )
+   _HB_MEMBER { lUseTabs } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"lUseTabs"}, .F. )
+
+
+   _HB_MEMBER { cDefaultCompiler } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"cDefaultCompiler"}, .F. )
+   _HB_MEMBER { cDefaultArch } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"cDefaultArch"}, .F. )
+   _HB_MEMBER { cDefaultProfile } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"cDefaultProfile"}, .F. )
+   _HB_MEMBER { lIncrementalBuild } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"lIncrementalBuild"}, .F. )
+   _HB_MEMBER { nBuildThreads } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"nBuildThreads"}, .F. )
+
+
+   _HB_MEMBER { aMRUFiles } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"aMRUFiles"}, .F. )
+   _HB_MEMBER { aMRUProjects } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"aMRUProjects"}, .F. )
+
+
+   _HB_MEMBER { nMainWidth } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"nMainWidth"}, .F. )
+   _HB_MEMBER { nMainHeight } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"nMainHeight"}, .F. )
+   _HB_MEMBER { nMainX } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"nMainX"}, .F. )
+   _HB_MEMBER { nMainY } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"nMainY"}, .F. )
+   _HB_MEMBER { lMainMaximized } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"lMainMaximized"}, .F. )
+   _HB_MEMBER { nTreeWidth } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"nTreeWidth"}, .F. )
+   _HB_MEMBER { nOutputHeight } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"nOutputHeight"}, .F. )
+   _HB_MEMBER { aWindowLayout } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"aWindowLayout"}, .F. )
+
+
+   _HB_MEMBER { oProject } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"oProject"}, .F. )
+   _HB_MEMBER { cCurrentProject } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"cCurrentProject"}, .F. )
+   _HB_MEMBER { cCurrentDir } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"cCurrentDir"}, .F. )
+
+
+   _HB_MEMBER { cIniFile } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"cIniFile"}, .F. )
+
+
+
+
+
+   _HB_MEMBER New(); oClass:AddMethod( "New", @CUIAppState_New(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+
+   _HB_MEMBER AutoDetectPaths(); oClass:AddMethod( "AutoDetectPaths", @CUIAppState_AutoDetectPaths(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER DetectMSVC(); oClass:AddMethod( "DetectMSVC", @CUIAppState_DetectMSVC(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetHBRoot(); oClass:AddMethod( "GetHBRoot", @CUIAppState_GetHBRoot(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetFWRoot(); oClass:AddMethod( "GetFWRoot", @CUIAppState_GetFWRoot(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetMSVCRoot(); oClass:AddMethod( "GetMSVCRoot", @CUIAppState_GetMSVCRoot(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetScintillaDLL(); oClass:AddMethod( "GetScintillaDLL", @CUIAppState_GetScintillaDLL(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER SetScintillaDLL( cPath); oClass:AddMethod( "SetScintillaDLL", @CUIAppState_SetScintillaDLL(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER AddMRUFile( cFile); oClass:AddMethod( "AddMRUFile", @CUIAppState_AddMRUFile(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER AddMRUProject( cProject); oClass:AddMethod( "AddMRUProject", @CUIAppState_AddMRUProject(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetMRUFiles(); oClass:AddMethod( "GetMRUFiles", @CUIAppState_GetMRUFiles(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetMRUProjects(); oClass:AddMethod( "GetMRUProjects", @CUIAppState_GetMRUProjects(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetCurrentProjectPath(); oClass:AddMethod( "GetCurrentProjectPath", @CUIAppState_GetCurrentProjectPath(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER SetCurrentDir( cDir); oClass:AddMethod( "SetCurrentDir", @CUIAppState_SetCurrentDir(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetCurrentDir(); oClass:AddMethod( "GetCurrentDir", @CUIAppState_GetCurrentDir(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetTreeWidth(); oClass:AddMethod( "GetTreeWidth", @CUIAppState_GetTreeWidth(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetOutputHeight(); oClass:AddMethod( "GetOutputHeight", @CUIAppState_GetOutputHeight(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER IsDarkMode(); oClass:AddMethod( "IsDarkMode", @CUIAppState_IsDarkMode(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetDefaultProfile(); oClass:AddMethod( "GetDefaultProfile", @CUIAppState_GetDefaultProfile(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetDefaultCompiler(); oClass:AddMethod( "GetDefaultCompiler", @CUIAppState_GetDefaultCompiler(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetDefaultArch(); oClass:AddMethod( "GetDefaultArch", @CUIAppState_GetDefaultArch(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER SetTreeWidth( nWidth); oClass:AddMethod( "SetTreeWidth", @CUIAppState_SetTreeWidth(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER SetOutputHeight( nHeight); oClass:AddMethod( "SetOutputHeight", @CUIAppState_SetOutputHeight(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER SetDarkMode( lDark); oClass:AddMethod( "SetDarkMode", @CUIAppState_SetDarkMode(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER LoadConfig(); oClass:AddMethod( "LoadConfig", @CUIAppState_LoadConfig(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER SaveConfig(); oClass:AddMethod( "SaveConfig", @CUIAppState_SaveConfig(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER SaveLayout( oMainWindow); oClass:AddMethod( "SaveLayout", @CUIAppState_SaveLayout(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER RestoreLayout( oMainWindow); oClass:AddMethod( "RestoreLayout", @CUIAppState_RestoreLayout(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER Destroy(); oClass:AddMethod( "Destroy", @CUIAppState_Destroy(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+oClass:Create() ; ; ALWAYS ; __clsUnlockDef( @s_oClass, oClass ) ; end ; oInstance := oClass:Instance() ; IF __objHasMsg( oInstance, "InitClass" ) ; oInstance:InitClass( ... ) ; END ; RETURN oInstance ; END ; RETURN s_oClass:Instance() AS CLASS CUIAppState ;
+
+
+
+
+
+static FUNCTION CUIAppState_New( ) ; local Self AS CLASS CUIAppState := QSelf() AS CLASS CUIAppState
+   LOCAL cAppData
+   LOCAL cIniDir
+
+
+   ::cHBRoot          := GetEnv( "HB_ROOT" )
+   ::cFWRoot          := GetEnv( "FWDIR" )
+   ::cMSVCRoot        := ""
+   ::cScintillaDLL    := ""
+
+   ::lDarkMode        := .T.
+   ::cEditorFont      := "Consolas"
+   ::nEditorFontSize  := 10
+   ::lLineNumbers     := .T.
+   ::lFolding         := .T.
+   ::lAutoComplete    := .T.
+   ::lCallTips        := .T.
+   ::nTabSize         := 4
+   ::lUseTabs         := .F.
+
+   ::cDefaultCompiler := "msvc"
+   ::cDefaultArch     := "x64"
+   ::cDefaultProfile  := "Debug"
+   ::lIncrementalBuild:= .T.
+   ::nBuildThreads    := 4
+
+   ::aMRUFiles        := {}
+   ::aMRUProjects     := {}
+
+   ::nMainWidth       := 1400
+   ::nMainHeight      := 900
+   ::nMainX           := -1
+   ::nMainY           := -1
+   ::lMainMaximized   := .F.
+   ::nTreeWidth       := 300
+   ::nOutputHeight    := 200
+   ::aWindowLayout    := {}
+
+   ::cCurrentProject  := ""
+   ::cCurrentDir      := CurDir()
+
+
+   cAppData := GetEnv( "APPDATA" )
+   IF Empty( cAppData )
+      cAppData := CurDir()
+   ENDIF
+   ::cIniFile         := cAppData + "\UIStudio\uistudio.ini"
+   cIniDir := Left( ::cIniFile, RAt( "\", ::cIniFile ) - 1 )
+   IF !Empty( cIniDir ) .AND. !hb_DirExists( cIniDir )
+      MakeDir( cIniDir )
+   ENDIF
+
+
+   ::AutoDetectPaths()
+
+RETURN Self
+
+
+
+
+
+static FUNCTION CUIAppState_AutoDetectPaths( ) ; local Self AS CLASS CUIAppState := QSelf() AS CLASS CUIAppState
+   LOCAL cPaths := {}
+   LOCAL cPathItem
+
+
+   IF Empty( ::cHBRoot )
+
+
+
+
+
+      cPaths := {  "C:\PRG\HB\HB_64_MSVC22",  "C:\Harbour",  "C:\hb32",  GetEnv( "ProgramFiles" ) + "\Harbour",  GetEnv( "ProgramFiles(x86)" ) + "\Harbour" }
+
+      FOR EACH cPathItem IN cPaths
+         IF File( cPathItem + "\bin\win\msvc64\harbour.exe" )
+            ::cHBRoot := cPathItem
+            EXIT
+         ENDIF
+      NEXT
+   ENDIF
+
+
+   IF Empty( ::cFWRoot )
+
+
+
+
+
+      cPaths := {  "C:\PRG\FWH\fwh2605\fwh64",  "C:\FWH",  "C:\FiveWin",  GetEnv( "ProgramFiles" ) + "\FiveWin",  GetEnv( "ProgramFiles(x86)" ) + "\FiveWin" }
+
+      FOR EACH cPathItem IN cPaths
+         IF File( cPathItem + "\include\fivewin.ch" ) .AND. File( cPathItem + "\lib\FiveH64.lib" )
+            ::cFWRoot := cPathItem
+            EXIT
+         ENDIF
+      NEXT
+   ENDIF
+
+
+   IF Empty( ::cMSVCRoot )
+      ::cMSVCRoot := ::DetectMSVC()
+   ENDIF
+
+RETURN NIL
+
+
+
+
+
+static FUNCTION CUIAppState_DetectMSVC( ) ; local Self AS CLASS CUIAppState := QSelf() AS CLASS CUIAppState
+   LOCAL cVSWhere := GetEnv( "ProgramFiles(x86)" ) + "\Microsoft Visual Studio\Installer\vswhere.exe"
+   LOCAL cOutput
+   LOCAL nCounter
+   LOCAL cQuotedVSWhere
+
+
+   cQuotedVSWhere := '"' + cVSWhere + '"'
+
+   IF File( cVSWhere )
+      cOutput := GetCmdOutput( cQuotedVSWhere + " -latest -products * -requires Microsoft.VisualStudio.Component.VC.Tools.x86.x64 -property installationPath" )
+      IF !Empty( cOutput )
+         RETURN AllTrim( cOutput ) + "\VC\Tools\MSVC"
+      ENDIF
+   ENDIF
+
+
+   cOutput := GetCmdOutput( "where cl.exe" )
+   IF !Empty( cOutput )
+      cOutput := AllTrim( cOutput )
+
+
+      FOR nCounter := 1 TO 4
+         cOutput := Left( cOutput, RAt( "\", cOutput ) - 1 )
+      NEXT
+      RETURN cOutput
+   ENDIF
+
+RETURN ""
+
+
+
+
+
+FUNCTION GetCmdOutput( cCmd )
+   LOCAL cTempFile := "tmp_msvc_detect.tmp"
+   LOCAL cOutput
+   hb_Run( cCmd + " > " + cTempFile + " 2>&1" )
+   cOutput := MemoRead( cTempFile )
+   FErase( cTempFile )
+RETURN cOutput
+
+
+
+
+
+static FUNCTION CUIAppState_LoadConfig( ) ; local Self AS CLASS CUIAppState := QSelf() AS CLASS CUIAppState
+   LOCAL cIni := ::cIniFile
+   LOCAL oIni := TIni():New( cIni )
+   LOCAL i, cVal
+
+   IF !File( cIni )
+      RETURN .F.
+   ENDIF
+
+
+   ::cHBRoot          := oIni:Get( "Paths", "HBRoot", ::cHBRoot )
+   ::cFWRoot          := oIni:Get( "Paths", "FWRoot", ::cFWRoot )
+   ::cMSVCRoot        := oIni:Get( "Paths", "MSVCRoot", ::cMSVCRoot )
+   ::cScintillaDLL    := oIni:Get( "Paths", "ScintillaDLL", ::cScintillaDLL )
+
+
+   ::lDarkMode        := ( oIni:Get( "Editor", "DarkMode", "1" ) == "1" )
+   ::cEditorFont      := oIni:Get( "Editor", "Font", ::cEditorFont )
+   ::nEditorFontSize  := Val( oIni:Get( "Editor", "FontSize", Str(::nEditorFontSize) ) )
+   ::lLineNumbers     := ( oIni:Get( "Editor", "LineNumbers", "1" ) == "1" )
+   ::lFolding         := ( oIni:Get( "Editor", "Folding", "1" ) == "1" )
+   ::lAutoComplete    := ( oIni:Get( "Editor", "AutoComplete", "1" ) == "1" )
+   ::lCallTips        := ( oIni:Get( "Editor", "CallTips", "1" ) == "1" )
+   ::nTabSize         := Val( oIni:Get( "Editor", "TabSize", Str(::nTabSize) ) )
+   ::lUseTabs         := ( oIni:Get( "Editor", "UseTabs", "0" ) == "1" )
+
+
+   ::cDefaultCompiler := oIni:Get( "Build", "Compiler", ::cDefaultCompiler )
+   ::cDefaultArch     := oIni:Get( "Build", "Arch", ::cDefaultArch )
+   ::cDefaultProfile  := oIni:Get( "Build", "Profile", ::cDefaultProfile )
+   ::lIncrementalBuild:= ( oIni:Get( "Build", "Incremental", "1" ) == "1" )
+   ::nBuildThreads    := Val( oIni:Get( "Build", "Threads", Str(::nBuildThreads) ) )
+
+
+   ::aMRUFiles := {}
+   ::aMRUProjects := {}
+   i := 1
+   while .T.
+      cVal := oIni:Get( "UIStudio", "MRUFile" + Str(i), "" )
+      IF Empty( cVal )
+         EXIT
+      ENDIF
+      IF File( cVal )
+         AAdd( ::aMRUFiles, cVal )
+      ENDIF
+      i++
+   ENDDO
+
+   i := 1
+   while .T.
+      cVal := oIni:Get( "UIStudio", "MRUProject" + Str(i), "" )
+      IF Empty( cVal )
+         EXIT
+      ENDIF
+      IF File( cVal )
+         AAdd( ::aMRUProjects, cVal )
+      ENDIF
+      i++
+   ENDDO
+
+
+   ::nMainWidth       := Val( oIni:Get( "Layout", "MainWidth", Str(::nMainWidth) ) )
+   ::nMainHeight      := Val( oIni:Get( "Layout", "MainHeight", Str(::nMainHeight) ) )
+   ::nMainX           := Val( oIni:Get( "Layout", "MainX", Str(::nMainX) ) )
+   ::nMainY           := Val( oIni:Get( "Layout", "MainY", Str(::nMainY) ) )
+   ::lMainMaximized   := ( oIni:Get( "Layout", "MainMaximized", "0" ) == "1" )
+   ::nTreeWidth       := Val( oIni:Get( "Layout", "TreeWidth", Str(::nTreeWidth) ) )
+   ::nOutputHeight    := Val( oIni:Get( "Layout", "OutputHeight", Str(::nOutputHeight) ) )
+
+
+   ::cCurrentProject  := oIni:Get( "UIStudio", "CurrentProject", "" )
+   ::cCurrentDir      := oIni:Get( "UIStudio", "CurrentDir", CurDir() )
+
+
+   IF !Empty( ::cCurrentProject ) .AND. File( ::cCurrentProject )
+      ::oProject := Project():LoadStatic( ::cCurrentProject )
+   ENDIF
+
+RETURN .T.
+
+static FUNCTION CUIAppState_SaveConfig( ) ; local Self AS CLASS CUIAppState := QSelf() AS CLASS CUIAppState
+   LOCAL cIni := ::cIniFile
+   LOCAL oIni := TIni():New( cIni )
+   LOCAL i
+   LOCAL cProjectPath := ""
+
+
+   cProjectPath := ""
+   IF ValType( ::oProject ) == "O"
+      cProjectPath := ::oProject:cFileName
+   ELSE
+      cProjectPath := ::cCurrentProject
+   ENDIF
+
+
+   oIni:Set( "Paths", "HBRoot", ::cHBRoot )
+   oIni:Set( "Paths", "FWRoot", ::cFWRoot )
+   oIni:Set( "Paths", "MSVCRoot", ::cMSVCRoot )
+   oIni:Set( "Paths", "ScintillaDLL", ::cScintillaDLL )
+
+
+   oIni:Set( "Editor", "DarkMode", If(::lDarkMode,"1","0") )
+   oIni:Set( "Editor", "Font", ::cEditorFont )
+   oIni:Set( "Editor", "FontSize", Str(::nEditorFontSize) )
+   oIni:Set( "Editor", "LineNumbers", If(::lLineNumbers,"1","0") )
+   oIni:Set( "Editor", "Folding", If(::lFolding,"1","0") )
+   oIni:Set( "Editor", "AutoComplete", If(::lAutoComplete,"1","0") )
+   oIni:Set( "Editor", "CallTips", If(::lCallTips,"1","0") )
+   oIni:Set( "Editor", "TabSize", Str(::nTabSize) )
+   oIni:Set( "Editor", "UseTabs", If(::lUseTabs,"1","0") )
+
+
+   oIni:Set( "Build", "Compiler", ::cDefaultCompiler )
+   oIni:Set( "Build", "Arch", ::cDefaultArch )
+   oIni:Set( "Build", "Profile", ::cDefaultProfile )
+   oIni:Set( "Build", "Incremental", If(::lIncrementalBuild,"1","0") )
+   oIni:Set( "Build", "Threads", Str(::nBuildThreads) )
+
+
+   FOR i := 1 TO Len( ::aMRUFiles )
+      oIni:Set( "UIStudio", "MRUFile" + Str(i), ::aMRUFiles[i] )
+   NEXT
+
+   FOR i := 1 TO Len( ::aMRUProjects )
+      oIni:Set( "UIStudio", "MRUProject" + Str(i), ::aMRUProjects[i] )
+   NEXT
+
+
+   oIni:Set( "Layout", "MainWidth", Str(::nMainWidth) )
+   oIni:Set( "Layout", "MainHeight", Str(::nMainHeight) )
+   oIni:Set( "Layout", "MainX", Str(::nMainX) )
+   oIni:Set( "Layout", "MainY", Str(::nMainY) )
+   oIni:Set( "Layout", "MainMaximized", If(::lMainMaximized,"1","0") )
+   oIni:Set( "Layout", "TreeWidth", Str(::nTreeWidth) )
+   oIni:Set( "Layout", "OutputHeight", Str(::nOutputHeight) )
+
+
+   cProjectPath := ""
+   IF ValType( ::oProject ) == "O"
+      cProjectPath := ::oProject:cFileName
+   ELSE
+      cProjectPath := ::cCurrentProject
+   ENDIF
+
+   oIni:Set( "UIStudio", "CurrentProject", cProjectPath )
+   oIni:Set( "UIStudio", "CurrentDir", ::cCurrentDir )
+
+RETURN .T.
+
+
+
+
+
+static FUNCTION CUIAppState_SaveLayout( oMainWindow ) ; local Self AS CLASS CUIAppState := QSelf() AS CLASS CUIAppState
+   IF ValType( oMainWindow ) == "O" .AND. !Empty( oMainWindow:hCpp )
+      ::nMainWidth     := oMainWindow:nRight - oMainWindow:nLeft
+      ::nMainHeight    := oMainWindow:nBottom - oMainWindow:nTop
+      ::nMainX         := oMainWindow:nLeft
+      ::nMainY         := oMainWindow:nTop
+      ::lMainMaximized := oMainWindow:IsMaximized()
+   ENDIF
+RETURN Self
+
+static FUNCTION CUIAppState_RestoreLayout( oMainWindow ) ; local Self AS CLASS CUIAppState := QSelf() AS CLASS CUIAppState
+   IF ValType( oMainWindow ) == "O" .AND. !Empty( oMainWindow:hCpp )
+      IF ::nMainX >= 0 .AND. ::nMainY >= 0 .AND. ::nMainWidth > 0 .AND. ::nMainHeight > 0
+         oMainWindow:SetPos( ::nMainX, ::nMainY, ::nMainWidth, ::nMainHeight )
+      ENDIF
+      IF ::lMainMaximized
+         oMainWindow:Maximize()
+      ENDIF
+   ENDIF
+RETURN Self
+
+
+
+
+
+static FUNCTION CUIAppState_GetHBRoot( ) ; local Self AS CLASS CUIAppState := QSelf() AS CLASS CUIAppState
+RETURN ::cHBRoot
+
+static FUNCTION CUIAppState_GetFWRoot( ) ; local Self AS CLASS CUIAppState := QSelf() AS CLASS CUIAppState
+RETURN ::cFWRoot
+
+static FUNCTION CUIAppState_GetMSVCRoot( ) ; local Self AS CLASS CUIAppState := QSelf() AS CLASS CUIAppState
+RETURN ::cMSVCRoot
+
+static FUNCTION CUIAppState_GetScintillaDLL( ) ; local Self AS CLASS CUIAppState := QSelf() AS CLASS CUIAppState
+RETURN ::cScintillaDLL
+
+static FUNCTION CUIAppState_SetScintillaDLL( cPath ) ; local Self AS CLASS CUIAppState := QSelf() AS CLASS CUIAppState
+   ::cScintillaDLL := cPath
+RETURN Self
+
+
+
+
+
+static FUNCTION CUIAppState_GetTreeWidth( ) ; local Self AS CLASS CUIAppState := QSelf() AS CLASS CUIAppState
+RETURN ::nTreeWidth
+
+static FUNCTION CUIAppState_GetOutputHeight( ) ; local Self AS CLASS CUIAppState := QSelf() AS CLASS CUIAppState
+RETURN ::nOutputHeight
+
+static FUNCTION CUIAppState_IsDarkMode( ) ; local Self AS CLASS CUIAppState := QSelf() AS CLASS CUIAppState
+RETURN ::lDarkMode
+
+static FUNCTION CUIAppState_GetDefaultProfile( ) ; local Self AS CLASS CUIAppState := QSelf() AS CLASS CUIAppState
+RETURN ::cDefaultProfile
+
+static FUNCTION CUIAppState_GetDefaultCompiler( ) ; local Self AS CLASS CUIAppState := QSelf() AS CLASS CUIAppState
+RETURN ::cDefaultCompiler
+
+static FUNCTION CUIAppState_GetDefaultArch( ) ; local Self AS CLASS CUIAppState := QSelf() AS CLASS CUIAppState
+RETURN ::cDefaultArch
+
+static FUNCTION CUIAppState_SetTreeWidth( nWidth ) ; local Self AS CLASS CUIAppState := QSelf() AS CLASS CUIAppState
+   ::nTreeWidth := nWidth
+RETURN Self
+
+static FUNCTION CUIAppState_SetOutputHeight( nHeight ) ; local Self AS CLASS CUIAppState := QSelf() AS CLASS CUIAppState
+   ::nOutputHeight := nHeight
+RETURN Self
+
+static FUNCTION CUIAppState_SetDarkMode( lDark ) ; local Self AS CLASS CUIAppState := QSelf() AS CLASS CUIAppState
+   ::lDarkMode := lDark
+RETURN Self
+
+
+
+
+
+static FUNCTION CUIAppState_AddMRUFile( cFile ) ; local Self AS CLASS CUIAppState := QSelf() AS CLASS CUIAppState
+   LOCAL nPos
+
+   IF ( File( cFile ) .AND. !hb_DirExists( cFile ) )
+
+      nPos := AScan( ::aMRUFiles, {|x| Upper(x) == Upper(cFile)} )
+      IF nPos > 0
+         ADel( ::aMRUFiles, nPos )
+      ENDIF
+      AAdd( ::aMRUFiles, cFile )
+
+      IF Len( ::aMRUFiles ) > 10
+         ADel( ::aMRUFiles, 1 )
+      ENDIF
+   ENDIF
+RETURN Self
+
+static FUNCTION CUIAppState_AddMRUProject( cProject ) ; local Self AS CLASS CUIAppState := QSelf() AS CLASS CUIAppState
+   LOCAL nPos
+
+   IF ( File( cProject ) .AND. !hb_DirExists( cProject ) )
+      nPos := AScan( ::aMRUProjects, {|x| Upper(x) == Upper(cProject)} )
+      IF nPos > 0
+         ADel( ::aMRUProjects, nPos )
+      ENDIF
+      AAdd( ::aMRUProjects, cProject )
+      IF Len( ::aMRUProjects ) > 10
+         ADel( ::aMRUProjects, 1 )
+      ENDIF
+   ENDIF
+RETURN Self
+
+static FUNCTION CUIAppState_GetMRUFiles( ) ; local Self AS CLASS CUIAppState := QSelf() AS CLASS CUIAppState
+RETURN ::aMRUFiles
+
+static FUNCTION CUIAppState_GetMRUProjects( ) ; local Self AS CLASS CUIAppState := QSelf() AS CLASS CUIAppState
+RETURN ::aMRUProjects
+
+
+
+
+
+static FUNCTION CUIAppState_GetCurrentProjectPath( ) ; local Self AS CLASS CUIAppState := QSelf() AS CLASS CUIAppState
+   IF ValType( ::oProject ) == "O"
+      RETURN ::oProject:cFileName
+   ENDIF
+   RETURN ::cCurrentProject
+
+static FUNCTION CUIAppState_SetCurrentDir( cDir ) ; local Self AS CLASS CUIAppState := QSelf() AS CLASS CUIAppState
+   IF ( hb_DirExists( cDir ) )
+      ::cCurrentDir := cDir
+   ENDIF
+RETURN Self
+
+static FUNCTION CUIAppState_GetCurrentDir( ) ; local Self AS CLASS CUIAppState := QSelf() AS CLASS CUIAppState
+RETURN ::cCurrentDir
+
+
+
+
+
+static FUNCTION CUIAppState_Destroy( ) ; local Self AS CLASS CUIAppState := QSelf() AS CLASS CUIAppState
+   ::SaveConfig()
+RETURN Self

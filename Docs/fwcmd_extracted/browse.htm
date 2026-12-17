@@ -1,0 +1,112 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<script type="text/javascript" src="helpman_topicinit.js"></script>
+
+   <title>Browse</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="Browse" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+</head>
+<body style="margin:0px 0px 0px 0px; background:#FFFFE1;">
+
+
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%; background:#D4D0C8;">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <p class="p_Heading1"><span class="f_Heading1">Browse</span></p>
+
+    </td>
+    <td style="text-align:right">
+     <span style="font-size:9pt">
+     <a href="introduction.htm">Top</a>&nbsp;
+     <a href="bitmaps.htm">Previous</a>&nbsp;
+     <a href="brushes.htm">Next</a>
+     </span>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p><span class="f_Heading1">&nbsp;</span></p>
+<p><span style="font-weight: bold;">Defining a Browse Object from source code</span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p>@ &lt;nRow&gt;, &lt;nCol&gt;<span style="color: #0000ff;"> LISTBOX</span> [ <span style="font-weight: bold;">&lt;oBrw&gt;</span> ] ;FIELDS <span style="font-weight: bold;">&lt;Flds,...&gt;</span> ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ ALIAS <span style="font-weight: bold;">&lt;cAlias&gt;</span>] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ FIELDSIZES | SIZE | COLSIZES <span style="font-weight: bold;">&lt;aColSizes,...&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ HEAD | HEADER | HEADERS | TITLE <span style="font-weight: bold;">&lt;aHeaders,...&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ SIZE <span style="font-weight: bold;">&lt;nWidth&gt;,</span> <span style="font-weight: bold;">&lt;nHeigth&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ SELECT <span style="font-weight: bold;">&lt;cField&gt;</span> FOR <span style="font-weight: bold;">&lt;uValue1&gt;</span> [ TO <span style="font-weight: bold;">&lt;uValue2&gt;</span>] ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ ON CHANGE <span style="font-weight: bold;">&lt;uChange&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ ON RIGHT CLICK <span style="font-weight: bold;">&lt;uRClick&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ ON [LEFT] CLICK <span style="font-weight: bold;">&lt;uLClick&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ ON [LEFT] DBLCLICK <span style="font-weight: bold;">&lt;uDblClick&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ FONT <span style="font-weight: bold;">&lt;oFont&gt;</span>] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ CURSOR <span style="font-weight: bold;">&lt;oCursor&gt;</span>] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ COLOR | COLORS <span style="font-weight: bold;">&lt;nClrFore&gt;</span> [,<span style="font-weight: bold;">&lt;nClrBack&gt;</span>] ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ MESSAGE <span style="font-weight: bold;">&lt;cMsg&gt;</span>] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ UPDATE ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ PIXEL ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ WHEN <span style="font-weight: bold;">&lt;uWhen&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ DESIGN ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ VALID <span style="font-weight: bold;">&lt;ValidFunc&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ ACTION <span style="font-weight: bold;">&lt;uAction,...&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ OF | DIALOG <span style="font-weight: bold;">&lt;oDlg&gt;</span> ]</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold;">Redefining a Browse from resources&nbsp;&nbsp;&nbsp;&nbsp; </span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p><span style="color: #0000ff;">REDEFINE LISTBOX</span> [ <span style="font-weight: bold;">&lt;oBrw&gt;</span> ] ;FIELDS [ <span style="font-weight: bold;">&lt;cFields,...&gt;</span>] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ ALIAS <span style="font-weight: bold;">&lt;cAlias&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ ID <span style="font-weight: bold;">&lt;nId&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ FIELDSIZES | SIZES | COLSIZES <span style="font-weight: bold;">&lt;aColSizes,...&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ HEAD | HEADER | HEADERS| TITLE <span style="font-weight: bold;">&lt;aHeaders,...&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ SELECT <span style="font-weight: bold;">&lt;cField&gt;</span> FOR <span style="font-weight: bold;">&lt;uValue1&gt;</span> [ TO <span style="font-weight: bold;">&lt;uValue2&gt;</span> ] ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ ON CHANGE <span style="font-weight: bold;">&lt;uChange&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ ON RIGHT CLICK <span style="font-weight: bold;">&lt;uRClick&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ ON [LEFT] CLICK <span style="font-weight: bold;">&lt;uLClick&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ ON [LEFT] DBLCLICK <span style="font-weight: bold;">&lt;uDblClick&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ FONT <span style="font-weight: bold;">&lt;oFont&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ CURSOR <span style="font-weight: bold;">&lt;oCursor&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ COLOR | COLORS <span style="font-weight: bold;">&lt;nClrFore&gt;</span> [,<span style="font-weight: bold;">&lt;nClrBack&gt;</span>] ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ MESSAGE <span style="font-weight: bold;">&lt;cMsg&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ UPDATE ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ WHEN <span style="font-weight: bold;">&lt;uWhen&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ VALID <span style="font-weight: bold;">&lt;ValidFunc&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ ACTION <span style="font-weight: bold;">&lt;uAction,...&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ OF&nbsp; | DIALOG <span style="font-weight: bold;">&lt;oDlg&gt;</span> ]</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oBrw&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A reference to the TWBrowse Object. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nRow&gt; &lt;nCol&gt; &nbsp; &nbsp; &nbsp; &nbsp;</span>Position on container window. We simulate text coordinates.  &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;Flds...&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A list of text expressions to display as columns. If an expression is of numeric type, TWbrowse will manage it as the handle of a bitmap to be displayed. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;aColSizes&gt;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;</span>A list of sizes for each column in pixels. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;aHeaders&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A list of text expressions for headers. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nId&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Is the numeric identifier of the TWBrowse control. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nWidth&gt; &lt;nHeigth&gt; &nbsp; &nbsp; &nbsp; &nbsp;</span>The desired size of the TWbrowse control in pixels. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uChange&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An action to be performed when selecting a new row. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uRClick&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An action to be performed when right clicking &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uLClick&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An action to be performed when left clicking &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uLDblClick&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An action to be performed when Double Left clicking &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oFont&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A reference to the Font Object to be used with the LISTBOX. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;ValidFunc&gt;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An expression or function to be validated when the ListBox loses its focus. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nClrFore&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Foreground color as a RGB number, or as a xBase string &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nClrBack&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Background color as a RGB number &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uAction,...&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A list of actions to be executed when a certain column header is clicked with the mouse. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cField&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Must be the Field key of the current INDEX !!! &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oDlg&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The object that contain the TWbrowse control. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold; color: #000080;">CLAUSES</span></p>
+<p><span style="font-weight: bold; color: #000080;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #800000;">DESIGN &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Allows the user to move and resize with the mouse &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">PIXEL &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>To use pixel coordinates instead of Text coordinates &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #000080;">&nbsp;</span></p>
+<p>See also: <a href="tcbrowse.htm">TcBrowse</a></p>
+
+</td></tr></table>
+
+</body>
+</html>

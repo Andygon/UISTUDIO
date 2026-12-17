@@ -1,0 +1,77 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<script type="text/javascript" src="helpman_topicinit.js"></script>
+
+   <title>Trees</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="Trees" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+</head>
+<body style="margin:0px 0px 0px 0px; background:#FFFFE1;">
+
+
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%; background:#D4D0C8;">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <p class="p_Heading1"><span class="f_Heading1">Trees</span></p>
+
+    </td>
+    <td style="text-align:right">
+     <span style="font-size:9pt">
+     <a href="introduction.htm">Top</a>&nbsp;
+     <a href="trackbars.htm">Previous</a>&nbsp;
+     <a href="urllinks.htm">Next</a>
+     </span>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p><span class="f_Heading1">&nbsp;</span></p>
+<p><span style="font-weight: bold;">Creating a tree </span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">TREE</span> [ <span style="font-weight: bold;">&lt;oTree&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ BITMAPS <span style="font-weight: bold;">&lt;cBmpOpen&gt;,</span> <span style="font-weight: bold;">&lt;cBmpClose&gt;</span> ]</p>
+<p>&nbsp;</p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">TREEITEM</span> [ <span style="font-weight: bold;">&lt;oItem&gt;</span> PROMPT ] <span style="font-weight: bold;">&lt;cLabel&gt;</span> ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ RESOURCE <span style="font-weight: bold;">&lt;cResName1&gt;</span> [, <span style="font-weight: bold;">&lt;cResName2&gt;</span> ] ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ FILENAME <span style="font-weight: bold;">&lt;cBmpOpen&gt;</span> [, <span style="font-weight: bold;">&lt;cBmpClose&gt;</span> ] ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ OPENED | OPEN ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ACTION <span style="font-weight: bold;">&lt;uAction&gt;</span> ]</p>
+<p> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ...</p>
+<p>&nbsp;</p>
+<p style="margin: 0px 0px 0px 94px;">[ TREE <span style="font-weight: bold;">&lt;oSubTree&gt;</span> ]</p>
+<p style="margin: 0px 0px 0px 94px;">[ TREEITEM ... ]</p>
+<p style="margin: 0px 0px 0px 94px;">[ ... ]</p>
+<p style="margin: 0px 0px 0px 94px;">[ ENDTREE ]</p>
+<p>&nbsp;</p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">ENDTREE</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oTree&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;</span>A reference to the TTree object just created. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cBmpOpen&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Optional bitmaps files or resources names for the tree nodes open and close</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cBmpClosed&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>states images.</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oItem&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A reference to the TTreeItem object just created. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cLabel&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The prompt of an TreeItem element. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cResName1&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Optional bitmaps resources names for the item open and closed states </p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cResName2&gt; &nbsp; &nbsp; &nbsp; &nbsp;</span>  &nbsp; &nbsp; &nbsp; &nbsp;images. The Tree &lt;cBmpOpen&gt; and &lt;cBmpClosed&gt; are used by default if &lt;cResName1&gt; and &lt;cResName2&gt; are not specified.</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cBmpOpen&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Optional bitmaps file names for the item&nbsp; open and closed</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cBmpClosed&gt;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;</span>states images. The Tree &lt;cBmpOpen&gt; and &lt;cBmpClosed&gt; are used by default if &lt;cResName1&gt; and &lt;cResName2&gt; are not specified. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uAction&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The action to perform when clicking on the TTreeItem.</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oSubTree&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;</span>A reference to the TTree object just created. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold; color: #000080;">CLAUSES</span></p>
+<p><span style="font-weight: bold; color: #000080;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #800000;">OPENED&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>To show the TTreeItem in open state.</p>
+<p><span style="font-weight: bold; color: #800000;">OPEN&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>To show the TTreeItem in open state.</p>
+<p>&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

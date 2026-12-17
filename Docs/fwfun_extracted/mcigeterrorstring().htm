@@ -1,0 +1,561 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<html>
+<head>
+   <title>MCIGetErrorString()</title>
+   <meta name="generator" content="Help & Manual">
+   <meta name="keywords" content="MCIGetErrorString()">
+</head>
+
+
+
+<body bgcolor="#FFFFE1">
+
+
+<table width="100%" border="0" cellspacing="0" cellpadding="2" bgcolor="#C0C0C0">
+  <tr>
+    <td align="left">
+      
+<span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+<span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><b>MCIGetErrorString()
+<br>
+</b></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><b> 
+<br>
+</b></span></span></span>
+    </td>
+    <td align="right">
+     <font face="Arial" size="2">
+     <a href="mapisendmail().htm">Previous</a>&nbsp;
+     <a href="introduction.htm">Top</a>&nbsp;
+     <a href="mcisendcommand().htm">Next</a>
+     </font>
+    </td>
+  </tr>
+</table>
+<br>
+
+
+<span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><b> 
+<br>
+</b><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><b>
+<br>
+</b></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><b> 
+<br>
+</b></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">It returns a description of an error MCI
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>Syntax:</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">          
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+ 
+<br>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000">MCIGetErrorString(&nbsp;&lt;nErro&gt;&nbsp;)&nbsp;--&gt;&nbsp;cString
+&nbsp;<br>
+</span></span></span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Courier New; font-size:10pt; color:#800000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#800000"> 
+&nbsp;<br>
+</span></span></span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#800000"></span></td></tr></table><span style="font-family:Helvetica,Arial; font-size:1pt; color:#800000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#800000"> 
+<br>
+</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000">
+<br>
+</span></span></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#800000"> 
+<br>
+</span></span></span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>Parameters:
+<br>
+</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#0000FF"><b> 
+<br>
+</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>
+<br>
+</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#0000FF"><b> 
+<br>
+ 
+<br>
+</b><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#0000FF"></span></span></span></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><b><i>&lt;nErro&gt;</i></b>          Error code MCI returned by the function mciSendCommand or mciSendString.
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></td></tr></table><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>Returns:</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">         
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+ 
+<br>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">It returns 0 if the function is executed correctly. Of another form is generated an error code of those that  they are enumerated next.
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">Error values that are returned when a device is being opened are listed with  the MCI_OPEN message. In addition to the MCI_OPEN error returns, this function can return the following values:
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></td></tr></table><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_BAD_TIME_FORMAT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">Illegal value for time format.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_CANNOT_LOAD_DRIVER&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">It doesn't load the driver correctly&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_CANNOT_USE_ALL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">The name " all " is not allowed for a device  with this command&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_CREATEWINDOW&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">You can not create or to use the window&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_DEVICE_LENGTH&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">The name of the driver or of the device it has overcome those 79 characters of longitude.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_DEVICE_LOCKED&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">The device this being closed. You wait some seconds and attempt it again.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_DEVICE_NOT_INSTALLED&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">The device is not installed in the system. There is that to install it from the Panel of Control&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_DEVICE_NOT_READY&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">Non prepared Device.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_DEVICE_OPEN&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">The name of the device is already being used. Use an unique name alias for it.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_DEVICE_ORD_LENGTH&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">Device name or superior driver at 79 characters.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_DEVICE_TYPE_REQUIRED&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">The device is not in the system. Check the name  and the correct installation of the same one.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_DRIVER&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">Uncertain problem. Obtain a new driver.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_DRIVER_INTERNAL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">Uncertain problem. Obtain a new driver.<span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">
+<br>
+</span></span></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_DUPLICATE_ALIAS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">Alias already in use for another application. Use an Alias exclusive.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_EXTENSION_NOT_FOUND&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">The specified extension doesn't have a type associate. Specify a device type.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_EXTRA_CHARACTERS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">You should contain the string among quotation marks. Characters following the closing quotation mark are not valid.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_FILE_NOT_FOUND&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">The required file is not found. Check the path.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_FILE_NOT_SAVED&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">The file was not saved. Make sure your system has  sufficient disk space or has an intact network connection.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_FILE_READ&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">A read from the file failed. Make sure the file is present on your system or that your system has an intact network connection.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_FILE_WRITE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">A write to the file failed. Make sure your system  has sufficient disk space or has an intact network connection.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_FLAGS_NOT_COMPATIBLE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">The specified parameters cannot be used together.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_FILENAME_REQUIRED&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">The filename is invalid. Make sure the filename is no longer than eight characters, followed by a period and an extension.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_GET_CD&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">The requested file or MCI device was not found. Try changing directories or restarting your system.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_HARDWARE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">The specified device exhibits a problem. Check that the device is working correctly or contact the device manufacturer.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_ILLEGAL_FOR_AUTO_OPEN MCI&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">Will not perform the specified command on an automatically opened device. Wait until the device is closed, then try to perform the          command.
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_INTERNAL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">A problem occurred in initializing MCI. Tr restarting the Windows operating system.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_INVALID_DEVICE_ID&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">Invalid device ID. Use the ID givien to the device when the device was opened.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_INVALID_DEVICE_NAME&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">The specified device is not open nor recognized  by MCI.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_INVALID_FILE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">The specified file cannot be played on the specified MCI device. The file may be corrupt or  may use an incorrect file format.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_INVALID_SETUP&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">The current MIDI setup is damaged. Copy the original midimap.cfg file to the Windows SYSTEM directory; then, try to perform the command again.
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_MISSING_INTEGER&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">The specified command requires an integer parameter, which you must supply.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_MISSING_PARAMETER&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">The specified command requires a parameter, which you  must supply.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_MULTIPLE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">Errors occurred in more than one device. Specify each command and device separately to identify the devices causing the errors.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_MUST_USE_SHAREABLE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">The device driver is already in use. You must       specify the "shareable" parameter with each open command to share the device.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_NO_ELEMENT_ALLOWED&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">The specified device does not use a filename.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_NO_INTEGER&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">The parameter for this MCI command must be an integer value.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_NO_WINDOW&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">There is no display window.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_NONAPPLICABLE_FUNCTION&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">The specified MCI command sequence cannot be performed in the given order. Correct the command sequence; then, try again.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_NULL_PARAMETER_BLOCK&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">A null parameter block was passed to MCI.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_OUT_OF_MEMORY&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">Your system does not have enough memory for this  task. Quit one or more applications to increase the available memory; then, try to perform the task again.
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_OUTOFRANGE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">The specified parameter value is out of range for this MCI command.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_SET_CD&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">The specified file or MCI device is inaccessible because the application cannot change directories.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_SET_DRIVE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">The specified file or MCI device is inaccessible because the application cannot change drives.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_UNNAMED_RESOURCE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">You cannot store an unnamed file. Specify a   filename.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_UNRECOGNIZED_COMMAND&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">The driver cannot recognize the specified command.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_UNSUPPORTED_FUNCTION&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">The MCI device driver that the system is using   does not support the specified command.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+ 
+<br>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><b><u>Return Values for MCI Sequencers
+&nbsp;<br>
+</u></b></span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><b><u></u></b></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><b><u> 
+&nbsp;<br>
+</u></b></span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><b><u></u></b></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">  
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">The following additional return values are defined for the sequencer device type:
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></td></tr></table><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_SEQ_DIV_INCOMPATIBLE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">The time formats of the "song pointer" and SMPTE are mutually exclusive. You can't use them together.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_SEQ_NOMIDIPRESENT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">This system has no installed MIDI devices. Use the Drivers option from the coNtrol Panel to install a MIDI driver.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_SEQ_PORT_INUSE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">The specified MIDI port is already in use. Wait until it is free; then, try again.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_SEQ_PORT_MAPNODEVICE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">The current MIDI Mapper setup refers to a MIDI      device that is not installed on the system. Use  the MIDI Mapper option from the Control Panel to edit the setup.
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_SEQ_PORT_MISCERROR&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">An error occurred with the specified port.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_SEQ_PORT_NONEXISTENT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">The specified MIDI device is not installed on  the system. Use the Drivers option from the Control Panel to install a MIDI device.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_SEQ_PORTUNSPECIFIED&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">The system does not have a current MIDI port specified.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_SEQ_TIMER&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">All multimedia timers are being used by other applications. Quit one of these applications; then, try again.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+ 
+<br>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><b><u>Return Values for MCI Waveform Audio Devices
+&nbsp;<br>
+</u></b></span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><b><u></u></b></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><b><u> 
+&nbsp;<br>
+</u></b></span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><b><u></u></b></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">  
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">The following additional return values are defined for the waveaudio device type:
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></td></tr></table><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_WAVE_INPUTSINUSE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">All waveform devices that can record files in the current format are in use. Wait until one of these devices is free; then, try again.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_WAVE_INPUTSUNSUITABLE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">No installed waveform device can record files in the current format. Use the Drivers option from the Control Panel to install a suitable waveform recording device.
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_WAVE_INPUTUNSPECIFIED&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">You can specify any compatible waveform       recording device.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_WAVE_OUTPUTSINUSE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">All waveform devices that can play files in the current format are in use. Wait until one of these devices is free; then, try again.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_WAVE_OUTPUTSUNSUITABLE&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">No installed waveform device can play files in the current format. Use the Drivers option from the Control Panel to install a suitable waveform recording device.
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_WAVE_OUTPUTUNSPECIFIED&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">You can specify any compatible waveform   playback device.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_WAVE_SETINPUTINUSE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">The current waveform device is in use. Wait until the device is free; then, try again to set the device for recording.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_WAVE_SETINPUTUNSUITABLE&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">The device you are using to record a waveform cannot recognize the data format.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_WAVE_SETOUTPUTINUSE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">The current waveform device is in use. Wait until the device is free; the, try again to set the device for playback.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_WAVE_SETOUTPUTUNSUITABLE&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">The device you are using to play back a waveform cannot recognize the data format.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_BAD_CONSTANT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">The specified constant is invalid for this command.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_BAD_INTEGER&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">The specified integer is invalid for this command.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_DUPLICATE_FLAGS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">The parameter or value was specified twice. Remove the duplicate occurrence of the parameter or value.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_MISSING_COMMAND_STRING&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">No command was specified.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_MISSING_DEVICE_NAME&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">The specified command requires an alias or the    name of a file, driver, or device, which you must specify.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_MISSING_STRING_ARGUMENT&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">The specified command requires a string parameter, which you must supply.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_NEW_REQUIRES_ALIAS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">You must specify an alias when using the "new" parameter.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_NO_CLOSING_QUOTE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">The string parameter is missing a closing double quotation mark, which you must supply.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_NOTIFY_ON_AUTO_OPEN&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">You cannot use the "notify" flag with automatically opened device.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_PARAM_OVERFLOW&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">The output string was too large to fit in the return buffer. Increase the size of the  buffer.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_PARSER_INTERNAL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">The device driver returned an invalid return type. Check with the device manufacturer about obtaining a new driver.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_UNRECOGNIZED_KEYWORD&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">The driver cannot recognize the specified command parameter.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+ 
+<br>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><b><u>MCI error return values
+&nbsp;<br>
+</u></b></span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><b><u></u></b></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><b><u> 
+&nbsp;<br>
+</u></b></span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><b><u></u></b></span></td></tr></table><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><b><u> 
+<br>
+</u></b></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">  
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_BASE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">256&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_INVALID_DEVICE_ID&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE +  1)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_UNRECOGNIZED_KEYWORD&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE +  3)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_UNRECOGNIZED_COMMAND&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE +  5)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_HARDWARE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE +  6)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_INVALID_DEVICE_NAME&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE +  7)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_OUT_OF_MEMORY&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE +  8)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_DEVICE_OPEN&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE +  9)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_CANNOT_LOAD_DRIVER&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 10)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_MISSING_COMMAND_STRING&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 11)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_PARAM_OVERFLOW&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 12)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_MISSING_STRING_ARGUMENT&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 13)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_BAD_INTEGER&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 14)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_PARSER_INTERNAL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 15)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_DRIVER_INTERNAL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 16)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_MISSING_PARAMETER&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 17)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_UNSUPPORTED_FUNCTION&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 18)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_FILE_NOT_FOUND&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 19)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_DEVICE_NOT_READY&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 20)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_INTERNAL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 21)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_DRIVER&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 22)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_CANNOT_USE_ALL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 23)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_MULTIPLE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 24)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_EXTENSION_NOT_FOUND&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 25)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_OUTOFRANGE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 26)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_FLAGS_NOT_COMPATIBLE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 28)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_FILE_NOT_SAVED&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 30)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_DEVICE_TYPE_REQUIRED&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 31)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_DEVICE_LOCKED&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 32)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_DUPLICATE_ALIAS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 33)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_BAD_CONSTANT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 34)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_MUST_USE_SHAREABLE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 35)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_MISSING_DEVICE_NAME&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 36)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_BAD_TIME_FORMAT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 37)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_NO_CLOSING_QUOTE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 38)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_DUPLICATE_FLAGS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 39)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_INVALID_FILE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 40)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_NULL_PARAMETER_BLOCK&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 41)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_UNNAMED_RESOURCE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 42)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_NEW_REQUIRES_ALIAS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 43)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_NOTIFY_ON_AUTO_OPEN&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 44)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_NO_ELEMENT_ALLOWED&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 45)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_NONAPPLICABLE_FUNCTION&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 46)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_ILLEGAL_FOR_AUTO_OPEN&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 47)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_FILENAME_REQUIRED&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 48)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_EXTRA_CHARACTERS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 49)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_DEVICE_NOT_INSTALLED&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 50)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_GET_CD&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 51)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_SET_CD&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 52)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_SET_DRIVE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 53)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_DEVICE_LENGTH&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 54)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_DEVICE_ORD_LENGTH&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 55)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_NO_INTEGER&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 56)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_WAVE_OUTPUTSINUSE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 64)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_WAVE_SETOUTPUTINUSE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 65)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_WAVE_INPUTSINUSE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 66)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_WAVE_SETINPUTINUSE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 67)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_WAVE_OUTPUTUNSPECIFIED&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 68)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_WAVE_INPUTUNSPECIFIED&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 69)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_WAVE_OUTPUTSUNSUITABLE&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 70)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_WAVE_SETOUTPUTUNSUITABLE&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 71)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_WAVE_INPUTSUNSUITABLE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 72)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_WAVE_SETINPUTUNSUITABLE&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 73)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_SEQ_DIV_INCOMPATIBLE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 80)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_SEQ_PORT_INUSE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 81)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_SEQ_PORT_NONEXISTENT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 82)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_SEQ_PORT_MAPNODEVICE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 83)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_SEQ_PORT_MISCERROR&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 84)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_SEQ_TIMER&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 85)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_SEQ_PORTUNSPECIFIED&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 86)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_SEQ_NOMIDIPRESENT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 87)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_NO_WINDOW&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 90)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_CREATEWINDOW&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 91)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_FILE_READ&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 92)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_FILE_WRITE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 93)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">All custom device driver errors must be &gt;= than this value&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000">  </span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:10pt; color:#800080">MCIERR_CUSTOM_DRIVER_BASE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">(MCIERR_BASE + 256)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>Sample:
+<br>
+</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#0000FF"><b> 
+<br>
+</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>
+<br>
+</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:1pt; color:#0000FF"><b> 
+<br>
+</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:12pt; color:#000000"><span style="font-family:Helvetica,Arial; font-size:12pt; color:#0000FF"><b>Source Code:</b></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">     
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+ 
+<br>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></span></span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">SOURCE\WINAPI\MCI.C
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000"></span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="50"></td><td><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"></span></td></tr></table><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Helvetica,Arial; font-size:1pt; color:#000000"> 
+<br>
+</span></span></span>
+
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<script type="text/javascript" src="helpman_topicinit.js"></script>
+
+   <title>ListBox</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="ListBox" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+</head>
+<body style="margin:0px 0px 0px 0px; background:#FFFFE1;">
+
+
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%; background:#D4D0C8;">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <p class="p_Heading1"><span class="f_Heading1">ListBox</span></p>
+
+    </td>
+    <td style="text-align:right">
+     <span style="font-size:9pt">
+     <a href="introduction.htm">Top</a>&nbsp;
+     <a href="ini.htm">Previous</a>&nbsp;
+     <a href="mail.htm">Next</a>
+     </span>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p><span class="f_Heading1">&nbsp;</span></p>
+<p><span style="font-weight: bold;">Creating a ListBox from source code&nbsp; </span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 57px;">@ &lt;nRow&gt;, &lt;nCol&gt;<span style="color: #0000ff;"> LISTBOX</span> [<span style="font-weight: bold;"> &lt;oLbx&gt;</span> VAR ] <span style="font-weight: bold;">&lt;cnVar&gt;</span> ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ITEMS | PROMPTS <span style="font-weight: bold;">&lt;aList&gt;</span>  ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ SIZE <span style="font-weight: bold;">&lt;nWidth&gt;, &lt;nHeight&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON CHANGE <span style="font-weight: bold;">&lt;uChange&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON [ LEFT ] DBLCLICK <span style="font-weight: bold;">&lt;uLDblClick&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ OF | WINDOW | DIALOG <span style="font-weight: bold;">&lt;oWnd&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ VALID <span style="font-weight: bold;">&lt;uValid&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ COLOR | COLORS <span style="font-weight: bold;">&lt;nClrFore&gt;</span> [<span style="font-weight: bold;">,&lt;nClrBack&gt;</span>] ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ PIXEL ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ DESIGN ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ FONT <span style="font-weight: bold;">&lt;oFont&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ MESSAGE <span style="font-weight: bold;">&lt;cMsg&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ UPDATE ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ WHEN <span style="font-weight: bold;">&lt;uWhen&gt;</span> ]</p>
+<p style="margin: 0px 0px 0px 94px;">[ BITMAPS<span style="font-weight: bold;"> &lt;acBitmaps&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON DRAWITEM <span style="font-weight: bold;">&lt;uBmpSelect&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ MULTI | MULTIPLE | MULTISEL ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ SORT ] </p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold;">Creating a ListBox from resources&nbsp; </span></p>
+<p>&nbsp;</p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">REDEFINE LISTBOX</span> [<span style="font-weight: bold;"> &lt;oLbx&gt;</span> VAR ] <span style="font-weight: bold;">&lt;cnVar&gt;</span> ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ITEMS | PROMPTS <span style="font-weight: bold;">&lt;aItems&gt;</span> ]&nbsp; ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ FILES | FILESPEC <span style="font-weight: bold;">&lt;cFileSpec&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ID <span style="font-weight: bold;">&lt;nId&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON CHANGE <span style="font-weight: bold;">&lt;uChange&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON [ LEFT ] DBLCLICK <span style="font-weight: bold;">&lt;uLDblClick&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ OF | WINDOW | DIALOG <span style="font-weight: bold;">&lt;oWnd&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ HELPID | HELP ID <span style="font-weight: bold;">&lt;nHelpId&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ VALID <span style="font-weight: bold;">&lt;uValid&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ COLOR | COLORS <span style="font-weight: bold;">&lt;nClrFore&gt;</span> [,<span style="font-weight: bold;">&lt;nClrBack&gt;</span>] ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ MESSAGE <span style="font-weight: bold;">&lt;cMsg&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ UPDATE ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ WHEN <span style="font-weight: bold;">&lt;uWhen&gt;</span> ]</p>
+<p style="margin: 0px 0px 0px 94px;">[ BITMAPS <span style="font-weight: bold;">&lt;acBitmaps&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON DRAWITEM <span style="font-weight: bold;">&lt;uBmpSelect&gt;</span> ] </p>
+<p style="margin: 0px 0px 0px 94px;">&nbsp;</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nRow&gt;, &lt;nCol&gt; &nbsp; &nbsp; &nbsp; &nbsp;</span>The coordinates of the ListBox. They mimic text mode coordinates. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oLbx&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A reference to the ListBox object. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cnVar&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A Clipper variable, string or numeric, where FiveWin will automatically select the item selected in the ListBox. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;aList&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An Clipper array of strings, used to fill the ListBox items. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nWidth&gt;, &lt;nHeight&gt;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;</span>The dimensions of the ListBox in pixels. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uChange&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;</span>A codeblock to evaluate everytime a item of the ListBox is selected. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uLDblClick&gt;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;</span>A codeblock to evaluate when the user left double clicks the mouse over the listbox. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oWnd&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A reference to the container object of the ListBox, normally a window or a DialogBox. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uValid&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A codeblock that holds the VALID clause of the ListBox. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nClrFore&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The color of the text of the ListBox items. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nClrBack&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;</span>The color of the background of the ListBox items. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oFont&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An optional font object to use when painting the ListBox items. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cMsg&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The message to show at the messageBar of the ListBox container if defined (a window or a DialogBox normally). &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uWhen&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;</span>A codeblock that holds the WHEN clause of the ListBox. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cFileSpec&gt;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;</span>A 'mask' to use to automatically show files from disk.&nbsp; i.e.: &quot;*.*&quot; &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nId&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The control numeric identifier when managing resources. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nHelpId&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The help identifier for the ListBox. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;acBitmaps&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An optional array of bitmaps names when doing a ownerdraw ListBox. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uBmpSelect&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A codeblock to evaluate everytime a bitmap is going to be draw on a ownerdraw ListBox. This codeblock lets select the index of different bitmap to paint. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold; color: #000080;">CLAUSES</span></p>
+<p><span style="font-weight: bold; color: #000080;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #800000;">PIXEL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>To specify that &lt;nRow&gt; and &lt;nCol&gt; must be trated as pixels,and not simulated as MsDos text rows and cols. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">DESIGN&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>To let the user move around the control with the mouse. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">UPDATE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>To specify that this control should be repainted (:Refresh()) when issuing a &lt;oDlg&gt;:Update() of its container DialogBox. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">MULTI | MULTIPLE | MULTISEL &nbsp; &nbsp; &nbsp; &nbsp;</span>Alows Multiple selection. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">BITMAPS &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>To specify an array of bitmaps names to be used on a ownerdraw ListBox. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">ON DRAWITEM &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>To specify a certain bitmap index to paint on a ownerdraw ListBox.  &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">SORT &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>To show the ListBox containts sorted by name. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p>&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

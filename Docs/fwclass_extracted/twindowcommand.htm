@@ -1,0 +1,80 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<html>
+<head>
+   <title>Command</title>
+   <meta name="generator" content="Help & Manual">
+   <meta name="keywords" content="TWindow:Command">
+</head>
+
+
+
+<body bgcolor="#FFFFE1">
+
+
+<table width="100%" border="0" cellspacing="0" cellpadding="2" bgcolor="#C0C0C0">
+  <tr>
+    <td align="left">
+      
+<span style="font-family:Courier New; font-size:12pt; color:#000000"><b>TWindow:Command
+<br>
+</b></span>
+    </td>
+    <td align="right">
+     <font face="Arial" size="2">
+     <a href="twindowcircle.htm">Previous</a>&nbsp;
+     <a href="tacctable.htm">Top</a>&nbsp;
+     <a href="twindowcoorsupdate.htm">Next</a>
+     </font>
+    </td>
+  </tr>
+</table>
+<br>
+
+
+<span style="font-family:Courier New; font-size:10pt; color:#000000">
+<br>
+Process a generic command  
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax:
+<br>
+</b></span><span style="font-family:Courier New; font-size:10pt; color:#000000">   
+<br>
+TWindow:Command( &lt;nWParam&gt;, &lt;nLParam&gt; )
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters:
+<br>
+</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">
+<br>
+<b>&lt;nWParam&gt; </b>This parameter actually holds two pieces of information which have the following meaning:
+<br>
+
+<br>
+&lt;nCode&gt; = nHiWord(nWParam). This value specifies the notification code if the message is from a control. If the message is from an accelerator, this parameter is 1.  If the message is from a menu, this parameter is 0.
+<br>
+
+<br>
+nID = nLoWord(wParam);This part represents the                                      identifier of either an item, a control or an accelerator.
+<br>
+
+<br>
+<b>&lt;nLParam&gt;</b> This value contains the handle of the control sending the message if the message is from a control. Otherwise, this parameter is NULL.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Purpose:
+<br>
+</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">
+<br>
+This method is automatically called when processing a WM_COMMAND WinApi message. If a message is processed it should return 0.
+<br>
+
+<br>
+</span></span></span>
+
+</body>
+</html>
+

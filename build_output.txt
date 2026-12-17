@@ -1,0 +1,74 @@
+**********************************************************************
+** Visual Studio 2022 Developer Command Prompt v17.13.2
+** Copyright (c) 2022 Microsoft Corporation
+**********************************************************************
+[vcvarsall.bat] Environment initialized for: 'x64'
+hbmk2[uistudio]: Warning: Ignored option valid only on command-line:
+                 '-comp=msvc' in uistudio.hbp:11
+hbmk2[uistudio]: Warning: Ignored option valid only on command-line:
+                 '-cpu=x86_64' in uistudio.hbp:12
+hbmk2[uistudio]: Warning: Ignoring explicitly specified core header directory:
+                 C:\PRG\HB\HB_64_MSVC22\include (in option
+                 '-iC:\PRG\HB\HB_64_MSVC22\include' in uistudio.hbp:16)
+hbmk2[uistudio]: Warning: Ignoring explicitly specified core library: hbrtl (in
+                 option '-lhbrtl' in uistudio.hbp:30)
+hbmk2[uistudio]: Warning: Ignoring explicitly specified core library: hbvm (in
+                 option '-lhbvm' in uistudio.hbp:31)
+hbmk2[uistudio]: Warning: Ignoring explicitly specified core library: hbzlib
+                 (in option '-lhbzlib' in uistudio.hbp:36)
+hbmk2[uistudio]: Warning: Ignoring explicitly specified core library: hbzlib
+                 (in option '-lhbzlib' in uistudio.hbp:44)
+hbmk2[uistudio]: Warning: Ignoring explicitly specified core library: hbrtl (in
+                 option '-lhbrtl' in uistudio.hbp:49)
+hbmk2[uistudio]: Warning: Ignoring explicitly specified core library: hbvm (in
+                 option '-lhbvm' in uistudio.hbp:50)
+hbmk2[uistudio]: Warning: Ignoring explicitly specified core library: hblang
+                 (in option '-lhblang' in uistudio.hbp:52)
+hbmk2[uistudio]: Warning: Ignoring explicitly specified core library: hbmacro
+                 (in option '-lhbmacro' in uistudio.hbp:53)
+hbmk2[uistudio]: Warning: Ignoring explicitly specified core library: hbrdd (in
+                 option '-lhbrdd' in uistudio.hbp:54)
+hbmk2[uistudio]: Warning: Ignoring explicitly specified core library: rddntx
+                 (in option '-lrddntx' in uistudio.hbp:55)
+hbmk2[uistudio]: Warning: Ignoring explicitly specified core library: rddcdx
+                 (in option '-lrddcdx' in uistudio.hbp:56)
+hbmk2[uistudio]: Warning: Ignoring explicitly specified core library: rddfpt
+                 (in option '-lrddfpt' in uistudio.hbp:57)
+hbmk2[uistudio]: Warning: Ignoring explicitly specified core library: hbsix (in
+                 option '-lhbsix' in uistudio.hbp:58)
+hbmk2[uistudio]: Warning: Ignoring explicitly specified core library: hbdebug
+                 (in option '-lhbdebug' in uistudio.hbp:59)
+hbmk2[uistudio]: Warning: Ignoring explicitly specified core library: hbcommon
+                 (in option '-lhbcommon' in uistudio.hbp:60)
+hbmk2[uistudio]: Warning: Ignoring explicitly specified core library: hbpp (in
+                 option '-lhbpp' in uistudio.hbp:61)
+hbmk2[uistudio]: Warning: Ignoring explicitly specified core library: hbcpage
+                 (in option '-lhbcpage' in uistudio.hbp:62)
+hbmk2[uistudio]: Warning: Ignoring explicitly specified core library: hbzlib
+                 (in option '-lhbzlib' in uistudio.hbp:67)
+hbmk2[uistudio]: Warning: Ignoring explicitly specified core library: hbpcre
+                 (in option '-lhbpcre' in uistudio.hbp:68)
+hbmk2[uistudio]: Warning: Ignoring explicitly specified core library: hbcplr
+                 (in option '-lhbcplr' in uistudio.hbp:71)
+hbmk2: Linking... UIStudio.exe
+uistudio.obj : error LNK2001: s­mbolo externo HB_FUN_INIREAD sin resolver
+uistudio.obj : error LNK2001: s­mbolo externo HB_FUN_INIWRITE sin resolver
+uistudio.obj : error LNK2001: s­mbolo externo HB_FUN_GETFILENAME sin resolver
+uistudio.obj : error LNK2001: s­mbolo externo HB_FUN_CPUTFILE sin resolver
+uistudio.obj : error LNK2001: s­mbolo externo HB_FUN_INPUTBOX sin resolver
+uistudio.obj : error LNK2001: s­mbolo externo HB_FUN_GETFILEEXT sin resolver
+uistudio.obj : error LNK2001: s­mbolo externo HB_FUN_TMLE sin resolver
+uistudio.obj : error LNK2001: s­mbolo externo HB_FUN_TCOLUMN sin resolver
+uistudio.obj : error LNK2001: s­mbolo externo HB_FUN_GETFILEPATH sin resolver
+uistudio.obj : error LNK2001: s­mbolo externo HB_FUN_HB_GETEXITCODE sin resolver
+uistudio.obj : error LNK2001: s­mbolo externo HB_FUN_W32_SETDPIAWARE sin resolver
+uistudio.obj : error LNK2001: s­mbolo externo HB_FUN_HB_GETARGS sin resolver
+uistudio.obj : error LNK2001: s­mbolo externo HB_FUN_OAPPSTATE sin resolver
+UIStudio.exe : fatal error LNK1120: 13 externos sin resolver
+hbmk2[uistudio]: Error: Running linker. 1120
+link.exe @C:\Users\Andres\AppData\Local\Temp\t84m0w.lnk
+
+hbmk2: Error: Referenced, missing, but unknown function(s): INIREAD(),
+       INIWRITE(), GETFILENAME(), CPUTFILE(), INPUTBOX(), GETFILEEXT(), TMLE(),
+       TCOLUMN(), GETFILEPATH(), HB_GETEXITCODE(), W32_SETDPIAWARE(),
+       HB_GETARGS(), OAPPSTATE()

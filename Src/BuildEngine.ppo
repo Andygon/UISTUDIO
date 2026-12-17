@@ -1,0 +1,2766 @@
+#line 127 "C:\PRG\FWH\fwh2605\fwh64\include\fivewin.ch"
+EXTERNAL FW_GT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+extern errorsys
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+static aFwStack      := {}
+static _fwhtmp_      := nil
+#line 12 "BuildEngine.prg"
+_HB_CLASS BuildEngine ; function BuildEngine ( ... ) ; STATIC s_oClass ; LOCAL nScope, oClass, oInstance ; IF s_oClass == NIL .AND. __clsLockDef( @s_oClass ) ; BEGIN SEQUENCE ; nScope := 1 ; ( ( nScope ) ) ; oClass := iif( .F.,, HBClass():new( "BuildEngine", iif( .F., { }, { @HBObject() } ), @BuildEngine() ) ) ;
+
+
+   _HB_MEMBER { cProjectFile } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"cProjectFile"}, .F. )
+   _HB_MEMBER { cProfile } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"cProfile"}, .F. )
+   _HB_MEMBER { cCompiler } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"cCompiler"}, .F. )
+   _HB_MEMBER { cArch } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"cArch"}, .F. )
+   _HB_MEMBER { lIncremental } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"lIncremental"}, .F. )
+   _HB_MEMBER { nThreads } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"nThreads"}, .F. )
+   _HB_MEMBER { cHarbourRoot } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"cHarbourRoot"}, .F. )
+   _HB_MEMBER { cFiveWinRoot } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"cFiveWinRoot"}, .F. )
+   _HB_MEMBER { cMSVCRoot } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"cMSVCRoot"}, .F. )
+   _HB_MEMBER { cWorkingDir } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"cWorkingDir"}, .F. )
+   _HB_MEMBER { cOutputDir } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"cOutputDir"}, .F. )
+   _HB_MEMBER { cIntermediateDir } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"cIntermediateDir"}, .F. )
+
+
+   _HB_MEMBER { lRunning } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"lRunning"}, .F. )
+   _HB_MEMBER { lSuccess } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"lSuccess"}, .F. )
+   _HB_MEMBER { aOutputLines } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"aOutputLines"}, .F. )
+   _HB_MEMBER { aErrors } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"aErrors"}, .F. )
+   _HB_MEMBER { nExitCode } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"nExitCode"}, .F. )
+   _HB_MEMBER { cLastCommand } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"cLastCommand"}, .F. )
+
+
+   _HB_MEMBER { bOnOutput } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"bOnOutput"}, .F. )
+   _HB_MEMBER { bOnComplete } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"bOnComplete"}, .F. )
+   _HB_MEMBER { bOnError } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"bOnError"}, .F. )
+
+
+   _HB_MEMBER { nProcessHandle } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"nProcessHandle"}, .F. )
+
+
+
+
+
+   _HB_MEMBER New( cProjectFile, cProfile); oClass:AddMethod( "New", @BuildEngine_New(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+
+   _HB_MEMBER Run(); oClass:AddMethod( "Run", @BuildEngine_Run(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER RunRebuild(); oClass:AddMethod( "RunRebuild", @BuildEngine_RunRebuild(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER RunCommand( cCmd); oClass:AddMethod( "RunCommand", @BuildEngine_RunCommand(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetEnvironmentSetup(); oClass:AddMethod( "GetEnvironmentSetup", @BuildEngine_GetEnvironmentSetup(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetBuildCommand( lRebuild); oClass:AddMethod( "GetBuildCommand", @BuildEngine_GetBuildCommand(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetCleanCommand(); oClass:AddMethod( "GetCleanCommand", @BuildEngine_GetCleanCommand(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+
+   _HB_MEMBER GetHBPFile(); oClass:AddMethod( "GetHBPFile", @BuildEngine_GetHBPFile(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetProfileFlags(); oClass:AddMethod( "GetProfileFlags", @BuildEngine_GetProfileFlags(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetArchFlags(); oClass:AddMethod( "GetArchFlags", @BuildEngine_GetArchFlags(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetOutputName(); oClass:AddMethod( "GetOutputName", @BuildEngine_GetOutputName(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER FindMainPRG(); oClass:AddMethod( "FindMainPRG", @BuildEngine_FindMainPRG(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+
+   _HB_MEMBER ProcessOutputLine( cLine); oClass:AddMethod( "ProcessOutputLine", @BuildEngine_ProcessOutputLine(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER ParseErrorLine( cLine); oClass:AddMethod( "ParseErrorLine", @BuildEngine_ParseErrorLine(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetErrors(); oClass:AddMethod( "GetErrors", @BuildEngine_GetErrors(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+
+   _HB_MEMBER Cancel(); oClass:AddMethod( "Cancel", @BuildEngine_Cancel(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+oClass:Create() ; ; ALWAYS ; __clsUnlockDef( @s_oClass, oClass ) ; end ; oInstance := oClass:Instance() ; IF __objHasMsg( oInstance, "InitClass" ) ; oInstance:InitClass( ... ) ; END ; RETURN oInstance ; END ; RETURN s_oClass:Instance() AS CLASS BuildEngine ;
+
+
+
+
+
+static FUNCTION BuildEngine_New( cProjectFile, cProfile ) ; local Self AS CLASS BuildEngine := QSelf() AS CLASS BuildEngine
+   ::cProjectFile := cProjectFile
+   ::cProfile := cProfile
+   ::cCompiler := "msvc"
+   ::cArch := "x64"
+   ::lIncremental := .T.
+   ::nThreads := 4
+   ::aOutputLines := {}
+   ::aErrors := {}
+   ::lRunning := .F.
+   ::lSuccess := .F.
+   ::nExitCode := 0
+
+
+   IF ValType( GetAppState() ) == "O"
+      ::cHarbourRoot := GetAppState():GetHBRoot()
+      ::cFiveWinRoot := GetAppState():GetFWRoot()
+      ::cMSVCRoot := GetAppState():GetMSVCRoot()
+   ENDIF
+
+   ::cWorkingDir := GetFilePath( cProjectFile )
+   ::cOutputDir := ::cWorkingDir + "bin\"
+   ::cIntermediateDir := ::cWorkingDir + "obj\"
+
+RETURN Self
+
+
+
+
+
+static FUNCTION BuildEngine_Run( ) ; local Self AS CLASS BuildEngine := QSelf() AS CLASS BuildEngine
+   ::lRunning := .T.
+   ::aOutputLines := {}
+   ::aErrors := {}
+   ::lSuccess := .F.
+
+   ::cLastCommand := ::GetBuildCommand( .F. )
+
+
+
+   ::RunCommand( ::cLastCommand )
+
+   ::lRunning := .F.
+
+   IF ValType( ::bOnComplete ) == "B"
+      Eval( ::bOnComplete, ::lSuccess )
+   ENDIF
+
+RETURN ::lSuccess
+
+
+
+
+
+static FUNCTION BuildEngine_RunRebuild( ) ; local Self AS CLASS BuildEngine := QSelf() AS CLASS BuildEngine
+   ::lRunning := .T.
+   ::aOutputLines := {}
+   ::aErrors := {}
+   ::lSuccess := .F.
+
+
+   ::cLastCommand := ::GetCleanCommand()
+
+   ::RunCommand( ::cLastCommand )
+
+
+   ::cLastCommand := ::GetBuildCommand( .T. )
+
+   ::RunCommand( ::cLastCommand )
+
+   ::lRunning := .F.
+
+   IF ValType( ::bOnComplete ) == "B"
+      Eval( ::bOnComplete, ::lSuccess )
+   ENDIF
+
+RETURN ::lSuccess
+
+
+
+
+
+static FUNCTION BuildEngine_RunCommand( cCmd ) ; local Self AS CLASS BuildEngine := QSelf() AS CLASS BuildEngine
+   LOCAL cOutput := ""
+   LOCAL nExit
+   LOCAL cLine
+   LOCAL cCmdWithEnv := ::GetEnvironmentSetup() + " " + cCmd
+   LOCAL cTempFile := ::GetTempFileName( "uistudio_build_" )
+   LOCAL aLines := {}
+   LOCAL i := 0
+
+
+
+
+   cCmdWithEnv += " > " + cTempFile + " 2>&1"
+
+
+   nExit := hb_Run( cCmdWithEnv, .T. )
+
+   ::nExitCode := nExit
+
+
+   IF File( cTempFile )
+      cOutput := MemoRead( cTempFile )
+      FErase( cTempFile )
+   ENDIF
+
+
+   IF !Empty( cOutput )
+      aLines := StrSplitLines( cOutput )
+      FOR i := 1 TO Len( aLines )
+         cLine := aLines[ i ]
+         ::ProcessOutputLine( cLine )
+      NEXT
+   ENDIF
+
+   ::lSuccess := ( nExit == 0 )
+
+
+
+RETURN ::lSuccess
+
+
+
+
+
+static FUNCTION BuildEngine_GetEnvironmentSetup( ) ; local Self AS CLASS BuildEngine := QSelf() AS CLASS BuildEngine
+   LOCAL cSetup := ""
+   LOCAL cVCVars
+
+
+   IF ::cCompiler == "msvc" .AND. !Empty( ::cMSVCRoot )
+      cVCVars := ::cMSVCRoot + "\..\..\VC\Auxiliary\Build\vcvarsall.bat"
+      IF File( cVCVars )
+         cSetup += 'call "' + cVCVars + '" amd64 && '
+      ELSE
+
+         cSetup += 'call "%ProgramFiles%\Microsoft Visual Studio\2022\Community\VC\Auxiliary\Build\vcvarsall.bat" amd64 && '
+      ENDIF
+   ENDIF
+
+
+   IF !Empty( ::cHarbourRoot )
+      cSetup += "set HB_ROOT=" + ::cHarbourRoot + " && "
+      cSetup += "set PATH=" + ::cHarbourRoot + "\bin\win\msvc64;%PATH% && "
+   ENDIF
+
+   IF !Empty( ::cFiveWinRoot )
+      cSetup += "set FWDIR=" + ::cFiveWinRoot + " && "
+      cSetup += "set PATH=" + ::cFiveWinRoot + "\dll;%PATH% && "
+   ENDIF
+
+
+   cSetup += 'cd /d "' + ::cWorkingDir + '" && '
+
+RETURN cSetup
+
+
+
+
+
+static FUNCTION BuildEngine_GetBuildCommand( lRebuild ) ; local Self AS CLASS BuildEngine := QSelf() AS CLASS BuildEngine
+   LOCAL cCmd := ""
+   LOCAL cHBPFile := ::GetHBPFile()
+   LOCAL cProfileFlag := ::GetProfileFlags()
+   LOCAL cArchFlag := ::GetArchFlags()
+   LOCAL cIncFlag := If( ::lIncremental, "-inc", "" )
+   LOCAL cJobsFlag := "-jobs=" + Str( ::nThreads )
+   LOCAL cHBMK2, cMain
+
+
+   cHBMK2 := ::cHarbourRoot + "\bin\win\msvc64\hbmk2.exe"
+   IF !File( cHBMK2 )
+      cHBMK2 := "hbmk2"
+   ENDIF
+
+   cCmd := '"' + cHBMK2 + '" '
+
+   IF !Empty( cHBPFile )
+      cCmd += '"' + cHBPFile + '" '
+   ELSE
+
+      cMain := ::FindMainPRG()
+      IF !Empty( cMain )
+         cCmd += '"' + cMain + '" '
+      ENDIF
+   ENDIF
+
+
+   cCmd += cProfileFlag + " " + cArchFlag + " " + cIncFlag + " " + cJobsFlag + " "
+
+
+   IF !Empty( ::cFiveWinRoot )
+      cCmd += '-i"' + ::cFiveWinRoot + '\include" '
+   ENDIF
+   IF !Empty( ::cHarbourRoot )
+      cCmd += '-i"' + ::cHarbourRoot + '\include" '
+   ENDIF
+
+
+   cCmd += '-o"' + ::GetOutputName() + '" '
+
+
+   cCmd += "-v "
+
+
+   IF lRebuild
+      cCmd += "-rebuild "
+   ENDIF
+
+RETURN cCmd
+
+static FUNCTION BuildEngine_GetCleanCommand( ) ; local Self AS CLASS BuildEngine := QSelf() AS CLASS BuildEngine
+   LOCAL cCmd := ""
+   LOCAL cHBPFile := ::GetHBPFile()
+   LOCAL cHBMK2 := ::cHarbourRoot + "\bin\win\msvc64\hbmk2.exe"
+
+   IF !File( cHBMK2 )
+      cHBMK2 := "hbmk2"
+   ENDIF
+
+   cCmd := '"' + cHBMK2 + '" '
+
+   IF !Empty( cHBPFile )
+      cCmd += '"' + cHBPFile + '" '
+   ENDIF
+
+   cCmd += "-clean "
+
+RETURN cCmd
+
+
+
+
+
+static FUNCTION BuildEngine_GetHBPFile( ) ; local Self AS CLASS BuildEngine := QSelf() AS CLASS BuildEngine
+   LOCAL cBase := ::cProjectFile
+   LOCAL cHBP, cDir, aFiles
+
+
+   IF Lower( GetFileExt( cBase ) ) == ".uip"
+      cHBP := GetFilePath( cBase ) + GetFileName( cBase ) + ".hbp"
+      IF File( cHBP )
+         RETURN cHBP
+      ENDIF
+   ENDIF
+
+
+   IF Lower( GetFileExt( cBase ) ) == ".hbp"
+      RETURN cBase
+   ENDIF
+
+
+   cDir := GetFilePath( cBase )
+   aFiles := Directory( cDir + "*.hbp" )
+   IF Len( aFiles ) > 0
+      RETURN cDir + aFiles[1][1]
+   ENDIF
+
+RETURN ""
+
+static FUNCTION BuildEngine_GetProfileFlags( ) ; local Self AS CLASS BuildEngine := QSelf() AS CLASS BuildEngine
+   DO CASE
+      CASE Upper( ::cProfile ) == "DEBUG"
+         RETURN "-debug -optim-"
+      CASE Upper( ::cProfile ) == "RELEASE"
+         RETURN "-optim"
+      CASE Upper( ::cProfile ) == "PROFILE"
+         RETURN "-debug -optim -pg"
+      OTHERWISE
+         RETURN "-debug -optim-"
+   ENDCASE
+RETURN "-debug -optim-"
+
+static FUNCTION BuildEngine_GetArchFlags( ) ; local Self AS CLASS BuildEngine := QSelf() AS CLASS BuildEngine
+   DO CASE
+      CASE Upper( ::cArch ) == "X64"
+         RETURN "-arch=x64 -comp=msvc -cpu=x86_64"
+      CASE Upper( ::cArch ) == "X86"
+         RETURN "-arch=x86 -comp=msvc -cpu=x86"
+      OTHERWISE
+         RETURN "-arch=x64 -comp=msvc -cpu=x86_64"
+   ENDCASE
+RETURN "-arch=x64 -comp=msvc -cpu=x86_64"
+
+static FUNCTION BuildEngine_GetOutputName( ) ; local Self AS CLASS BuildEngine := QSelf() AS CLASS BuildEngine
+   LOCAL cName := GetFileName( ::cProjectFile )
+   cName := GetFileName( cName )
+RETURN cName
+
+static FUNCTION BuildEngine_FindMainPRG( ) ; local Self AS CLASS BuildEngine := QSelf() AS CLASS BuildEngine
+   LOCAL aFiles := Directory( ::cWorkingDir + "*.prg" )
+   LOCAL i, cFile, cContent
+
+   FOR i := 1 TO Len( aFiles )
+      cFile := ::cWorkingDir + aFiles[i][1]
+      cContent := Upper( MemoRead( cFile ) )
+      IF "FUNCTION MAIN" $ cContent .OR. "PROCEDURE MAIN" $ cContent
+         RETURN cFile
+      ENDIF
+   NEXT
+
+
+   IF Len( aFiles ) > 0
+      RETURN ::cWorkingDir + aFiles[1][1]
+   ENDIF
+
+RETURN ""
+
+
+
+
+
+static FUNCTION BuildEngine_ProcessOutputLine( cLine ) ; local Self AS CLASS BuildEngine := QSelf() AS CLASS BuildEngine
+   LOCAL aError
+
+   ::aOutputLines[ Len( ::aOutputLines ) + 1 ] := cLine
+
+
+   IF ValType( ::bOnOutput ) == "B"
+      Eval( ::bOnOutput, cLine )
+   ENDIF
+
+
+   aError := ::ParseErrorLine( cLine )
+   IF !Empty( aError )
+      ::aErrors[ Len( ::aErrors ) + 1 ] := aError
+      IF ValType( ::bOnError ) == "B"
+         Eval( ::bOnError, aError )
+      ENDIF
+   ENDIF
+
+RETURN NIL
+
+static FUNCTION BuildEngine_ParseErrorLine( cLine ) ; local Self AS CLASS BuildEngine := QSelf() AS CLASS BuildEngine
+   LOCAL aMatch
+   LOCAL aError := {}
+
+
+
+   aMatch := hb_RegexMatch( "^(?<file>[^(]+)\((?<line>\d+)\)\s+(?<type>Error\.or\.Warning)\s+(?<code>\w+)\s+(?<msg>.+)$", cLine )
+   IF !Empty( aMatch )
+      aError := { aMatch["file"], aMatch["line"], aMatch["type"], aMatch["code"], aMatch["msg"] }
+      RETURN aError
+   ENDIF
+
+
+   aMatch := hb_RegexMatch( "^(?<file>[^(]+)\((?<line>\d+)\):\s+(?<type>error\.or\.warning)\s+(?<code>\w+):\s+(?<msg>.+)$", cLine )
+   IF !Empty( aMatch )
+      aError := { aMatch["file"], aMatch["line"], Upper( aMatch["type"] ), aMatch["code"], aMatch["msg"] }
+      RETURN aError
+   ENDIF
+
+
+   aMatch := hb_RegexMatch( "^(?<file>[^:]+)\s*:\s+(?<type>error\.or\.warning)\s+(?<code>LNK\d+):\s+(?<msg>.+)$", cLine )
+   IF !Empty( aMatch )
+      aError := { aMatch["file"], "0", Upper( aMatch["type"] ), aMatch["code"], aMatch["msg"] }
+      RETURN aError
+   ENDIF
+
+
+   aMatch := hb_RegexMatch( "^hbmk2: (?<type>Error\.or\.Warning):\s+(?<msg>.+)$", cLine )
+   IF !Empty( aMatch )
+      aError := { ::cProjectFile, "0", aMatch["type"], "HBMK2", aMatch["msg"] }
+      RETURN aError
+   ENDIF
+
+RETURN NIL
+
+static FUNCTION BuildEngine_GetErrors( ) ; local Self AS CLASS BuildEngine := QSelf() AS CLASS BuildEngine
+RETURN ::aErrors
+
+
+
+
+
+static FUNCTION BuildEngine_Cancel( ) ; local Self AS CLASS BuildEngine := QSelf() AS CLASS BuildEngine
+   IF ::lRunning .AND. ::nProcessHandle <> 0
+
+
+      ::lRunning := .F.
+   ENDIF
+RETURN NIL
+
+
+
+
+
+
+FUNCTION GetTempFileName( cPrefix )
+   LOCAL cTempPath := GetMyTempPath()
+   LOCAL cFileName := ""
+   LOCAL nCounter := 0
+
+   while .T.
+      nCounter++
+      cFileName := cTempPath + cPrefix + StrZero( nCounter, 6 ) + ".tmp"
+      IF !File( cFileName )
+         EXIT
+      ENDIF
+   ENDDO
+
+RETURN cFileName
+
+
+FUNCTION GetMyTempPath()
+   LOCAL cPath := ""
+
+
+   cPath := GetEnv( "TEMP" )
+   IF !Empty( cPath ) .AND. Directory( cPath ) .AND. Right( cPath, 1 ) <> "\"
+      cPath += "\"
+      RETURN cPath
+   ENDIF
+
+
+   cPath := GetEnv( "TMP" )
+   IF !Empty( cPath ) .AND. Directory( cPath ) .AND. Right( cPath, 1 ) <> "\"
+      cPath += "\"
+      RETURN cPath
+   ENDIF
+
+
+   RETURN CurDir() + "\"
+
+
+FUNCTION StrSplitLines( cStr )
+   LOCAL aLines := {}
+   LOCAL nPos := 1
+   LOCAL nLen := Len( cStr )
+   LOCAL cLine := ""
+   LOCAL nEnd := 0
+
+   IF Empty( cStr )
+      RETURN aLines
+   ENDIF
+
+   WHILE nPos <= nLen
+      nEnd := At( Chr(13)+Chr(10), SubStr( cStr, nPos ) )
+      IF nEnd == 0
+         cLine := SubStr( cStr, nPos )
+         nPos := nLen + 1
+      ELSE
+         cLine := SubStr( cStr, nPos, nEnd - 1 )
+         nPos := nPos + nEnd + 1
+      ENDIF
+      AAdd( aLines, cLine )
+   ENDDO
+
+RETURN aLines

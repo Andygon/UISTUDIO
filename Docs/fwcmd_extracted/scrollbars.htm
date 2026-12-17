@@ -1,0 +1,123 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<script type="text/javascript" src="helpman_topicinit.js"></script>
+
+   <title>ScrollBars</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="ScrollBars+" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+</head>
+<body style="margin:0px 0px 0px 0px; background:#FFFFE1;">
+
+
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%; background:#D4D0C8;">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <p class="p_Heading1"><span class="f_Heading1">ScrollBars</span></p>
+
+    </td>
+    <td style="text-align:right">
+     <span style="font-size:9pt">
+     <a href="introduction.htm">Top</a>&nbsp;
+     <a href="set_multiple.htm">Previous</a>&nbsp;
+     <a href="topic197.htm">Next</a>
+     </span>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p><span class="f_Heading1">&nbsp;</span></p>
+<p><span style="font-weight: bold;">Creating a ScrollBar from source code&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 57px;">@ <span style="font-weight: bold;">&lt;nRow&gt;,</span> <span style="font-weight: bold;">&lt;nCol&gt;</span><span style="color: #0000ff;"> SCROLLBAR</span> [<span style="font-weight: bold;">&lt;oSbr&gt;</span>] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ HORIZONTAL | VERTICAL ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ RANGE <span style="font-weight: bold;">&lt;nMin&gt;, &lt;nMax&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ PAGESTEP <span style="font-weight: bold;">&lt;nPgStep&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ SIZE &lt;nWidth&gt;, <span style="font-weight: bold;">&lt;nHeight&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ UP | ON UP <span style="font-weight: bold;">&lt;uUpAction&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ DOWN | ON DOWN <span style="font-weight: bold;">&lt;uDownAction&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ PAGEUP | ON PAGEUP <span style="font-weight: bold;">&lt;uPgUpAction&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ PAGEDOWN | ON PAGEDOWN <span style="font-weight: bold;">&lt;uPgDownAction&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON THUMBPOS <span style="font-weight: bold;">&lt;uPos&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ PIXEL ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ COLOR | COLORS <span style="font-weight: bold;">&lt;nClrFore&gt;;</span>[,<span style="font-weight: bold;">&lt;nClrBack&gt;</span>] ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ MESSAGE <span style="font-weight: bold;">&lt;cMsg&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ UPDATE ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ WHEN <span style="font-weight: bold;">&lt;uWhen&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ VALID <span style="font-weight: bold;">&lt;uValid&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ DESIGN ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ OF <span style="font-weight: bold;">&lt;oWnd&gt;</span> ]</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold;">Creating a ScrollBar from resources&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></p>
+<p> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">REDEFINE SCROLLBAR</span> [ <span style="font-weight: bold;">&lt;oSbr&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ID <span style="font-weight: bold;">&lt;nID&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ RANGE <span style="font-weight: bold;">&lt;nMin&gt;, &lt;nMax&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ PAGESTEP <span style="font-weight: bold;">&lt;nPgStep&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ UP | ON UP | ON LEFT <span style="font-weight: bold;">&lt;uUpAction&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ DOWN | ON DOWN | ON RIGHT <span style="font-weight: bold;">&lt;uDownAction&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ PAGEUP | ON PAGEUP <span style="font-weight: bold;">&lt;uPgUpAction&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ PAGEDOWN | ON PAGEDOWN <span style="font-weight: bold;">&lt;uPgDownAction&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON THUMBPOS <span style="font-weight: bold;">&lt;uPos&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ COLOR | COLORS <span style="font-weight: bold;">&lt;nClrFore&gt;;</span>[,<span style="font-weight: bold;">&lt;nClrBack&gt;</span>] ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ OF&nbsp; <span style="font-weight: bold;">&lt;oDlg&gt;</span> ]</p>
+<p style="margin: 0px 0px 0px 94px;">[ MESSAGE <span style="font-weight: bold;">&lt;cMsg&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ UPDATE ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ WHEN <span style="font-weight: bold;">&lt;uWhen&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ VALID <span style="font-weight: bold;">&lt;uValid&gt;</span> ] </p>
+<p style="margin: 0px 0px 0px 94px;">&nbsp;</p>
+<p> For 'non-true ScrollBars' (when using WS_VSCROLL or WS_HSCROLL styles )</p>
+<p>&nbsp;</p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">DEFINE SCROLLBAR </span>[ <span style="font-weight: bold;">&lt;oSbr&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ HORIZONTAL | VERTICAL ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ RANGE <span style="font-weight: bold;">&lt;nMin&gt;, &lt;nMax&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ PAGESTEP <span style="font-weight: bold;">&lt;nPgStep&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ UP | ON UP <span style="font-weight: bold;">&lt;uUpAction&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ DOWN | ON DOWN <span style="font-weight: bold;">&lt;uDownAction&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ PAGEUP | ON PAGEUP <span style="font-weight: bold;">&lt;uPgUpAction&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ PAGEDOWN | ON PAGEDOWN <span style="font-weight: bold;">&lt;uPgDownAction&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON THUMBPOS <span style="font-weight: bold;">&lt;uPos&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ COLOR | COLORS <span style="font-weight: bold;">&lt;nClrFore&gt;;</span>[,<span style="font-weight: bold;">&lt;nClrBack&gt;</span>] ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ OF | WINDOW | DIALOG <span style="font-weight: bold;">&lt;oWnd&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 94px;">[ MESSAGE <span style="font-weight: bold;">&lt;cMsg&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ UPDATE ];</p>
+<p style="margin: 0px 0px 0px 94px;">[ WHEN <span style="font-weight: bold;">&lt;uWhen&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ VALID <span style="font-weight: bold;">&lt;uValid&gt;</span> ] </p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nRow&gt;, &lt;nCol&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The coordinates of the ScrollBar. We simulate Text coordinates. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oSbr&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A reference to the ScrollBar Object. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oDlg&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The container window of the ScrollBar. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nMin&gt;, &lt;nMax&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The range of values to be represented by the scrollbar. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nPgStep&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The increment of value when PageUp or PageDown is selected on the Scrollbar. That is, when clicking between the thumb and the top arrow or when clicking&nbsp; between the thumb and the bottom arrow. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nWidth&gt; &lt;nHeight&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The dimensions in pixels of the ScrollBar. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uUpAction&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An action to be performed when going up is selected on the scrollbar. That is, when clicking on the top arrow or when pressing the key K_UP. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uDownAction&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An action to be performed when going down is selected on the scrollbar. That is, when clicking on the bottom arrow or when pressing the key K_DOWN. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uPgUpAction&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An action to be performed when page up is selected on the scrollbar. That is, when clicking between the thumb and the top arrow. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uPgDownAction&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An action to be performed when page down is selected on the Scrollbar. That is, when clicking between the thumb and the bottom arrow. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uPos&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An action to be performed when the thumb is moved by the user and left on a different position. The new position is automatically provided as nPos value. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nId&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The numeric resource identifier of the Control. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nClrFore&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Foreground color as a RGB number, or as a xBase string &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nClrBack&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Background color as a RGB number &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uValid&gt;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An expression to validate when the control is going to lose the focus. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cMsg&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The associated message of this control &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uWhen&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>It is an expression to evaluate indicating if the control is or not enable. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold; color: #000080;">CLAUSES</span></p>
+<p><span style="font-weight: bold; color: #000080;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #800000;">HORIZONTAL VERTICAL &nbsp; &nbsp; &nbsp; &nbsp;</span>To use a horizontal or vertical scrollbar. Only useful when creating &nbsp; &nbsp; &nbsp; &nbsp;from source code. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">PIXEL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>To use pixel coordinates instead of Text coordinates. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">DESIGN&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Allows the user to move and resize with the mouse &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">UPDATE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>This control may be updated from TDialog:Update() METHOD &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p>&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

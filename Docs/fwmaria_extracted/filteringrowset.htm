@@ -1,0 +1,107 @@
+﻿<!DOCTYPE html>
+
+<html>
+	
+<head>
+	<title>Filtering RowSet</title>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="description" content="" />
+    <meta name="generator" content="HelpNDoc Personal Edition 8.3.1.337" />
+	
+	
+	
+	<link type="text/css" rel="stylesheet" media="all" href="css/reset.css" />
+	<link type="text/css" rel="stylesheet" media="all" href="css/base.css" />
+	<link type="text/css" rel="stylesheet" media="all" href="css/hnd.css" />
+	<!--[if lte IE 8]>
+		<link type="text/css" rel="stylesheet" media="all" href="css/ielte8.css" />
+	<![endif]-->
+
+	<style type="text/css">
+		#topic_header
+		{
+			background-color: #EFEFEF;
+		}
+	</style>
+
+	
+
+	<script type="text/javascript" src="js/chmRelative.js"></script>
+	
+	
+</head>
+
+<body>
+
+
+
+	
+		<div id="topic_header">
+			<div id="topic_header_content">
+				<h1>Filtering RowSet</h1>
+				
+				
+				<div id="topic_breadcrumb">
+					<a href="RowsetObject.htm">Rowset Object</a> &rsaquo;&rsaquo; 
+				</div>
+				
+			</div>
+			
+			<div id="topic_header_nav">
+				
+				
+				<a href="RowsetObject.htm"><img src="img/arrow_up.png" alt="Parent"/></a>
+				
+				
+				
+				<a href="SortingandSearching.htm"><img src="img/arrow_left.png" alt="Previous"/></a>
+				
+				
+				
+				<a href="ReQueryRefreshandReSync.htm"><img src="img/arrow_right.png" alt="Next"/></a>
+				
+				
+			</div>
+			
+			<div class="clear"></div>
+		</div>
+	
+	
+	<div id="topic_content">
+		
+<p class="rvps2"><span class="rvts11"><br/></span></p>
+<p class="rvps2"><span class="rvts11">After creating a rowset object, you can use</span><span class="rvts15"> SetFilter() </span><span class="rvts11">method to filter its content.</span></p>
+<p class="rvps2"><span class="rvts11">Filtering of the rowset is done on the client independent of the server, where as other libs read the entire query result again from the server with a revised where clause. This results in a performance difference.</span><br/><span class="rvts11"></span><br/><span class="rvts11">Filter expression should be in DBF syntax and evaluated with DBF rules but not in Sql syntax. However, RowSet object tries its best to translate the Sql syntax to Dbf syntax in simple cases.</span></p>
+<p class="rvps5"><span class="rvts11"></span><br/><span class="rvts11">oRs:SetFilter()&nbsp;--&gt; present filter expression</span><br/><span class="rvts11">oRs:SetFilter( cFilter )&nbsp;--&gt; cFilter</span><br/><span class="rvts11"></span><br/><span class="rvts11">oRs:SetFilter( cFilter, aParams )&nbsp;--&gt; cFilter</span><br/><span class="rvts11">oRs:ReFilter( aParams )</span><br/><span class="rvts11">oRs:Filter := cFilter&nbsp;// ADO compatible</span></p>
+<p class="rvps2"><span class="rvts11"><br/></span></p>
+<p class="rvps2"><span class="rvts11">Variables can not be used in the filter expression. Either convert the variables as constants or use Filter with parameters.</span></p>
+<p class="rvps5"><span class="rvts11"></span><br/><span class="rvts11">Example:</span><br/><span class="rvts11">"age between 30 and 40" is translated as "age &gt;= 30 .and. age &lt;= 40"</span><br/><span class="rvts11">"name like 'R_m%'" is translated as "HB_WILDMATCHI( "R?m*", name)" or "WILDMATCH( "R?M*", Upper( name ) )"</span></p>
+<p class="rvps2"><span class="rvts11"></span><br/><span class="rvts15">We recommend using Parameterised filters</span><span class="rvts11">: First advantage is that we need to go through the difficult process of concatenating the prepare the expression. Normally we need to do something like this:</span></p>
+<p class="rvps5"><span class="rvts11"></span><br/><span class="rvts11">cFilter := "fname = '" + cVar + "'", etc.</span><br/><span class="rvts11">Parameterised filters save this work. Example:</span><br/><span class="rvts11"><br/></span></p>
+<p class="rvps5"><span class="rvts11">cDept :=&nbsp;"123"</span><br/><span class="rvts11">dDate :=&nbsp;{^&nbsp;2008/02/20&nbsp;}</span><br/><span class="rvts11">oRs:SetFilter(&nbsp;"dept = ? and hiredate &gt; ?",&nbsp;{&nbsp;cDept, dDate&nbsp;}&nbsp;)</span><br/><span class="rvts11">&nbsp;</span></p>
+<p class="rvps2"><span class="rvts11">This is easier to write. RowSet object internally takes all the tedium of converting the variables into suitable constants.</span><br/><span class="rvts11"></span><br/><span class="rvts11">Another advantage is that later we can change the variables and again call</span><br/><span class="rvts11">oRs:</span><span class="rvts15">ReFilter</span><span class="rvts11">( { "456", dNewDate } )</span><br/><span class="rvts11"></span><br/><span class="rvts11">Record positioning after filter is set: If the current record satisfies the filter condition, the record pointer stays on the current record even after the filter is set. Otherwise record pointer moves to the first filtered set.</span></p>
+<p class="rvps2"><span class="rvts6"></span><span class="rvts6"></span></p>
+<p class="rvps4" style="clear: both;"><span class="rvts12">Created with the Personal Edition of HelpNDoc: </span><a class="rvts13" href="https://www.helpndoc.com/help-authoring-tool">Easy to use tool to create HTML Help files and Help web sites</a></p>
+
+	</div>
+	
+	
+		<div id="topic_footer">
+
+			<div id="topic_footer_content">
+				Copyright &copy; &lt;Dates&gt; by &lt;Authors&gt;. All Rights Reserved.
+			</div>
+		</div>
+	
+
+	<div id="custom_footer"></div>
+
+	
+	
+
+	
+</body>
+	
+</html>
+

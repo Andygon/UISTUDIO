@@ -1,0 +1,99 @@
+﻿<!DOCTYPE html>
+
+<html>
+	
+<head>
+	<title>Building MySql application</title>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="description" content="" />
+    <meta name="generator" content="HelpNDoc Personal Edition 8.3.1.337" />
+	
+	
+	
+	<link type="text/css" rel="stylesheet" media="all" href="css/reset.css" />
+	<link type="text/css" rel="stylesheet" media="all" href="css/base.css" />
+	<link type="text/css" rel="stylesheet" media="all" href="css/hnd.css" />
+	<!--[if lte IE 8]>
+		<link type="text/css" rel="stylesheet" media="all" href="css/ielte8.css" />
+	<![endif]-->
+
+	<style type="text/css">
+		#topic_header
+		{
+			background-color: #EFEFEF;
+		}
+	</style>
+
+	
+
+	<script type="text/javascript" src="js/chmRelative.js"></script>
+	
+	
+</head>
+
+<body>
+
+
+
+	
+		<div id="topic_header">
+			<div id="topic_header_content">
+				<h1>Building MySql application</h1>
+				
+				
+			</div>
+			
+			<div id="topic_header_nav">
+				
+				
+				<a href="Introduction.htm"><img src="img/arrow_left.png" alt="Previous"/></a>
+				
+				
+				
+				<a href="ConnectionObject.htm"><img src="img/arrow_right.png" alt="Next"/></a>
+				
+				
+			</div>
+			
+			<div class="clear"></div>
+		</div>
+	
+	
+	<div id="topic_content">
+		
+<p class="rvps2"><span class="rvts11">If your application is already using any 3rd party lib, it already linked with libmysql.lib and libmysql.dll is in the exe path. In such cases there is nothing to be done addtionally. You will have the advantage of optionally using FWH mysql functions also either in addition or in substitution.</span><br/><span class="rvts11"><br/></span></p>
+<p class="rvps2"><span class="rvts11"></span><br/><span class="rvts11">Other cases:</span></p>
+<p class="rvps5"><span class="rvts11"></span><br/><span class="rvts11">1) Using bcc7 with xHarbour or Harbour:</span></p>
+<p class="rvps6"><span class="rvts11"></span><br/><span class="rvts11">a) Add to your link script either libmysql.lib or libmariadb.lib. (both are available in fwh\lib folder</span><br/><span class="rvts11">b) Copy libmysql.dll or libmariadb.dll, depending on which lib is linked, to the exe folder from fwh\dll folder</span></p>
+<p class="rvps5"><span class="rvts11"></span><br/><span class="rvts11">2) Using MSVC and Harbour 32 bits:</span></p>
+<p class="rvps6"><span class="rvts11"></span><br/><span class="rvts11">a) Link with libmysql32.lib or libmariadb32.lib located in fwh\lib folder.</span><br/><span class="rvts11">b) Same as 1(b).</span></p>
+<p class="rvps5"><span class="rvts11"></span><br/><span class="rvts11">3) Using MSVC and Harbour 64 bits</span></p>
+<p class="rvps6"><span class="rvts11"></span><br/><span class="rvts11">a) Link with libmysql64.lib or libmariadb64.lib located in fwh\lib folder</span><br/><span class="rvts11">b) Copy libmysql64.dll or libmariadb64.dll, depending on which lib is linked, to the exe folder from fwh\dll folder as libmysql.dll or libmariadb.dll ( remove 64 )</span></p>
+<p class="rvps5"><span class="rvts11"></span><br/><span class="rvts11">4) Using BCC7 64 bit and Harbour 64 bits</span></p>
+<p class="rvps6"><span class="rvts11"></span><br/><span class="rvts11">a) Link with libmysql64.a or libmariadb64.a located in fwh\lib folder</span><br/><span class="rvts11">b) Same as 3(b)</span></p>
+<p class="rvps2"><span class="rvts11"></span><br/><span class="rvts11">You can use the same code, without any changes for all these builds.</span></p>
+<p class="rvps2"><span class="rvts6"></span><span class="rvts6"></span></p>
+<p class="rvps4" style="clear: both;"><span class="rvts12">Created with the Personal Edition of HelpNDoc: </span><a class="rvts13" href="https://www.helpndoc.com">Free EBook and documentation generator</a></p>
+
+	</div>
+	
+	
+		<div id="topic_footer">
+
+			<div id="topic_footer_content">
+				Copyright &copy; &lt;Dates&gt; by &lt;Authors&gt;. All Rights Reserved.
+			</div>
+		</div>
+	
+
+	<div id="custom_footer"></div>
+
+	
+	
+
+	
+</body>
+	
+</html>
+

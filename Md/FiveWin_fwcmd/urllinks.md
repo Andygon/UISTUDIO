@@ -1,0 +1,6 @@
+[](introduction.htm)[](trees.htm)[](video.htm)
+| URL Links | TopPreviousNext |
+| --- | --- |
+
+| Creating an URL Link from source code@<nRow>,<nCol>URLLINK[<oURL>] ;[ OF | WINDOW | DIALOG<oWnd>] ;[ PIXEL ] ;[ DESIGN ] ;[ FONT<oFont>] ;[ MESSAGE<cMsg>] ;[ URL<cUrl>] ;[ TOOLTIP<cToolTip>] ;[ CLRINIT<nClrInit>] ;[ CLROVER<nClrOver>] ;[ CLRVISIT<nClrVisit>]Creating an URL Link from resourcesREDEFINE URLLINK[<oURL>] ;[ ID<nId>] ;[ OF | WINDOW | DIALOG<oWnd>] ;[ FONT<oFont>] ;[ MESSAGE<cMsg>] ;[ URL<cUrl>] ;[ TOOLTIP<cToolTip>] ;[ CLRINIT<nClrInit>] ;[ CLROVER<nClrOver>] ;[ CLRVISIT<nClrVisit>]<nRow>, <nCol>The coordinates of the URL Link. They mimic text mode coordinates.<oURL>A reference to the URL Link Object.<oWnd>The container window of the URL Link.<oFont>A reference to the font object for the URL Link.<cMsg>The message associated with the control.<cUrl>The label text for the URL Link.<cToolTip>The tooltip text for the URL Link.<nClrInit>The default color for the URL Link.<nClrOver>The mouse over color for the URL Link.<nClrVisit>The visited color for the URL Link.<nId>The resource identifier of the URL Link.CLAUSESPIXELTo use pixel coordinates instead of Text coordinates.DESIGNTo activate design mode. |
+| --- |

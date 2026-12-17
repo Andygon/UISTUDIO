@@ -1,0 +1,258 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<html>
+<head>
+   <title>New</title>
+   <meta name="generator" content="Help & Manual">
+   <meta name="keywords" content="TWindow:New">
+</head>
+
+
+
+<body bgcolor="#FFFFE1">
+
+
+<table width="100%" border="0" cellspacing="0" cellpadding="2" bgcolor="#C0C0C0">
+  <tr>
+    <td align="left">
+      
+<span style="font-family:Courier New; font-size:12pt; color:#000000"><b>TWindow:New
+<br>
+</b></span>
+    </td>
+    <td align="right">
+     <font face="Arial" size="2">
+     <a href="twindowdropfiles.htm">Previous</a>&nbsp;
+     <a href="tacctable.htm">Top</a>&nbsp;
+     <a href="txbrowse.htm">Next</a>
+     </font>
+    </td>
+  </tr>
+</table>
+<br>
+
+
+<span style="font-family:Courier New; font-size:10pt; color:#000000">Constructor of window class
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax:
+<br>
+</b></span><span style="font-family:Courier New; font-size:10pt; color:#000000">
+<br>
+TWindow():New( nTop, nLeft, nBottom, nRight, cTitle, nStyle, oMenu,;  oBrush, oIcon, oWnd, lVScroll, lHScroll, nClrFore, nClrBack,; oCursor, cBorder, lSysMenu, lCaption, lMin, lMax ) --&gt; oTWindow  
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters:
+<br>
+</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">
+<br>
+<b>nTop ,nLeft </b>These two determine the top left corner of the window
+<br>
+
+<br>
+<b>nBottom, nRight </b>The right bottom corner of the window.
+<br>
+
+<br>
+<b>cTitle </b>The title of the window.
+<br>
+
+<br>
+<b>nStyle </b>Determines the characteristics of the window. These characteristics are define by the following constants (defined in WINAPI.CH):
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800080"><b>WS_BORDER </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Window has a border.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800080"><b>WS_CAPTION</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Window has a title bar (implies the WS_BORDER style). This style cannot be used with the WS_DLGFRAME style.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800080"><b>WS_CHILD</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"> A child window.  Cannot be used with the WS_POPUP style.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800080"><b>WS_CHILDWINDOW</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">  Same as the WS_CHILD style.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800080"><b>WS_CLIPCHILDREN</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Excludes the area occupied by child windows when drawing within the parent window.  Used when creating the parent window.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800080"><b>WS_CLIPSIBLINGS</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Clips child windows relative to each other; that is, when a particular child window receives a paint message, the WS_CLIPSIBLINGS style clips all other overlapped child windows out of the region of the child window to be updated. (If WS_CLIPSIBLINGS is notspecified and child windows overlap, it is possible, when drawing within the client area of a child window, to draw within the client area of a neighboring child window.) For use with the WS_CHILD style only.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800080"><b>WS_DISABLED</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"> Window will be initially disabled.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800080"><b>WS_DLGFRAME </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Defines a window with a double border but no title.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800080"><b>WS_GROUP </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Specifies the first control of a group of                           controls in which the user can move from one control to the next by using the arrow keys. All controls defined with the WS_GROUP style after the first control belong to the same group. The next control with the WS_GROUP style ends the style group and starts the next group (that is, one group ends where the next begins). Only dialog boxes use this style.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800080"><b>WS_HSCROLL </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Window has a horizontal scroll bar.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800080"><b>WS_MAXIMIZE</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"> Window should be of maximum size.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800080"><b>WS_MAXIMIZEBOX</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"> Creates a window that has a Maximize button.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800080"><b>WS_MINIMIZE</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"> Define window that is initially minimized. For use with the WS_OVERLAPPED style only.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800080"><b>WS_MINIMIZEBOX </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Creates a window that has a Minimize button.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800080"><b>
+<br>
+WS_OVERLAPPED</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"> Defines an overlapped window. An overlapped window has a title and a border.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800080"><b>WS_OVERLAPPEDWINDOW </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Creates an overlapped window having the WS_OVERLAPPED, WS_CAPTION, WS_SYSMENU,  WS_THICKFRAME, WS_MINIMIZEBOX, and WS_MAXIMIZEBOX styles.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800080"><b>WS_POPUP</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"> Creates a pop-up window. Cannot be used                            with the WS_CHILD style.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800080"><b>WS_POPUPWINDOW</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"> Creates a pop-up window that has the                            WS_BORDER, WS_POPUP, and WS_SYSMENUstyles.  The WS_CAPTION style must be combined with the WS_POPUPWINDOW style to make the System menu visible.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800080"><b>WS_SYSMENU</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"> Creates a window that has a System-menu                            box in its title bar. Used only for windows with title bars.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800080"><b>WS_TABSTOP</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"> Specifies one of any number of controls                            through which the user can move by using the TAB key. The TAB key moves the user to the next control specified by the WS_TABSTOP style. Only dialog boxes use this style.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800080"><b>WS_THICKFRAME </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Creates a window with a thick frame that can be used to size the window.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800080"><b>WS_VISIBLE</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"> Creates a window that is initially visible. This applies to overlapped,child, and pop-up windows.  For overlapped windows, the y parameter is used as a ShowWindow function parameter.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800080"><b>WS_VSCROLL </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Creates a window that has a vertical scroll bar.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#FF0000">Note</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">: If this parameter is used it will override the values of the following parameters:
+<br>
+<b>
+<br>
+              cBorder
+<br>
+              lCaption
+<br>
+              lSysmenu
+<br>
+              lmin
+<br>
+              lMax
+<br>
+              lVScroll
+<br>
+              lHScroll</b>
+<br>
+
+<br>
+<b>oMenu</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Menu for Window. This parameter should pass on a Tmenu object.
+<br>
+
+<br>
+<b>oBrush</b> The brush used to paint the client area of the window. It is stored in the instance variable::oBrush. If none is passed, it will be created by the method SetColor().
+<br>
+
+<br>
+<b>oIcon </b>The icon that will be used whenever this window is minimized.  If none is passed the icon is extracted from USER.EXE (which means you get a small MS-WIndows emblem as icon).
+<br>
+
+<br>
+<b>oWnd </b>The TWindow object of which this window is the child window. If this parameter is not passed it means that this window will stand on its own.
+<br>
+
+<br>
+<b>lVScroll </b>Determines whether the window will have a vertical scrollbar. The default value is .F.
+<br>
+
+<br>
+<b>lHScroll</b> Determines whether the window will have a horizontal scrollbar. The default value is .F.
+<br>
+
+<br>
+<b>nClrFore </b>The foreground color (the color that is used to draw on the window). This can either be a MS-Windows COLOR number or a CA-CLipper color string (ie "R/G") in which case the nClrBack parameter will be ignored.
+<br>
+
+<br>
+<b>nClrBack </b>The background color of the window. This has to be a MS-Windows COLOR number.
+<br>
+
+<br>
+<b>oCursor</b> Determines which cursor will be shown when the mouse moves of  the surface of this window.
+<br>
+
+<br>
+<b>cBorder</b> This parameter controls the type of border that the window has. It can be one of the following character strings:
+<br>
+
+<br>
+NONE The window will be a popup window
+<br>
+            
+<br>
+SINGLE (Default) The window will have a thick frame
+<br>
+
+<br>
+<b>lSysMenu </b>Create window with a system Menu button on the top/left corner of the window. The system menu will only be shown if  the window has a title bar (see lCaption)
+<br>
+
+<br>
+<b>lCaption </b>Determine if the window will have a title bar. Default is .T.
+<br>
+
+<br>
+<b>lMin </b>Determine whether or not the window will have a Minimize box. This box will only be shown if the window has a title bar (see lCaption)
+<br>
+
+<br>
+<b>lMax </b>Determines whether there will be a Maximize box for this window. This box will only be shown if the window has a              title bar (see lCaption)
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Purpose:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">      
+<br>
+
+<br>
+The New() Method creates a TWindow object and initializes a number of instance variables of the TWindow object.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#FF0000">Note:</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"> Do not use the parameters indiscriminately because several parameters have effect upon each other. For example the behaviour determined by the lMin and the lMax parameters will have NO effect if the nStyle parameter is passed.
+<br>
+
+<br>
+</span></span></span>
+
+</body>
+</html>
+

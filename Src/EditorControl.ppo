@@ -1,0 +1,3182 @@
+#line 127 "C:\PRG\FWH\fwh2605\fwh64\include\fivewin.ch"
+EXTERNAL FW_GT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+extern errorsys
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+static aFwStack      := {}
+static _fwhtmp_      := nil
+#line 9 "EditorControl.prg"
+_HB_CLASS EditorControl ; function EditorControl ( ... ) ; STATIC s_oClass ; LOCAL nScope, oClass, oInstance ; IF s_oClass == NIL .AND. __clsLockDef( @s_oClass ) ; BEGIN SEQUENCE ; nScope := 1 ; ( ( nScope ) ) ; oClass := iif( .F.,, HBClass():new( "EditorControl", iif( .T., { @TControl() }, { @HBObject() } ), @EditorControl() ) ) ;
+
+
+   _HB_MEMBER { oScintilla } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"oScintilla"}, .F. )
+   _HB_MEMBER { hLib } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"hLib"}, .F. )
+   _HB_MEMBER { hLexLib } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"hLexLib"}, .F. )
+
+
+   _HB_MEMBER { cFileName } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"cFileName"}, .F. )
+   _HB_MEMBER { cFileTitle } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"cFileTitle"}, .F. )
+   _HB_MEMBER { lModified } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"lModified"}, .F. )
+   _HB_MEMBER { lReadOnly } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"lReadOnly"}, .F. )
+   _HB_MEMBER { cEncoding } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"cEncoding"}, .F. )
+   _HB_MEMBER { nEOLMode } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"nEOLMode"}, .F. )
+
+
+   _HB_MEMBER { nLastLine } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"nLastLine"}, .F. )
+   _HB_MEMBER { aBreakpoints } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"aBreakpoints"}, .F. )
+   _HB_MEMBER { aBookmarks } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"aBookmarks"}, .F. )
+   _HB_MEMBER { lAutoCompleteActive } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"lAutoCompleteActive"}, .F. )
+
+
+   _HB_MEMBER { bOnModified } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"bOnModified"}, .F. )
+   _HB_MEMBER { bOnSave } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"bOnSave"}, .F. )
+   _HB_MEMBER { bOnClose } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"bOnClose"}, .F. )
+
+
+
+
+
+   _HB_MEMBER New( oParent); oClass:AddMethod( "New", @EditorControl_New(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+
+   _HB_MEMBER Configure( oAppStateParam); oClass:AddMethod( "Configure", @EditorControl_Configure(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER SetupScintilla(); oClass:AddMethod( "SetupScintilla", @EditorControl_SetupScintilla(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+
+   _HB_MEMBER OpenFile( cFileName); oClass:AddMethod( "OpenFile", @EditorControl_OpenFile(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER Save(); oClass:AddMethod( "Save", @EditorControl_Save(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER SaveAs(); oClass:AddMethod( "SaveAs", @EditorControl_SaveAs(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetText(); oClass:AddMethod( "GetText", @EditorControl_GetText(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER IsModified(); oClass:AddMethod( "IsModified", @EditorControl_IsModified(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER DetectEncoding( cFileName); oClass:AddMethod( "DetectEncoding", @EditorControl_DetectEncoding(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER DetectEOL( cContent); oClass:AddMethod( "DetectEOL", @EditorControl_DetectEOL(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+
+   _HB_MEMBER Undo(); oClass:AddMethod( "Undo", @EditorControl_Undo(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER Redo(); oClass:AddMethod( "Redo", @EditorControl_Redo(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER Cut(); oClass:AddMethod( "Cut", @EditorControl_Cut(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER Copy(); oClass:AddMethod( "Copy", @EditorControl_Copy(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER Paste(); oClass:AddMethod( "Paste", @EditorControl_Paste(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER Clear(); oClass:AddMethod( "Clear", @EditorControl_Clear(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER SelectAll(); oClass:AddMethod( "SelectAll", @EditorControl_SelectAll(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+
+   _HB_MEMBER ShowFindDialog(); oClass:AddMethod( "ShowFindDialog", @EditorControl_ShowFindDialog(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER ShowReplaceDialog(); oClass:AddMethod( "ShowReplaceDialog", @EditorControl_ShowReplaceDialog(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER FindText( cText, lForward); oClass:AddMethod( "FindText", @EditorControl_FindText(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER FindNext(); oClass:AddMethod( "FindNext", @EditorControl_FindNext(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER FindPrev(); oClass:AddMethod( "FindPrev", @EditorControl_FindPrev(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER ShowGoToLineDialog(); oClass:AddMethod( "ShowGoToLineDialog", @EditorControl_ShowGoToLineDialog(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GoToLine( nLine); oClass:AddMethod( "GoToLine", @EditorControl_GoToLine(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+
+   _HB_MEMBER TriggerAutoComplete(); oClass:AddMethod( "TriggerAutoComplete", @EditorControl_TriggerAutoComplete(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetAutoCompleteList(); oClass:AddMethod( "GetAutoCompleteList", @EditorControl_GetAutoCompleteList(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+
+   _HB_MEMBER ToggleBreakpoint(); oClass:AddMethod( "ToggleBreakpoint", @EditorControl_ToggleBreakpoint(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER ToggleBookmark(); oClass:AddMethod( "ToggleBookmark", @EditorControl_ToggleBookmark(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER NextBookmark(); oClass:AddMethod( "NextBookmark", @EditorControl_NextBookmark(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+
+   _HB_MEMBER ToggleComment(); oClass:AddMethod( "ToggleComment", @EditorControl_ToggleComment(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+
+   _HB_MEMBER GetCurrentLine(); oClass:AddMethod( "GetCurrentLine", @EditorControl_GetCurrentLine(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetCurrentColumn(); oClass:AddMethod( "GetCurrentColumn", @EditorControl_GetCurrentColumn(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetEncoding(); oClass:AddMethod( "GetEncoding", @EditorControl_GetEncoding(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetEOLMode(); oClass:AddMethod( "GetEOLMode", @EditorControl_GetEOLMode(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+
+   _HB_MEMBER GetHarbourKeywords(); oClass:AddMethod( "GetHarbourKeywords", @EditorControl_GetHarbourKeywords(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetFiveWinCommands(); oClass:AddMethod( "GetFiveWinCommands", @EditorControl_GetFiveWinCommands(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetFiveWinClasses(); oClass:AddMethod( "GetFiveWinClasses", @EditorControl_GetFiveWinClasses(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetPreprocessorKeywords(); oClass:AddMethod( "GetPreprocessorKeywords", @EditorControl_GetPreprocessorKeywords(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetOperatorKeywords(); oClass:AddMethod( "GetOperatorKeywords", @EditorControl_GetOperatorKeywords(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+
+   _HB_MEMBER OnCharAdded( nChar); oClass:AddMethod( "OnCharAdded", @EditorControl_OnCharAdded(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnUpdateUI(); oClass:AddMethod( "OnUpdateUI", @EditorControl_OnUpdateUI(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnModifyAttempt(); oClass:AddMethod( "OnModifyAttempt", @EditorControl_OnModifyAttempt(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnMarginClick( nMargin, nPos); oClass:AddMethod( "OnMarginClick", @EditorControl_OnMarginClick(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnDwellStart( nPos, nLine); oClass:AddMethod( "OnDwellStart", @EditorControl_OnDwellStart(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnKeyDown( nKey, nFlags); oClass:AddMethod( "OnKeyDown", @EditorControl_OnKeyDown(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+
+   _HB_MEMBER OnResize(); oClass:AddMethod( "OnResize", @EditorControl_OnResize(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+
+   _HB_MEMBER UpdateStatusBar(); oClass:AddMethod( "UpdateStatusBar", @EditorControl_UpdateStatusBar(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+
+   _HB_MEMBER SetFocus(); oClass:AddMethod( "SetFocus", @EditorControl_SetFocus(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+
+   _HB_MEMBER GetTabTitle(); oClass:AddMethod( "GetTabTitle", @EditorControl_GetTabTitle(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+
+   _HB_MEMBER InputDialog( cPrompt, cTitle, cDefault); oClass:AddMethod( "InputDialog", @EditorControl_InputDialog(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+oClass:Create() ; ; ALWAYS ; __clsUnlockDef( @s_oClass, oClass ) ; end ; oInstance := oClass:Instance() ; IF __objHasMsg( oInstance, "InitClass" ) ; oInstance:InitClass( ... ) ; END ; RETURN oInstance ; END ; RETURN s_oClass:Instance() AS CLASS EditorControl ;
+
+
+
+
+
+
+static FUNCTION EditorControl_New( oParent ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+   ::cFileName  := ""
+   ::cFileTitle := "Untitled.prg"
+   ::lModified  := .F.
+   ::lReadOnly  := .F.
+   ::cEncoding  := "UTF-8"
+   ::nEOLMode   := 0
+   ::aBreakpoints := {}
+   ::aBookmarks := {}
+   ::lAutoCompleteActive := .F.
+
+
+   ::nStyle := nOR( 1073741824, 268435456, 65536, 33554432 )
+   ::oWnd := oParent
+
+RETURN Self
+
+
+
+
+
+static FUNCTION EditorControl_Configure( oAppStateParam ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+   LOCAL cScintillaDLL := GetAppState():GetScintillaDLL()
+   LOCAL cLexerDLL
+
+
+   IF !Empty( cScintillaDLL ) .AND. File( cScintillaDLL )
+      ::hLib := LoadLibrary( cScintillaDLL )
+      IF Empty( ::hLib )
+         ::hLib := LoadLibrary( "SciLexer64.dll" )
+      ENDIF
+
+
+      cLexerDLL := Left( cScintillaDLL, RAt( "\", cScintillaDLL ) ) + "Lexilla64.dll"
+      IF File( cLexerDLL )
+         ::hLexLib := LoadLibrary( cLexerDLL )
+      ENDIF
+   ELSE
+
+      ::hLib := LoadLibrary( "SciLexer64.dll" )
+      ::hLexLib := LoadLibrary( "Lexilla64.dll" )
+   ENDIF
+
+   IF Empty( ::hLib )
+
+      MsgInfo( "SciLexer64.dll no encontrada. Usando RichEdit fallback.", "UIStudio" )
+      RETURN .F.
+   ENDIF
+
+
+   ::oScintilla := TScintilla():New( 0, 0, 100, 100, ::oParent )
+
+   IF Empty( ::oScintilla ) .OR. Empty( ::oScintilla:hCpp )
+      RETURN .F.
+   ENDIF
+
+   ::oScintilla:Activate()
+   ::SetupScintilla()
+
+
+   ::oScintilla:bCharAdded := { |nChar| ::OnCharAdded( nChar ) }
+   ::oScintilla:bUpdateUI := { || ::OnUpdateUI() }
+   ::oScintilla:bModifyAttempt := { || ::OnModifyAttempt() }
+   ::oScintilla:bMarginClick := { |nMargin, nPos| ::OnMarginClick( nMargin, nPos ) }
+   ::oScintilla:bDwellStart := { |nPos, nLine| ::OnDwellStart( nPos, nLine ) }
+   ::oScintilla:bKeyDown := { |nKey, nFlags| ::OnKeyDown( nKey, nFlags ) }
+
+RETURN .T.
+
+
+
+
+
+static FUNCTION EditorControl_SetupScintilla( ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+   LOCAL oSci := ::oScintilla
+
+   IF Empty( oSci )
+      RETURN .F.
+   ENDIF
+
+
+   oSci:Send( 4001, 517 )
+   oSci:Send( 2037, 65001 )
+
+
+   oSci:Send( 4005, 0, ::GetHarbourKeywords() )
+   oSci:Send( 4005, 1, ::GetFiveWinCommands() )
+   oSci:Send( 4005, 2, ::GetFiveWinClasses() )
+   oSci:Send( 4005, 3, ::GetPreprocessorKeywords() )
+   oSci:Send( 4005, 4, ::GetOperatorKeywords() )
+
+
+   oSci:StyleSet( 32, ( 220 + ( 220 * 256 ) + ( 220 * 65536 ) ), ( 30 + ( 30 * 256 ) + ( 30 * 65536 ) ), 10, "Consolas" )
+   oSci:StyleSet( 33, ( 120 + ( 120 * 256 ) + ( 120 * 65536 ) ), ( 40 + ( 40 * 256 ) + ( 40 * 65536 ) ), 10, "Consolas" )
+   oSci:StyleSet( 34, ( 255 + ( 255 * 256 ) + ( 0 * 65536 ) ), ( 0 + ( 0 * 256 ) + ( 128 * 65536 ) ), , , .T. )
+   oSci:StyleSet( 35, ( 255 + ( 0 * 256 ) + ( 0 * 65536 ) ), ( 255 + ( 255 * 256 ) + ( 0 * 65536 ) ), , , .T. )
+   oSci:StyleSet( 37, ( 80 + ( 80 * 256 ) + ( 80 * 65536 ) ), ( 30 + ( 30 * 256 ) + ( 30 * 65536 ) ) )
+   oSci:StyleSet( 38, ( 255 + ( 255 * 256 ) + ( 200 * 65536 ) ), ( 60 + ( 60 * 256 ) + ( 60 * 65536 ) ), 9, "Consolas" )
+
+
+   oSci:StyleSet( 0, ( 220 + ( 220 * 256 ) + ( 220 * 65536 ) ), ( 30 + ( 30 * 256 ) + ( 30 * 65536 ) ) )
+   oSci:StyleSet( 1, ( 106 + ( 153 * 256 ) + ( 85 * 65536 ) ), ( 30 + ( 30 * 256 ) + ( 30 * 65536 ) ), , , .T. )
+   oSci:StyleSet( 2, ( 106 + ( 153 * 256 ) + ( 85 * 65536 ) ), ( 30 + ( 30 * 256 ) + ( 30 * 65536 ) ), , , .T. )
+   oSci:StyleSet( 3, ( 106 + ( 153 * 256 ) + ( 85 * 65536 ) ), ( 30 + ( 30 * 256 ) + ( 30 * 65536 ) ), , , .T. )
+   oSci:StyleSet( 4, ( 181 + ( 206 * 256 ) + ( 168 * 65536 ) ), ( 30 + ( 30 * 256 ) + ( 30 * 65536 ) ) )
+   oSci:StyleSet( 5, ( 214 + ( 157 * 256 ) + ( 133 * 65536 ) ), ( 30 + ( 30 * 256 ) + ( 30 * 65536 ) ) )
+   oSci:StyleSet( 6, ( 214 + ( 157 * 256 ) + ( 133 * 65536 ) ), ( 30 + ( 30 * 256 ) + ( 30 * 65536 ) ) )
+   oSci:StyleSet( 7, ( 86 + ( 156 * 256 ) + ( 214 * 65536 ) ), ( 30 + ( 30 * 256 ) + ( 30 * 65536 ) ), , , .T. )
+   oSci:StyleSet( 8, ( 78 + ( 201 * 256 ) + ( 176 * 65536 ) ), ( 30 + ( 30 * 256 ) + ( 30 * 65536 ) ) )
+   oSci:StyleSet( 9, ( 197 + ( 134 * 256 ) + ( 192 * 65536 ) ), ( 30 + ( 30 * 256 ) + ( 30 * 65536 ) ), , , .T. )
+   oSci:StyleSet( 10, ( 220 + ( 220 * 256 ) + ( 170 * 65536 ) ), ( 30 + ( 30 * 256 ) + ( 30 * 65536 ) ) )
+   oSci:StyleSet( 11, ( 200 + ( 200 * 256 ) + ( 200 * 65536 ) ), ( 30 + ( 30 * 256 ) + ( 30 * 65536 ) ) )
+   oSci:StyleSet( 12, ( 220 + ( 220 * 256 ) + ( 220 * 65536 ) ), ( 30 + ( 30 * 256 ) + ( 30 * 65536 ) ) )
+   oSci:StyleSet( 13, ( 197 + ( 134 * 256 ) + ( 192 * 65536 ) ), ( 30 + ( 30 * 256 ) + ( 30 * 65536 ) ) )
+   oSci:StyleSet( 14, ( 214 + ( 157 * 256 ) + ( 133 * 65536 ) ), ( 30 + ( 30 * 256 ) + ( 30 * 65536 ) ) )
+   oSci:StyleSet( 15, ( 214 + ( 157 * 256 ) + ( 133 * 65536 ) ), ( 30 + ( 30 * 256 ) + ( 30 * 65536 ) ) )
+   oSci:StyleSet( 16, ( 197 + ( 134 * 256 ) + ( 192 * 65536 ) ), ( 30 + ( 30 * 256 ) + ( 30 * 65536 ) ) )
+   oSci:StyleSet( 17, ( 106 + ( 153 * 256 ) + ( 85 * 65536 ) ), ( 30 + ( 30 * 256 ) + ( 30 * 65536 ) ), , , .T. )
+   oSci:StyleSet( 18, ( 78 + ( 201 * 256 ) + ( 176 * 65536 ) ), ( 30 + ( 30 * 256 ) + ( 30 * 65536 ) ) )
+   oSci:StyleSet( 19, ( 86 + ( 156 * 256 ) + ( 214 * 65536 ) ), ( 30 + ( 30 * 256 ) + ( 30 * 65536 ) ), , , .T. )
+   oSci:StyleSet( 20, ( 197 + ( 134 * 256 ) + ( 192 * 65536 ) ), ( 30 + ( 30 * 256 ) + ( 30 * 65536 ) ) )
+   oSci:StyleSet( 21, ( 197 + ( 134 * 256 ) + ( 192 * 65536 ) ), ( 30 + ( 30 * 256 ) + ( 30 * 65536 ) ) )
+   oSci:StyleSet( 22, ( 181 + ( 206 * 256 ) + ( 168 * 65536 ) ), ( 30 + ( 30 * 256 ) + ( 30 * 65536 ) ) )
+   oSci:StyleSet( 23, ( 214 + ( 157 * 256 ) + ( 133 * 65536 ) ), ( 30 + ( 30 * 256 ) + ( 30 * 65536 ) ) )
+
+
+
+
+   oSci:Send( 2240, 1, 1 )
+   oSci:Send( 2242, 1, 40 )
+   oSci:Send( 2246, 1, .F. )
+
+
+   oSci:Send( 2240, 2, 0 )
+   oSci:Send( 2242, 2, 16 )
+   oSci:Send( 2244, 2, 0xFE000000 )
+   oSci:Send( 2246, 2, .T. )
+   oSci:Send( 2248, 2, 2 )
+
+
+   oSci:Send( 2240, 3, 0 )
+   oSci:Send( 2242, 3, 16 )
+   oSci:Send( 2244, 3, 0x00000003 )
+   oSci:Send( 2246, 3, .T. )
+
+
+
+   oSci:Send( 2040, 0, 0 )
+   oSci:Send( 2041, 0, ( 255 + ( 255 * 256 ) + ( 255 * 65536 ) ) )
+   oSci:Send( 2042, 0, ( 255 + ( 0 * 256 ) + ( 0 * 65536 ) ) )
+
+
+   oSci:Send( 2040, 1, 31 )
+   oSci:Send( 2041, 1, ( 255 + ( 255 * 256 ) + ( 255 * 65536 ) ) )
+   oSci:Send( 2042, 1, ( 0 + ( 0 * 256 ) + ( 255 * 65536 ) ) )
+
+
+   oSci:Send( 2040, 2, 2 )
+   oSci:Send( 2041, 2, ( 0 + ( 0 * 256 ) + ( 0 * 65536 ) ) )
+   oSci:Send( 2042, 2, ( 255 + ( 255 * 256 ) + ( 0 * 65536 ) ) )
+
+
+   oSci:Send( 2663, 0x0001 .OR. 0x0002 )
+   oSci:Send( 2233, 0x0002 .OR. 0x0004 )
+
+
+   oSci:Send( 2242, 2, 16 )
+
+
+   oSci:Send( 2242, 1, 40 )
+
+
+   oSci:Send( 2188, 2 )
+   oSci:Send( 2096, 1 )
+   oSci:Send( 2098, ( 50 + ( 50 * 256 ) + ( 60 * 65536 ) ) )
+   oSci:Send( 2470, 50 )
+
+
+   oSci:Send( 2067, 1, ( 255 + ( 255 * 256 ) + ( 255 * 65536 ) ) )
+   oSci:Send( 2068, 1, ( 0 + ( 100 * 256 ) + ( 180 * 65536 ) ) )
+   oSci:Send( 2478, 80 )
+
+
+   oSci:Send( 2122, 4 )
+   oSci:Send( 2124, .F. )
+   oSci:Send( 2036, 4 )
+   oSci:Send( 2132, 3 )
+
+
+   oSci:Send( 2021, 0 )
+   oSci:Send( 2086, 2 )
+   oSci:Send( 2084, 1, ( 80 + ( 80 * 256 ) + ( 80 * 65536 ) ) )
+   oSci:Send( 2085, 1, ( 30 + ( 30 * 256 ) + ( 30 * 65536 ) ) )
+
+
+   oSci:Send( 2031, ::nEOLMode )
+   oSci:Send( 2356, .F. )
+
+
+   oSci:Send( 2115, 1 )
+   oSci:Send( 2112, "(" )
+   oSci:Send( 2270, 1 )
+   oSci:Send( 2113, 1 )
+   oSci:Send( 2208, 300 )
+   oSci:Send( 2210, 10 )
+
+
+   oSci:Send( 2213, .T. )
+   oSci:Send( 2212, 1 )
+
+
+   oSci:Send( 2458, 0 )
+
+
+   oSci:Send( 2264, 400 )
+
+
+   oSci:Send( 2361, 120 )
+   oSci:Send( 2363, 1 )
+   oSci:Send( 2365, ( 60 + ( 60 * 256 ) + ( 60 * 65536 ) ) )
+
+
+   oSci:Send( 2400, 0, 0 )
+
+RETURN .T.
+
+
+
+
+
+static FUNCTION EditorControl_GetHarbourKeywords( ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+RETURN  "function procedure method class endclass return " +  "if else elseif endif do while for next enddo " +  "switch case default endswitch begin sequence end " +  "try catch finally endtry throw " +  "local static public private global memvar field " +  "array define include undef ifdef ifndef endif " +  "translate command xcommand xtranslate " +  "and or not .and. .or. .not. .t. .f. " +  "in exactly like between is " +  "new create destroy init " +  "self super :: : " +  "continue loop exit break " +  "default export external shared " +  "with object endwith " +  "for each in endfor " +  "enum endenum " +  "interface endinterface " +  "property event virtual hidden protected visible " +  "operator "
+
+static FUNCTION EditorControl_GetFiveWinCommands( ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+RETURN  "define window dialog form menu menubar toolbar statusbar " +  "button checkbox radiobutton edit combo listbox " +  "tab page group split progress slider " +  "browse column report printer " +  "font color bitmap icon image " +  "message say alert stop " +  "activate deactivate show hide " +  "on init size paint close " +  "action when valid range " +  "set color font focus " +  "get say " +  "use close append delete recall pack zap " +  "index order seek goto top bottom skip " +  "lock unlock rlock runlock " +  "commit rollback " +  "relation set relation " +  "filter scope " +  "create index " +  "copy to import from " +  "total sum average count " +  "report " +  "print preview " +  "menu item popup separator " +  "button bar " +  "define bitmap " +  "resource "
+
+static FUNCTION EditorControl_GetFiveWinClasses( ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+RETURN  "TApplication TWindow TDialog TForm TMDIFrame TMDIChild " +  "TButton TCheckBox TRadioButton TEdit TComboBox TListBox " +  "TTreeView TListView TTabControl TTabPage TProgressBar " +  "TTrackBar TScrollBar TSpinner TStatic TGroupBox " +  "TBrowse TBrowseDB TColumn " +  "TReport TPrinter " +  "TMenu TMenuItem TPopupMenu TToolBar TStatusBar " +  "TImageList TIcon TBitmap TFont TColor " +  "TDatePicker TTimePicker TCalendar " +  "TToolTip TSplitter TRebar TMsgBar TUrlLink " +  "TWebBrowser TWebView2 " +  "TDatabase TQuery TRowSet TField " +  "TReport TPrinter " +  "TGraph TChart " +  "TPrintPreview TPageSetup " +  "TFTPClient TPOP3 TSMTP TSocket " +  "THTTPClient TWebClient TWebServer " +  "TMediaPlayer TAnimation TSound " +  "TVideo " +  "TRegistry TINI TZipFile " +  "TBackup TRestore " +  "TMemoEdit TRichEdit " +  "TNavigator TObjInspector "
+
+static FUNCTION EditorControl_GetPreprocessorKeywords( ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+
+
+
+RETURN  "#define #undef #ifdef #ifndef #if #else #elif #endif " +  "#include #pragma #xcommand #xtranslate #translate #command " +  "#error #warning #stdout #define #undef"
+
+static FUNCTION EditorControl_GetOperatorKeywords( ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+
+
+
+
+
+
+RETURN  "= == != <> < > <= >= " +  "+ - * / % ++ -- " +  ".and. .or. ! .and. .or. .not. " +  "<< >> .and. .or. ^ ~ " +  "+= -= *= /= %= .and.= .or.= ^= <<= >>= " +  "-> . : :: "
+
+
+
+
+
+static FUNCTION EditorControl_OpenFile( cFileName ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+   LOCAL cContent
+
+   IF !File( cFileName )
+      RETURN .F.
+   ENDIF
+
+   ::cFileName := cFileName
+   ::cFileTitle := GetFileName( cFileName )
+   ::lModified := .F.
+
+
+   ::DetectEncoding( cFileName )
+
+
+   cContent := MemoRead( cFileName )
+
+
+   ::DetectEOL( cContent )
+
+
+   ::oScintilla:Send( 2181, 0, cContent )
+   ::oScintilla:Send( 2014 )
+   ::lModified := .F.
+
+
+   GetAppState():AddMRUFile( cFileName )
+
+RETURN .T.
+
+static FUNCTION EditorControl_DetectEncoding( cFileName ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+   LOCAL hFile := FOpen( cFileName, 0 )
+   LOCAL cBOM := Space( 4 )
+   LOCAL nRead
+
+   IF hFile > 0
+      nRead := FRead( hFile, @cBOM, 4 )
+      FClose( hFile )
+
+
+      IF Left( cBOM, 3 ) == Chr(239) + Chr(187) + Chr(191)
+         ::cEncoding := "UTF-8"
+         ::lBom := .T.
+         ::oScintilla:Send( 2037, 65001 )
+
+      ELSEIF Left( cBOM, 2 ) == Chr(255) + Chr(254)
+         ::cEncoding := "UTF-16LE"
+         ::lBom := .T.
+
+      ELSEIF Left( cBOM, 2 ) == Chr(254) + Chr(255)
+         ::cEncoding := "UTF-16BE"
+         ::lBom := .T.
+      ELSE
+
+         ::cEncoding := "UTF-8"
+         ::lBom := .F.
+         ::oScintilla:Send( 2037, 65001 )
+      ENDIF
+   ENDIF
+RETURN NIL
+
+static FUNCTION EditorControl_DetectEOL( cContent ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+   IF At( Chr(13) + Chr(10), cContent ) > 0
+      ::nEOLMode := 0
+   ELSEIF At( Chr(10), cContent ) > 0
+      ::nEOLMode := 2
+   ELSEIF At( Chr(13), cContent ) > 0
+      ::nEOLMode := 1
+   ELSE
+      ::nEOLMode := 0
+   ENDIF
+   ::oScintilla:Send( 2031, ::nEOLMode )
+RETURN NIL
+
+static FUNCTION EditorControl_Save( ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+   LOCAL cContent, hFile, lSuccess := .F.
+
+   IF Empty( ::cFileName )
+      RETURN ::SaveAs()
+   ENDIF
+
+   cContent := ::GetText()
+
+
+   hFile := FCreate( ::cFileName, 0 )
+   IF hFile > 0
+
+      IF ::cEncoding == "UTF-8" .AND. ::lBom
+         FWrite( hFile, Chr(239) + Chr(187) + Chr(191) )
+      ELSEIF ::cEncoding == "UTF-16LE" .AND. ::lBom
+         FWrite( hFile, Chr(255) + Chr(254) )
+      ELSEIF ::cEncoding == "UTF-16BE" .AND. ::lBom
+         FWrite( hFile, Chr(254) + Chr(255) )
+      ENDIF
+
+      FWrite( hFile, cContent )
+      FClose( hFile )
+      lSuccess := .T.
+   ENDIF
+
+   IF lSuccess
+      ::oScintilla:Send( 2014 )
+      ::lModified := .F.
+      ::oScintilla:Send( 2331, .F. )
+      GetAppState():AddMRUFile( ::cFileName )
+   ENDIF
+
+RETURN lSuccess
+
+static FUNCTION EditorControl_SaveAs( ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+   LOCAL cFile := cGetFile( "Harbour Files (*.prg,*.ch,*.hbp,*.uip)|*.prg;*.ch;*.hbp;*.uip|All Files (*.*)|*.*", "Save As" )
+
+   IF !Empty( cFile )
+      ::cFileName := cFile
+      ::cFileTitle := GetFileName( cFile )
+      RETURN ::Save()
+   ENDIF
+RETURN .F.
+
+static FUNCTION EditorControl_GetText( ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+   LOCAL nLen := ::oScintilla:Send( 2183, 0, 0 )
+   LOCAL cBuffer := Space( nLen + 1 )
+
+   ::oScintilla:Send( 2182, nLen + 1, @cBuffer )
+RETURN Left( cBuffer, nLen )
+
+static FUNCTION EditorControl_IsModified( ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+RETURN ::oScintilla:Send( 2159, 0, 0 ) <> 0 .OR. ::lModified
+
+
+
+
+
+static FUNCTION EditorControl_Undo( ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+   ::oScintilla:Send( 2176 )
+RETURN NIL
+
+static FUNCTION EditorControl_Redo( ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+   ::oScintilla:Send( 2011 )
+RETURN NIL
+
+static FUNCTION EditorControl_Cut( ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+   ::oScintilla:Send( 2177 )
+RETURN NIL
+
+static FUNCTION EditorControl_Copy( ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+   ::oScintilla:Send( 2178 )
+RETURN NIL
+
+static FUNCTION EditorControl_Paste( ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+   ::oScintilla:Send( 2179 )
+RETURN NIL
+
+static FUNCTION EditorControl_Clear( ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+   ::oScintilla:Send( 2180 )
+RETURN NIL
+
+static FUNCTION EditorControl_SelectAll( ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+   ::oScintilla:Send( 2013 )
+RETURN NIL
+
+
+
+
+
+static FUNCTION EditorControl_ShowFindDialog( ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+   LOCAL cFind := ::oScintilla:GetSelText()
+   LOCAL cReplace := ""
+
+   IF Empty( cFind )
+      cFind := ::cLastFind
+   ENDIF
+
+
+   cFind := ::InputDialog( "Buscar:", "Find", cFind )
+   IF !Empty( cFind )
+      ::cLastFind := cFind
+      ::FindText( cFind, .T. )
+   ENDIF
+RETURN NIL
+
+static FUNCTION EditorControl_ShowReplaceDialog( ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+   MsgInfo( "Reemplazar - Por implementar", "UIStudio" )
+RETURN NIL
+
+static FUNCTION EditorControl_FindText( cText, lForward ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+   LOCAL nFlags := 0
+   LOCAL nPos
+
+   IF !lForward
+      nFlags := nFlags + 0x00100000
+   ENDIF
+
+   nPos := ::oScintilla:Send( 2150, nFlags, cText )
+   IF nPos <> -1
+      ::oScintilla:Send( 2160, nPos, nPos + Len( cText ) )
+      ::oScintilla:Send( 2169 )
+   ELSE
+      MsgInfo( "Texto no encontrado: " + cText, "UIStudio" )
+   ENDIF
+RETURN NIL
+
+static FUNCTION EditorControl_FindNext( ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+   IF !Empty( ::cLastFind )
+      ::FindText( ::cLastFind, .T. )
+   ENDIF
+RETURN NIL
+
+static FUNCTION EditorControl_FindPrev( ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+   IF !Empty( ::cLastFind )
+      ::FindText( ::cLastFind, .F. )
+   ENDIF
+RETURN NIL
+
+static FUNCTION EditorControl_ShowGoToLineDialog( ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+   LOCAL nLine := Val( ::InputDialog( "Ir a línea:", "Go to Line", Str(::GetCurrentLine()) ) )
+   IF nLine > 0
+      ::GoToLine( nLine )
+   ENDIF
+RETURN NIL
+
+static FUNCTION EditorControl_GoToLine( nLine ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+   ::oScintilla:Send( 2024, nLine - 1 )
+   ::oScintilla:Send( 2169 )
+RETURN NIL
+
+
+
+
+
+static FUNCTION EditorControl_InputDialog( cPrompt, cTitle, cDefault ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+   LOCAL oDialog := TDialog():New( 0, 0, 400, 150, , cTitle, , , .T. )
+   LOCAL oEdit := TEdit():New( 20, 20, 360, 24, oDialog )
+   LOCAL oBtnOK := TButton():New( 240, 60, 70, 30, "OK", oDialog, {|| oDialog:End( 1 ) } )
+   LOCAL oBtnCancel := TButton():New( 320, 60, 70, 30, "Cancel", oDialog, {|| oDialog:End( 0 ) } )
+   LOCAL oSay := TSay():New( 20, 0, cPrompt, oDialog )
+
+   oEdit:VALUE := cDefault
+   oBtnOK:DEFAULT := .T.
+   oBtnCancel:CANCEL := .T.
+
+   IF oDialog:Activate() == 1
+      RETURN oEdit:VALUE
+   ENDIF
+RETURN ""
+
+
+
+
+
+static FUNCTION EditorControl_TriggerAutoComplete( ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+   LOCAL nPos := ::oScintilla:Send( 2008 )
+   LOCAL nLine := ::oScintilla:Send( 2166, nPos )
+   LOCAL nLineStart := ::oScintilla:Send( 2167, nLine )
+   LOCAL cLine := ::oScintilla:GetLine( nLine + 1 )
+   LOCAL nCol := nPos - nLineStart
+   LOCAL cWord := ""
+   LOCAL i
+
+
+   FOR i := nCol TO 1 STEP -1
+      IF SubStr( cLine, i, 1 ) $ " \t()[]{},;+-*/=<>!.and..or.^%~"
+         EXIT
+      ENDIF
+      cWord := SubStr( cLine, i, 1 ) + cWord
+   NEXT
+
+   IF !Empty( cWord )
+      ::oScintilla:Send( 2100, Len( cWord ), ::GetAutoCompleteList() )
+      ::lAutoCompleteActive := .T.
+   ENDIF
+RETURN NIL
+
+static FUNCTION EditorControl_GetAutoCompleteList( ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+
+RETURN ::GetHarbourKeywords() + " " + ::GetFiveWinCommands() + " " + ::GetFiveWinClasses()
+
+
+
+
+
+static FUNCTION EditorControl_ToggleBreakpoint( ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+   LOCAL nLine := ::GetCurrentLine()
+   LOCAL nPos := AScan( ::aBreakpoints, { |x| x == nLine } )
+
+   IF nPos > 0
+      ADel( ::aBreakpoints, nPos )
+      ::oScintilla:Send( 2044, nLine - 1, 0 )
+   ELSE
+      AAdd( ::aBreakpoints, nLine )
+      ::oScintilla:Send( 2043, nLine - 1, 0 )
+   ENDIF
+RETURN NIL
+
+static FUNCTION EditorControl_ToggleBookmark( ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+   LOCAL nLine := ::GetCurrentLine()
+   LOCAL nPos := AScan( ::aBookmarks, { |x| x == nLine } )
+
+   IF nPos > 0
+      ADel( ::aBookmarks, nPos )
+      ::oScintilla:Send( 2044, nLine - 1, 1 )
+   ELSE
+      AAdd( ::aBookmarks, nLine )
+      ::oScintilla:Send( 2043, nLine - 1, 1 )
+   ENDIF
+RETURN NIL
+
+static FUNCTION EditorControl_NextBookmark( ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+   LOCAL nCurrent := ::GetCurrentLine()
+   LOCAL nNext := 0
+   LOCAL i
+
+   FOR i := 1 TO Len( ::aBookmarks )
+      IF ::aBookmarks[i] > nCurrent
+         nNext := ::aBookmarks[i]
+         EXIT
+      ENDIF
+   NEXT
+
+   IF nNext == 0 .AND. Len( ::aBookmarks ) > 0
+      nNext := ::aBookmarks[1]
+   ENDIF
+
+   IF nNext > 0
+      ::GoToLine( nNext )
+   ENDIF
+RETURN NIL
+
+
+
+
+
+static FUNCTION EditorControl_ToggleComment( ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+   LOCAL nLine := ::GetCurrentLine()
+   LOCAL cLine := ::oScintilla:GetLine( nLine )
+   LOCAL cTrimmed := LTrim( cLine )
+
+   IF Left( cTrimmed, 2 ) == "//"
+
+      cLine := Stuff( cLine, At( "//", cLine ), 2, "" )
+   ELSE
+
+      cLine := "// " + cLine
+   ENDIF
+
+   ::oScintilla:Send( 2190, ::oScintilla:PositionFromLine( nLine - 1 ) )
+   ::oScintilla:Send( 2192, ::oScintilla:PositionFromLine( nLine ) )
+   ::oScintilla:Send( 2194, Len( cLine ), cLine )
+RETURN NIL
+
+
+
+
+
+static FUNCTION EditorControl_GetCurrentLine( ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+RETURN ::oScintilla:Send( 2166, ::oScintilla:Send( 2008 ) ) + 1
+
+static FUNCTION EditorControl_GetCurrentColumn( ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+   LOCAL nPos := ::oScintilla:Send( 2008 )
+   LOCAL nLineStart := ::oScintilla:Send( 2167, ::oScintilla:Send( 2166, nPos ) )
+RETURN nPos - nLineStart + 1
+
+static FUNCTION EditorControl_GetEncoding( ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+RETURN ::cEncoding
+
+static FUNCTION EditorControl_GetEOLMode( ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+   DO CASE
+      CASE ::nEOLMode == 0; RETURN "CRLF"
+      CASE ::nEOLMode == 2;   RETURN "LF"
+      CASE ::nEOLMode == 1;   RETURN "CR"
+      OTHERWISE
+         RETURN "CRLF"
+   ENDCASE
+RETURN "CRLF"
+
+
+
+
+
+static FUNCTION EditorControl_OnCharAdded( nChar ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+
+
+   IF nChar == Asc( "." ) .OR. nChar == Asc( "(" ) .OR.  nChar == Asc( ":" ) .OR. nChar == Asc( ">" )
+      ::TriggerAutoComplete()
+   ENDIF
+
+
+   DO CASE
+      CASE nChar == Asc( "(" )
+         ::oScintilla:Send( 2170, 0, ")" )
+         ::oScintilla:Send( 2304 )
+      CASE nChar == Asc( "[" )
+         ::oScintilla:Send( 2170, 0, "]" )
+         ::oScintilla:Send( 2304 )
+      CASE nChar == Asc( "{" )
+         ::oScintilla:Send( 2170, 0, "}" )
+         ::oScintilla:Send( 2304 )
+      CASE nChar == Asc( '"' )
+         ::oScintilla:Send( 2170, 0, '"' )
+         ::oScintilla:Send( 2304 )
+      CASE nChar == Asc( "'" )
+         ::oScintilla:Send( 2170, 0, "'" )
+         ::oScintilla:Send( 2304 )
+   ENDCASE
+RETURN NIL
+
+static FUNCTION EditorControl_OnUpdateUI( ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+   ::lModified := ::oScintilla:Send( 2159 ) <> 0
+   ::UpdateStatusBar()
+RETURN NIL
+
+static FUNCTION EditorControl_OnModifyAttempt( ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+   IF ::lReadOnly
+      RETURN 1
+   ENDIF
+   ::lModified := .T.
+RETURN 0
+
+static FUNCTION EditorControl_OnMarginClick( nMargin, nPos ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+   LOCAL nLine := ::oScintilla:Send( 2166, nPos ) + 1
+
+   DO CASE
+      CASE nMargin == 2
+         ::oScintilla:Send( 2231, nLine - 1 )
+      CASE nMargin == 3
+         ::ToggleBreakpoint()
+   ENDCASE
+RETURN NIL
+
+static FUNCTION EditorControl_OnDwellStart( nPos, nLine ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+
+
+RETURN NIL
+
+static FUNCTION EditorControl_OnKeyDown( nKey, nFlags ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+
+   IF ( nFlags .AND. 2 ) == 2
+      DO CASE
+         CASE nKey == 0x46  ; ::ShowFindDialog()        ; RETURN 1
+         CASE nKey == 0x48  ; ::ShowReplaceDialog()     ; RETURN 1
+         CASE nKey == 0x47  ; ::ShowGoToLineDialog()    ; RETURN 1
+         CASE nKey == 0x44  ; ::ToggleBreakpoint()      ; RETURN 1
+         CASE nKey == 0x53  ; IF ::oParent:oParent:oParent <> NIL ; ::oParent:oParent:oParent:OnFileSave() ; endif
+         CASE nKey == 32 ; ::TriggerAutoComplete() ; RETURN 1
+         CASE nKey == 9 ; ; RETURN 0
+      ENDCASE
+   ENDIF
+RETURN 0
+
+
+
+
+
+static FUNCTION EditorControl_OnResize( ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+   IF !Empty( ::oScintilla ) .AND. !Empty( ::oScintilla:hCpp )
+      ::oScintilla:SetPos( 0, 0, ::nRight - ::nLeft, ::nBottom - ::nTop )
+   ENDIF
+RETURN NIL
+
+
+
+
+
+static FUNCTION EditorControl_UpdateStatusBar( ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+   IF ValType( ::oParent ) == "O" .AND. ::oParent:ClassName() == "MainWindow"
+      ::oParent:UpdateStatusBar()
+   ENDIF
+RETURN NIL
+
+
+
+
+
+static FUNCTION EditorControl_SetFocus( ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+   ::oScintilla:SetFocus()
+RETURN NIL
+
+
+
+
+
+static FUNCTION EditorControl_GetTabTitle( ) ; local Self AS CLASS EditorControl := QSelf() AS CLASS EditorControl
+   LOCAL cTitle := ::cFileTitle
+   IF ::lModified
+      cTitle += "*"
+   ENDIF
+   IF ::lReadOnly
+      cTitle += " [RO]"
+   ENDIF
+RETURN cTitle

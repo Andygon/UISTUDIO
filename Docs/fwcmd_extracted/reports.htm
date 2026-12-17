@@ -1,0 +1,172 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<script type="text/javascript" src="helpman_topicinit.js"></script>
+
+   <title>Reports</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="Reports" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+</head>
+<body style="margin:0px 0px 0px 0px; background:#FFFFE1;">
+
+
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%; background:#D4D0C8;">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <p class="p_Heading1"><span class="f_Heading1">Reports</span></p>
+
+    </td>
+    <td style="text-align:right">
+     <span style="font-size:9pt">
+     <a href="introduction.htm">Top</a>&nbsp;
+     <a href="ras.htm">Previous</a>&nbsp;
+     <a href="topic196.htm">Next</a>
+     </span>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p><span class="f_Heading1">&nbsp;</span></p>
+<p><span style="font-weight: bold;">General syntax: </span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">REPORT .</span>..</p>
+<p style="margin: 0px 0px 0px 94px;"><span style="color: #0000ff;">COLUMN ...</span></p>
+<p style="margin: 0px 0px 0px 94px;"><span style="color: #0000ff;">COLUMN ...</span></p>
+<p style="margin: 0px 0px 0px 94px;"><span style="color: #0000ff;">[ GROUP ... ]</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">ENDREPORT</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">ACTIVATE REPORT </span>...</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold;">Report creation:</span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">REPORT </span>[ <span style="font-weight: bold;">&lt;oReport&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ TITLE <span style="font-weight: bold;">&lt;bTitle, ...&gt;</span> [<span style="font-weight: bold;">&lt; LEFT | CENTER | CENTERED | RIGHT &gt;</span> ] ];</p>
+<p style="margin: 0px 0px 0px 94px;">[ HEADER <span style="font-weight: bold;">&lt;bHead,</span> <span style="font-weight: bold;">...&gt;</span> [<span style="font-weight: bold;">&lt; LEFT | CENTER | CENTERED | RIGHT &gt;</span> ] ];</p>
+<p style="margin: 0px 0px 0px 94px;">[ FOOTER <span style="font-weight: bold;">&lt;bFoot,</span> <span style="font-weight: bold;">...&gt;</span> [<span style="font-weight: bold;">&lt; LEFT | CENTER | CENTERED | RIGHT &gt;</span> ] ];</p>
+<p style="margin: 0px 0px 0px 94px;">[ FONT <span style="font-weight: bold;">&lt;oFont,</span> <span style="font-weight: bold;">...&gt;</span> ]&nbsp; ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ PEN <span style="font-weight: bold;">&lt;oPen,</span> <span style="font-weight: bold;">...&gt;</span> ]&nbsp; ;</p>
+<p style="margin: 0px 0px 0px 94px;">[&nbsp; SUMMARY&nbsp;&nbsp; ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ FILE |&nbsp; FILENAME |&nbsp; DISK&nbsp;&nbsp; <span style="font-weight: bold;">&lt;cRptFile&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ NAME |&nbsp; RESNAME | RESOURCE<span style="font-weight: bold;">  &lt;cResName&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ TO<span style="font-weight: bold;"> </span>PRINTER<span style="font-weight: bold;"> </span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ PREVIEW&nbsp; ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ TO FILE <span style="font-weight: bold;">&lt;toFile&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ TO DEVICE <span style="font-weight: bold;">&lt;oDevice&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ CAPTION <span style="font-weight: bold;">&lt;cName&gt;</span> ]</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oReport&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Variable that holds the report object &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;bTitle, ...&gt;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>List of line titles separated by commas. You can use any expression that returns a string &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;bHead, ...&gt;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>List of line headers separated by commas. You can use any expression that returns a string &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;bFoot, ...&gt;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>List of line footers separated by commas. You can use any expression that returns a string &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oFont, ...&gt;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>List of Fonts object separated by commas. See the programming guide for more explanation on how to change the default font of every section of the report &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oPen, ...&gt;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>List of pens separated by commas &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;"> &lt;cRptFile&gt;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Name of the configuration text file to use (Not implemented yet) &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cResName&gt;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Name of the configuration resource file to use (Not implemented yet) &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;toFile&gt;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Name of the Ascii file to use for the output report &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oDevice&gt;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The target device where to print &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cName&gt;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Name of the report for the Windows printer manager &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold; color: #000080;">CLAUSES</span></p>
+<p><span style="font-weight: bold; color: #000080;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #800000;">SUMMARY &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Not detailed report body information, only report groups. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">TO PRINTER&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Print directly to the default printer device. This clause is incompatible with the TO DEVICE clause &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">PREVIEW &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Shows a preview on screen of the report. This clause is incompatible with the TO DEVICE clause &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #000080;">&nbsp;</span></p>
+<p><span style="font-weight: bold;">Group creation:</span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">GROUP </span>[ <span style="font-weight: bold;">&lt;oRptGrp&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON <span style="font-weight: bold;">&lt;bGroup&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ HEADER <span style="font-weight: bold;">&lt;bHead&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ FOOTER <span style="font-weight: bold;">&lt;bFoot&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ FONT <span style="font-weight: bold;">&lt;uFont&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ EJECT ]</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oRtpGrp&gt;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Variable that holds the group object &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;bGroup&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Expression to use for controlling the group breaks &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;bHeader&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Expression to use for the group header. It should return a String  &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;bFooter&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Expression to use for the group footer. It should return a String  &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uFont&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Ordinal font to use in the list of fonts of the report object. It can be an expression that return a numeric value in the range from 1 to the quantity of&nbsp; the fonts defined on the report object &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold; color: #000080;">CLAUSES</span></p>
+<p><span style="font-weight: bold; color: #000080;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #800000;">EJECT &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Performs a page eject after every group break &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #000080;">&nbsp;</span></p>
+<p><span style="font-weight: bold;">Column creation:</span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">COLUMN </span>[ <span style="font-weight: bold;">&lt;oRptCol&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ TITLE <span style="font-weight: bold;">&lt;bTitle,</span> <span style="font-weight: bold;">...&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ AT <span style="font-weight: bold;">&lt;nCol&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ DATA <span style="font-weight: bold;">&lt;bData,</span> <span style="font-weight: bold;">...&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ SIZE <span style="font-weight: bold;">&lt;nSize&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ PICTURE <span style="font-weight: bold;">&lt;cPicture,</span> <span style="font-weight: bold;">...&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ FONT <span style="font-weight: bold;">&lt;uFont&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ TOTAL&nbsp;&nbsp; [ FOR <span style="font-weight: bold;">&lt;bTotalExpr&gt;</span> ] ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ LEFT | CENTER | CENTERED | RIGHT&nbsp;&nbsp; ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ SHADOW&nbsp;&nbsp; ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ GRID&nbsp;&nbsp; [ <span style="font-weight: bold;">&lt;nPen&gt;</span> ] ]</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oRptCol&gt;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Variable that holds the column object &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;bTitle, …&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>List of column title lines separated by commas. You can use any expression that returns a string &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nCol&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Exact column to use in pixels. Not used normally since the report engine automatically centers the report on the page and makes all the calculations for you &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;bData, …&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>List of column data lines separated by commas. You can use any expression.  &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nSize&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Size of the column in characters. By default the report engine uses the width of char: '<span style="font-weight: bold;">B</span>' for the calculations since the font used may be proportional &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cPicture, …&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>List of pictures to use for every data line separated by commas &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uFont&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Ordinal font to use in the list of fonts of the report object. It can be an expression that return a numeric value in the range from 1 to the quantity of&nbsp; the fonts defined on the report object &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;bTotalExpr&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>When this expression returns TRUE all the numeric data of the column will be added for the TOTAL info. If the expression return FALSE then the&nbsp; TOTAL value will not be affected for the current record. This clause is useful when creating master-detail reports &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nPen&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Ordinal pen to use in the list of pens of the report object. It can be an expression that return a numeric value in the range from 1 to the quantity of&nbsp; the pens defined on the report object. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold; color: #000080;">CLAUSES</span></p>
+<p><span style="font-weight: bold; color: #000080;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #800000;">TOTAL &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Creates a total on that column. If any group are defined it will also create a sub-total on every group brake &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">LEFT | CENTER | CENTERED | RIGHT &nbsp; &nbsp; &nbsp; &nbsp;</span>Alignment of the column &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">SHADOW &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Creates a ligh gray shadow on that column &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #000080;">&nbsp;</span></p>
+<p><span style="font-weight: bold;">Finishing report definition:</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">ENDREPORT</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">END REPORT</span></p>
+<p><span style="font-weight: bold; color: #000080;">&nbsp;</span></p>
+<p><span style="font-weight: bold;">Report activation:</span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">ACTIVATE REPORT</span> <span style="font-weight: bold;">&lt;oReport&gt;</span> ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ FOR <span style="font-weight: bold;">&lt;bfor&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ WHILE <span style="font-weight: bold;">&lt;bwhile&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON INIT <span style="font-weight: bold;">&lt;bInit&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON END <span style="font-weight: bold;">&lt;bEnd&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON POSTEND <span style="font-weight: bold;">&lt;bPostEnd&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON STARTPAGE <span style="font-weight: bold;">&lt;bStartPage&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON ENDPAGE <span style="font-weight: bold;">&lt;bEndPage&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON POSTPAGE <span style="font-weight: bold;">&lt;bPostPage&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON STARTGROUP <span style="font-weight: bold;">&lt;bStartGroup&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON ENDGROUP <span style="font-weight: bold;">&lt;bEndGroup&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON POSTGROUP <span style="font-weight: bold;">&lt;bPostGroup&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON STARTLINE <span style="font-weight: bold;">&lt;bStartLine&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON ENDLINE <span style="font-weight: bold;">&lt;bEndLine&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ON CHANGE <span style="font-weight: bold;">&lt;bChange&gt;</span> ]</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oReport&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Variable that holds the report object &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;bFor&gt;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A expression which holds the FOR clause.  &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;bWhile&gt;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A expression which holds the WHILE clause. By default: .not. EOF() } &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;bInit&gt;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A expression to evaluate at the beginning of the report &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;bEnd&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A expression to evaluate at the end of the report but before the grand totals are printed &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;bPostEnd&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;</span>A expression to evaluate at the end of the report &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;bStartLine&gt;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A expression to evaluate at the beginning of every report body line &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;bEndLine&gt;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A expression to evaluate at the end of every report body line &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;bStartPage&gt;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A expression to evaluate a the beginning of every report page &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;bEndPage&gt;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A expression to evaluate a the end of every report page but before the page totals are printed &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;bPostPage&gt;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A expression to evaluate a the end of every report page &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;bStartGroup&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A expression to evaluate a the beginning of every group break &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;bEndGroup&gt;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A expression to evaluate a the end of every group break but before group totals are printed &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;bPostGroup&gt;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A expression to evaluate a the end of every group break &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;bChange&gt;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A expression to evaluate on every record or list process. The expression is evaluated after the record is processed.  &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p>&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

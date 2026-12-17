@@ -1,0 +1,195 @@
+﻿<!DOCTYPE html>
+
+<html>
+	
+<head>
+	<title>Editing joined Tables</title>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="description" content="" />
+    <meta name="generator" content="HelpNDoc Personal Edition 8.3.1.337" />
+	
+	
+	
+	<link type="text/css" rel="stylesheet" media="all" href="css/reset.css" />
+	<link type="text/css" rel="stylesheet" media="all" href="css/base.css" />
+	<link type="text/css" rel="stylesheet" media="all" href="css/hnd.css" />
+	<!--[if lte IE 8]>
+		<link type="text/css" rel="stylesheet" media="all" href="css/ielte8.css" />
+	<![endif]-->
+
+	<style type="text/css">
+		#topic_header
+		{
+			background-color: #EFEFEF;
+		}
+	</style>
+
+	
+
+	<script type="text/javascript" src="js/chmRelative.js"></script>
+	
+	
+</head>
+
+<body>
+
+
+
+	
+		<div id="topic_header">
+			<div id="topic_header_content">
+				<h1>Editing joined Tables</h1>
+				
+				
+				<div id="topic_breadcrumb">
+					<a href="RowsetObject.htm">Rowset Object</a> &rsaquo;&rsaquo; 
+				</div>
+				
+			</div>
+			
+			<div id="topic_header_nav">
+				
+				
+				<a href="RowsetObject.htm"><img src="img/arrow_up.png" alt="Parent"/></a>
+				
+				
+				
+				<a href="RowSetinBatchmode.htm"><img src="img/arrow_left.png" alt="Previous"/></a>
+				
+				
+				
+				<a href="BackupandRestore.htm"><img src="img/arrow_right.png" alt="Next"/></a>
+				
+				
+			</div>
+			
+			<div class="clear"></div>
+		</div>
+	
+	
+	<div id="topic_content">
+		
+<p class="rvps2"><span class="rvts11">When a table (or joined tables) contain many fields, programmers often consider it expedient to read and browse only limited number of columns. But for the purpose of editing/appending all or more fields need to be edited in the dialog. There may be more than one dialog and these dialogs can be quite complex.</span></p>
+<p class="rvps2"><span class="rvts6"><br/></span></p>
+<p class="rvps2"><span class="rvts11">Rowset provides </span><span class="rvts15">EditBaseRecord()</span><span class="rvts11"> method to handle such situations. With this method we can edit all or selected fields from the base table, though they are not included in the recordset. When saved, the edit / append automatically carried to the RowSet automatically.</span></p>
+<p class="rvps2"><span class="rvts6"><br/></span></p>
+<p class="rvps2"><span class="rvts15">Syntax:</span></p>
+<p class="rvps2"><span class="rvts11">oRs:EditBaseRecord( [cFieldsList], // defaults to all fields</span></p>
+<p class="rvps8"><span class="rvts11">&nbsp; [lAppend], // defaults to edit current record</span></p>
+<p class="rvps8"><span class="rvts11">&nbsp; [bEditDialog], // Programmer's own dialog. Optional</span></p>
+<p class="rvps8"><span class="rvts11">&nbsp; [oBrw] ) // In case the rowset is being browsed.</span></p>
+<p class="rvps8"><span class="rvts11">&nbsp; bEditDilog: { |oRec| MyEditDialog( oRec ) }</span></p>
+<p class="rvps2"><span class="rvts11"><br/></span></p>
+<p class="rvps2"><span class="rvts11">The following is a simple demonstration of this method. The principle can be extended to multiple dialogs and more complex cases.</span></p>
+<p class="rvps2"><span class="rvts11"><br/></span></p>
+<p class="rvps2"><span class="rvts20">#include "fivewin.ch"</span></p>
+<p class="rvps2"><span class="rvts20">#include "dbcombo.ch"</span></p>
+<p class="rvps2"><span class="rvts20"><br/></span></p>
+<p class="rvps2"><span class="rvts20">static aStates</span></p>
+<p class="rvps2"><span class="rvts20"><br/></span></p>
+<p class="rvps2"><span class="rvts20">//----------------------------------------------------------------------------//</span></p>
+<p class="rvps2"><span class="rvts20"><br/></span></p>
+<p class="rvps2"><span class="rvts20">function Main()</span></p>
+<p class="rvps2"><span class="rvts20"><br/></span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp;local oCn, oRs</span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp;local oDlg, oBrw</span></p>
+<p class="rvps2"><span class="rvts20"><br/></span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp;FWNumFormat( "A", .t. )</span></p>
+<p class="rvps2"><span class="rvts20"><br/></span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp;oCn &nbsp; := FW_DemoDB()</span></p>
+<p class="rvps2"><span class="rvts20"><br/></span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp;aStates &nbsp;:= oCn:Execute( "SELECT CODE,NAME FROM states" )</span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp;oRs &nbsp; := oCn:RowSet( "SELECT ID,FIRST,CITY,SALARY FROM customer" )</span></p>
+<p class="rvps2"><span class="rvts20"><br/></span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp;DEFINE DIALOG oDlg SIZE 500,600 PIXEL TRUEPIXEL ;</span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp; &nbsp; TITLE "EditBaseRecord()"</span></p>
+<p class="rvps2"><span class="rvts20"><br/></span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp;@ 70,20 XBROWSE oBrw SIZE -20,-20 PIXEL OF oDlg ;</span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp; &nbsp; DATASOURCE oRs AUTOCOLS ;</span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp; &nbsp; COLSIZES -4, -20, -20 ;</span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp; &nbsp; CELL LINES NOBORDER FOOTERS</span></p>
+<p class="rvps2"><span class="rvts20"><br/></span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp;WITH OBJECT oBrw</span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp; &nbsp; :Salary:nFooterType &nbsp;:= AGGR_SUM</span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp; &nbsp; :MakeTotals()</span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp; &nbsp; :CreateFromCode()</span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp;END</span></p>
+<p class="rvps2"><span class="rvts20"><br/></span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp;@ 20, 20 BTNBMP PROMPT "ADD" &nbsp;SIZE 100,30 PIXEL FLAT OF oDlg ;</span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp; &nbsp; ACTION oRs:EditBaseRecord( nil, .t., { |oRec| MyEditDlg( oRec ) }, oBrw )</span></p>
+<p class="rvps2"><span class="rvts20"><br/></span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp;@ 20,130 BTNBMP PROMPT "EDIT" SIZE 100,30 PIXEL FLAT OF oDlg ;</span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp; &nbsp; ACTION oRs:EditBaseRecord( nil, .f., { |oRec| MyEditDlg( oRec ) }, oBrw )</span></p>
+<p class="rvps2"><span class="rvts20"><br/></span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp;ACTIVATE DIALOG oDlg CENTERED</span></p>
+<p class="rvps2"><span class="rvts20"><br/></span></p>
+<p class="rvps2"><span class="rvts20">return nil</span></p>
+<p class="rvps2"><span class="rvts20"><br/></span></p>
+<p class="rvps2"><span class="rvts20">static function MyEditDlg( oRec )</span></p>
+<p class="rvps2"><span class="rvts20"><br/></span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp;local lNew &nbsp; &nbsp; := ( oRec:RecNo == 0 )</span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp;local oDlg, oFont</span></p>
+<p class="rvps2"><span class="rvts20"><br/></span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp;DEFINE FONT oFont NAME "TAHOMA" SIZE 0,-15</span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp;DEFINE DIALOG oDlg SIZE 400,470 PIXEL TRUEPIXEL FONT oFont ;</span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp; &nbsp; TITLE If( lNew, "ADD NEW ", "EDIT" ) + " RECORD"</span></p>
+<p class="rvps2"><span class="rvts20"><br/></span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp;@ 030,020 SAY "ID :" &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;SIZE 80,20 PIXEL OF oDlg RIGHT</span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp;@ 060,020 SAY "First" &nbsp; &nbsp; &nbsp; &nbsp; SIZE 80,20 PIXEL OF oDlg RIGHT</span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp;@ 090,020 SAY "Last" &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;SIZE 80,20 PIXEL OF oDlg RIGHT</span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp;@ 120,020 SAY "Street" &nbsp; &nbsp; &nbsp; &nbsp;SIZE 80,20 PIXEL OF oDlg RIGHT</span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp;@ 150,020 SAY "City" &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;SIZE 80,20 PIXEL OF oDlg RIGHT</span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp;@ 180,020 SAY "State" &nbsp; &nbsp; &nbsp; &nbsp; SIZE 80,20 PIXEL OF oDlg RIGHT</span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp;@ 210,020 SAY "Zip" &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; SIZE 80,20 PIXEL OF oDlg RIGHT</span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp;@ 240,020 SAY "HireDate" &nbsp; &nbsp; &nbsp;SIZE 80,20 PIXEL OF oDlg RIGHT</span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp;@ 270,020 SAY "Married" &nbsp; &nbsp; &nbsp; SIZE 80,20 PIXEL OF oDlg RIGHT</span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp;@ 300,020 SAY "Age" &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; SIZE 80,20 PIXEL OF oDlg RIGHT</span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp;@ 330,020 SAY "Salary" &nbsp; &nbsp; &nbsp; &nbsp;SIZE 80,20 PIXEL OF oDlg RIGHT</span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp;@ 360,020 SAY "Notes" &nbsp; &nbsp; &nbsp; &nbsp; SIZE 80,20 PIXEL OF oDlg RIGHT</span></p>
+<p class="rvps2"><span class="rvts20"><br/></span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp;@ 030,120 GET oRec:ID &nbsp; &nbsp; &nbsp; &nbsp; SIZE 100,22 PIXEL OF oDlg READONLY RIGHT</span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp;@ 060,120 GET oRec:First &nbsp; &nbsp; &nbsp;SIZE 240,22 PIXEL OF oDlg VALID !Empty( oRec:First )</span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp;@ 090,120 GET oRec:Last &nbsp; &nbsp; &nbsp; SIZE 240,22 PIXEL OF oDlg VALID !Empty( oRec:Last )</span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp;@ 120,120 GET oRec:Street &nbsp; &nbsp; SIZE 240,22 PIXEL OF oDlg VALID !Empty( oRec:Street )</span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp;@ 150,120 GET oRec:City &nbsp; &nbsp; &nbsp; SIZE 240,22 PIXEL OF oDlg VALID !Empty( oRec:City )</span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp;@ 180,120 DBCOMBO oRec:State &nbsp;SIZE 240,300 PIXEL OF oDlg ;</span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp; &nbsp; ALIAS aStates ITEMFIELD "1" LISTFIELD "2"</span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp;@ 210,120 GET oRec:Zip &nbsp; &nbsp; &nbsp; &nbsp;SIZE 240,22 PIXEL OF oDlg VALID !Empty( oRec:Zip )</span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp;@ 240,120 GET oRec:HireDate &nbsp; SIZE 240,22 PIXEL OF oDlg VALID !Empty( oRec:HireDate )</span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp;@ 270,120 CHECKBOX oRec:Married PROMPT "" SIZE 22,22 PIXEL OF oDlg</span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp;@ 300,120 GET oRec:Age &nbsp; &nbsp; &nbsp; &nbsp;SIZE 240,22 PIXEL OF oDlg PICTURE "99" RIGHT VALID ( oRec:Age &gt;= 20 )</span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp;@ 330,120 GET oRec:Salary &nbsp; &nbsp; SIZE 240,22 PIXEL OF oDlg PICTURE "99,999.99" RIGHT VALID (oRec:Salary&gt;0)</span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp;@ 360,120 GET oRec:Notes &nbsp; &nbsp; &nbsp;SIZE 240,22 PIXEL OF oDlg</span></p>
+<p class="rvps2"><span class="rvts20"><br/></span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp;@ 420,020 BTNBMP PROMPT "Save" &nbsp; SIZE 150,30 PIXEL FLAT OF oDlg ;</span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp; &nbsp; ACTION ( If( oRec:Modified(), oRec:Save(), nil ), oDlg:End() )</span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp;@ 420,240 BTNBMP PROMPT "Cancel" SIZE 150,30 PIXEL FLAT OF oDlg ACTION oDlg:End()</span></p>
+<p class="rvps2"><span class="rvts20"><br/></span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp;ACTIVATE DIALOG oDlg CENTERED ;</span></p>
+<p class="rvps2"><span class="rvts20">&nbsp; &nbsp; &nbsp; ON PAINT oDlg:Box( 15, 10, 395, 390 )</span></p>
+<p class="rvps2"><span class="rvts20"><br/></span></p>
+<p class="rvps2"><span class="rvts20">return nil</span><span class="rvts6"></span></p>
+<p class="rvps4" style="clear: both;"><span class="rvts12">Created with the Personal Edition of HelpNDoc: </span><a class="rvts13" href="https://www.helpndoc.com/feature-tour">Easily create CHM Help documents</a></p>
+
+	</div>
+	
+	
+		<div id="topic_footer">
+
+			<div id="topic_footer_content">
+				Copyright &copy; &lt;Dates&gt; by &lt;Authors&gt;. All Rights Reserved.
+			</div>
+		</div>
+	
+
+	<div id="custom_footer"></div>
+
+	
+	
+
+	
+</body>
+	
+</html>
+

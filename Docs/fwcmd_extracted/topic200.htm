@@ -1,0 +1,131 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<script type="text/javascript" src="helpman_topicinit.js"></script>
+
+   <title>File GTF</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="File GTF" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+</head>
+<body style="margin:0px 0px 0px 0px; background:#FFFFE1;">
+
+
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%; background:#D4D0C8;">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <p class="p_Heading1"><span class="f_Heading1">File GTF</span></p>
+
+    </td>
+    <td style="text-align:right">
+     <span style="font-size:9pt">
+     <a href="introduction.htm">Top</a>&nbsp;
+     <a href="topic202.htm">Previous</a>&nbsp;
+     <a href="topic198.htm">Next</a>
+     </span>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p>&nbsp;</p>
+<p>The file GTF commands, are a set of commands to create formatted documents to be used with the Format Get control. With this commands you can create formatted documents directly from source code.</p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p><span style="font-weight: bold;">Defining a GTF Font:</span> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p>&nbsp;</p>
+<p style="margin: 0px 0px 0px 17px;"><span style="color: #0000ff;">DEFINE GTF FONT</span> &lt;nFont&gt; ;</p>
+<p style="margin: 0px 0px 0px 75px;">[ NAME &lt;cName&gt; ] ;</p>
+<p style="margin: 0px 0px 0px 75px;">[ HEIGHT &lt;nHeight&gt; ] ;</p>
+<p style="margin: 0px 0px 0px 75px;">[ WIDTH &lt;nWidth&gt; ] ;</p>
+<p style="margin: 0px 0px 0px 75px;">[ BOLD ] ;</p>
+<p style="margin: 0px 0px 0px 75px;">[ ITALIC ] ;</p>
+<p style="margin: 0px 0px 0px 75px;">[ UNDERLINE ] ;</p>
+<p style="margin: 0px 0px 0px 75px;">[ STRIKEOUT ]</p>
+<p style="margin: 0px 0px 0px 95px;">&nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nFont&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A handle for the font created &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cName&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;</span>Font name &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nHeight&gt;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Font height &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nWidth&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;</span>Font width &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="color: #800000;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #800000;">BOLD &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Font boldface &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">ITALIC &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Font italic &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">UNDERLINE &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Font uderline &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">STRIKEOUT &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Font strikeout &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="color: #800000;">&nbsp;</span></p>
+<p><span style="color: #800000;">&nbsp;</span></p>
+<p><span style="font-weight: bold;">Defining a GTF Format:</span> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p>&nbsp;</p>
+<p style="margin: 0px 0px 0px 17px;"><span style="color: #0000ff;">DEFINE GTF FORMAT</span> &lt;nFormat&gt; ;</p>
+<p style="margin: 0px 0px 0px 75px;">[ ALIGN &lt;nAlign&gt; ] ;</p>
+<p style="margin: 0px 0px 0px 75px;">[ FONT &lt;nFont&gt; ] ;</p>
+<p style="margin: 0px 0px 0px 75px;">[ COLOR &lt;nColor&gt; ]</p>
+<p style="margin: 0px 0px 0px 95px;">&nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nFormat&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A handle for the fornat created &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nAlign&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;</span>Format align: ES_LEFT(0), ES_RIGHT (2), ES_CENTER (1) &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nFont&gt;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Format ordinal font  &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nColor&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;</span>Color &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p style="margin: 0px 0px 0px 95px;">&nbsp;</p>
+<p><span style="font-weight: bold;">Creation of GTF Files:</span> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p>&nbsp;</p>
+<p style="margin: 0px 0px 0px 17px;"><span style="color: #0000ff;">GTF</span> &lt;oGtf&gt; [FILE &lt;cFile&gt; ]</p>
+<p>&nbsp;</p>
+<p style="margin: 0px 0px 0px 95px;">&nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oGtf&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A reference to the File GTF object &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cFile&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Filename &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="color: #800000;">&nbsp;</span></p>
+<p><span style="font-weight: bold;">Writing to GTF Files:</span> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p>&nbsp;</p>
+<p style="margin: 0px 0px 0px 17px;"><span style="color: #0000ff;">GTF WRITE</span> [&lt;uVal&gt;] [OF &lt;oGtf&gt;]&nbsp; ;</p>
+<p style="margin: 0px 0px 0px 75px;">[ FORMAT &lt;nFormat&gt; ] ;</p>
+<p style="margin: 0px 0px 0px 75px;">[ ALIGN &lt;nAlign&gt; ] ;</p>
+<p style="margin: 0px 0px 0px 75px;">[ FONT &lt;nFont&gt; ] ;</p>
+<p style="margin: 0px 0px 0px 75px;">[ COLOR &lt;nColor&gt; ] ;</p>
+<p style="margin: 0px 0px 0px 75px;">[ RETURN ]</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uVal&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A handle for the fornat created &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oGtf&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A reference to the file GTF object &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nFormat&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The prefedefined format handle to use &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nAlign&gt;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Format align: ES_LEFT(0), ES_RIGHT (2), ES_CENTER (1) &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nFont&gt;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Format ordinal font  &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nColor&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Color &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">RETURN &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>True if a carriage return should be performed &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p><span style="font-weight: bold;">Writing New empty lines to GTF Files:</span> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p>&nbsp;</p>
+<p style="margin: 0px 0px 0px 17px;"><span style="color: #0000ff;">GTF RETURN</span> [OF &lt;oGtf&gt;]&nbsp; </p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oGtf&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A reference to the file GTF object &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p><span style="font-weight: bold;">Close GTF Files:</span> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p>&nbsp;</p>
+<p style="margin: 0px 0px 0px 17px;"><span style="color: #0000ff;">ENDGTF</span> &lt;oGtf&gt;</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oGtf&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A reference to the file GTF object &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p><span style="font-weight: bold;">Setting default values on&nbsp; GTF Files:</span> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p>&nbsp;</p>
+<p style="margin: 0px 0px 0px 17px;"><span style="color: #0000ff;">SET GTF FORMAT</span> &lt;nFormat&gt;</p>
+<p style="margin: 0px 0px 0px 17px;"><span style="color: #0000ff;">SET GTF ALIGN</span> &lt;nAlign&gt;</p>
+<p style="margin: 0px 0px 0px 17px;"><span style="color: #0000ff;">SET GTF FONT</span> &lt;nFont&gt;</p>
+<p style="margin: 0px 0px 0px 17px;"><span style="color: #0000ff;">SET GTF COLOR</span> &lt;nColor&gt;</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nFormat&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The prefedefined format handle to use &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nAlign&gt;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Format align: ES_LEFT(0), ES_RIGHT (2), ES_CENTER (1) &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nFont&gt;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Format ordinal font  &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nColor&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Color &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold;">Samples</span>: fw\samples\testfgtf.prg</p>
+<p>&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

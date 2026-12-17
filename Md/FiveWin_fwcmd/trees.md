@@ -1,0 +1,6 @@
+[](introduction.htm)[](trackbars.htm)[](urllinks.htm)
+| Trees | TopPreviousNext |
+| --- | --- |
+
+| Creating a treeTREE[<oTree>] ;[ BITMAPS<cBmpOpen>,<cBmpClose>]TREEITEM[<oItem>PROMPT ]<cLabel>;[ RESOURCE<cResName1>[,<cResName2>] ] ;[ FILENAME<cBmpOpen>[,<cBmpClose>] ] ;[ OPENED | OPEN ] ;[ ACTION<uAction>]...[ TREE<oSubTree>][ TREEITEM ... ][ ... ][ ENDTREE ]ENDTREE<oTree>A reference to the TTree object just created.<cBmpOpen>Optional bitmaps files or resources names for the tree nodes open and close<cBmpClosed>states images.<oItem>A reference to the TTreeItem object just created.<cLabel>The prompt of an TreeItem element.<cResName1>Optional bitmaps resources names for the item open and closed states<cResName2>images. The Tree <cBmpOpen> and <cBmpClosed> are used by default if <cResName1> and <cResName2> are not specified.<cBmpOpen>Optional bitmaps file names for the item open and closed<cBmpClosed>states images. The Tree <cBmpOpen> and <cBmpClosed> are used by default if <cResName1> and <cResName2> are not specified.<uAction>The action to perform when clicking on the TTreeItem.<oSubTree>A reference to the TTree object just created.CLAUSESOPENEDTo show the TTreeItem in open state.OPENTo show the TTreeItem in open state. |
+| --- |

@@ -1,0 +1,106 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<script type="text/javascript" src="helpman_topicinit.js"></script>
+
+   <title>DataBase</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="Data Base" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+</head>
+<body style="margin:0px 0px 0px 0px; background:#FFFFE1;">
+
+
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%; background:#D4D0C8;">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <p class="p_Heading1"><span class="f_Heading1">DataBase</span></p>
+
+    </td>
+    <td style="text-align:right">
+     <span style="font-size:9pt">
+     <a href="introduction.htm">Top</a>&nbsp;
+     <a href="dde.htm">Previous</a>&nbsp;
+     <a href="data_base_dictionary.htm">Next</a>
+     </span>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p><span class="f_Heading1">&nbsp;</span></p>
+<p><span style="font-weight: bold;">Defining a new database</span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">DEFINE DATABASE</span> <span style="font-weight: bold;">&lt;oDb&gt;</span> ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ALIAS <span style="font-weight: bold;">&lt;cAlias&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ FILE <span style="font-weight: bold;">&lt;cFile&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ DRIVER <span style="font-weight: bold;">&lt;cDriver&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ SHARED ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ READONLY ]</p>
+<p>&nbsp;</p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">ENDATABASE</span></p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold;">Adding a new field</span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">FIELD </span><span style="font-weight: bold;">&lt;cField&gt;</span> ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ AS STRING | AS NUMBER | AS LOGIC | AS DATE | AS MEMO ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ LEN <span style="font-weight: bold;">&lt;nLen&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ DEC <span style="font-weight: bold;">&lt;nDec&gt;</span> ]</p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p><span style="font-weight: bold;">Adding a new index</span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">INDEX </span><span style="font-weight: bold;">&lt;cName&gt;</span> ON <span style="font-weight: bold;">&lt;key&gt;</span> ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ TO <span style="font-weight: bold;">&lt;cFile&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ FOR | FILTER <span style="font-weight: bold;">&lt;for&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ UNIQUE ]</p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p><span style="font-weight: bold;">Activating the database</span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">ACTIVATE DATABASE</span> <span style="font-weight: bold;">&lt;oDb&gt;</span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p><span style="font-weight: bold;">Deactivating the database</span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">DEACTIVATE DATABASE</span> <span style="font-weight: bold;">&lt;oDb&gt;</span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p><span style="font-weight: bold;">Creating the database</span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">CREATE DATABASE</span> <span style="font-weight: bold;">&lt;oDb&gt;</span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oDb&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A reference to the database object.</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cAlias&gt; &nbsp; &nbsp; &nbsp; &nbsp;</span>The database alias.</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cFile&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The database or index filename.</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cDriver&gt; &nbsp; &nbsp; &nbsp; &nbsp;</span>The driver used for the database.</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cField&gt; &nbsp; &nbsp; &nbsp; &nbsp;</span>The name of the field.</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nLen&gt; &nbsp; &nbsp; &nbsp; &nbsp;</span>The field length.</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nDec&gt; &nbsp; &nbsp; &nbsp; &nbsp;</span>The number of decimals of the field.</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cName&gt; &nbsp; &nbsp; &nbsp; &nbsp;</span>The name of the index.</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;key&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The index key expression.</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;for&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The index FOR expression.</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold; color: #000080;">CLAUSES</span></p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">SHARED &nbsp; &nbsp; &nbsp; &nbsp;</span>To open the database in shared mode.</p>
+<p><span style="font-weight: bold; color: #800000;">READONLY &nbsp; &nbsp; &nbsp; &nbsp;</span>To open the database in readonly mode.</p>
+<p><span style="font-weight: bold; color: #800000;">AS STRING &nbsp; &nbsp; &nbsp; &nbsp;</span>To create a character field.</p>
+<p><span style="font-weight: bold; color: #800000;">AS NUMBER &nbsp; &nbsp; &nbsp; &nbsp;</span>To create a numeric field.</p>
+<p><span style="font-weight: bold; color: #800000;">AS LOGIC &nbsp; &nbsp; &nbsp; &nbsp;</span>To create a logical field.</p>
+<p><span style="font-weight: bold; color: #800000;">AS DATE &nbsp; &nbsp; &nbsp; &nbsp;</span>To create a date field.</p>
+<p><span style="font-weight: bold; color: #800000;">AS MEMO &nbsp; &nbsp; &nbsp; &nbsp;</span>To create a memo field.</p>
+<p><span style="font-weight: bold; color: #800000;">UNIQUE &nbsp; &nbsp; &nbsp; &nbsp;</span>To create a UNIQUE index.</p>
+<p>&nbsp;</p>
+<p>The benefits of Fivewin database object is that you do not need to create temporal variables for every field you need to manage. Simple crete the database object and then you only need that variable to hold all the field tables. If the database has a field name 'Code' for exmple, then your database object will also have a 'Code' data</p>
+<p>To create a FiveWin TDataBase object</p>
+<p>&nbsp;</p>
+<p>SELECT cAlias</p>
+<p><span style="color: #0000ff;">DATABASE</span> <span style="font-weight: bold;">&lt;Odbf&gt; </span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p>Consult the Fivewin classes guide to learn more about Database objects</p>
+
+</td></tr></table>
+
+</body>
+</html>

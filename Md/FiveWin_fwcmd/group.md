@@ -1,0 +1,6 @@
+[](introduction.htm)[](graphs.htm)[](help.htm)
+| Group | TopPreviousNext |
+| --- | --- |
+
+| @<nTop> . <nLeft>[ GROUP<oGroup>]TO<nBottom>,<nRight>;[ LABEL | PROMPT<cLabel>];[ OF<oWnd>];[ COLOR<cClrFore>[,<nClrBack>] ];[ PIXEL ];[ DESIGN ];[ FONT<oFont>];[ TRANSPARENT ]REDEFINE GROUP[<oGroup>];[ LABEL | PROMPT<cLabel>];[ ID<nId>];[ OF | WINDOW | DIALOG<oWnd>];[ COLOR<cClrFore>[,<nClrBack>] ];[ FONT<oFont>];[ TRANSPARENT ]<nTop> , <nLeft>To specify the top and left coordinates.<oGroup>The variable to containt the object.<nRight>, <nBottom>To specify the right and bottom coordinates.<cLabel>The caption of the group.<oWnd>The window or dialogbox container of this control.<cClrFore>The foreground color of the group.<nClrBack>The background color of the group.<oFont>A reference to the font object used for the Group control.<nId>The resource identifier for this control.CLAUSESPIXELTo specify pixel corrdinates.DESIGNTo drag around the control using the mouse.TRANSPARENTTo make the Group transparent. |
+| --- |

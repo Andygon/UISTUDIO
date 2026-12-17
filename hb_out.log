@@ -1,0 +1,505 @@
+Application Internal Error - C:\PRG\XDCODE\PRJ\UISTUDIO\Src\uistudio.exe
+Terminated at: 2026-12-10 20:06:35
+Unrecoverable error 9003: Too many recursive error handler calls
+Called from ERROR:LINE(0)
+Called from APP_ERRORHANDLER(203) in uistudio.prg
+Called from (b)MAIN(54) in uistudio.prg
+Called from ERROR:LINE(0)
+Called from APP_ERRORHANDLER(203) in uistudio.prg
+Called from (b)MAIN(54) in uistudio.prg
+Called from ERROR:LINE(0)
+Called from APP_ERRORHANDLER(203) in uistudio.prg
+Called from (b)MAIN(54) in uistudio.prg
+Called from ERROR:LINE(0)
+Called from APP_ERRORHANDLER(203) in uistudio.prg
+Called from (b)MAIN(54) in uistudio.prg
+Called from ERROR:LINE(0)
+Called from APP_ERRORHANDLER(203) in uistudio.prg
+Called from (b)MAIN(54) in uistudio.prg
+Called from ERROR:LINE(0)
+Called from APP_ERRORHANDLER(203) in uistudio.prg
+Called from (b)MAIN(54) in uistudio.prg
+Called from ERROR:LINE(0)
+Called from APP_ERRORHANDLER(203) in uistudio.prg
+Called from (b)MAIN(54) in uistudio.prg
+Called from ERROR:LINE(0)
+Called from APP_ERRORHANDLER(203) in uistudio.prg
+Called from (b)MAIN(54) in uistudio.prg
+Called from CUIAPPSTATE:NEW(138) in uistudio.prg
+Called from GETAPPSTATE(27) in uistudio.prg
+Called from MAIN(57) in uistudio.prg
+------------------------------------------------------------------------
+Application Internal Error - C:\PRG\XDCODE\PRJ\UISTUDIO\Src\UIStudio.exe
+Terminated at: 2026-12-15 19:32:14
+Unrecoverable error 9003: Too many recursive error handler calls
+Called from TYPE(0)
+Called from TSAY:NEW(87) in source\classes\say.prg
+Called from ERRORDIALOG(417) in source\function\errsysw.prg
+Called from (b)ERRORSYS(24) in source\function\errsysw.prg
+Called from __ERRRT_SBASE(0)
+Called from UISTUDIOMAINWINDOW:ERROR(0) in ../../../tobject.prg
+Called from (b)HBOBJECT(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:MSGNOTFOUND(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:ONLOSTFOCUS(0) in ../../../tobject.prg
+Called from (b)UISTUDIOMAINWINDOW_CONNECTEVENTS(1058) in MainWindow.prg
+Called from (b)TWINDOW(573) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:NCACTIVATE(0) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:HANDLEEVENT(0)
+Called from _FWH(4200) in source\classes\window.prg
+Called from DIALOGBOXINDIRECT(0)
+Called from TDIALOG:ACTIVATE(338) in source\classes\dialog.prg
+Called from ERRORDIALOG(478) in source\function\errsysw.prg
+Called from (b)ERRORSYS(24) in source\function\errsysw.prg
+Called from __ERRRT_SBASE(0)
+Called from UISTUDIOMAINWINDOW:ERROR(0) in ../../../tobject.prg
+Called from (b)HBOBJECT(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:MSGNOTFOUND(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:ONLOSTFOCUS(0) in ../../../tobject.prg
+Called from (b)UISTUDIOMAINWINDOW_CONNECTEVENTS(1058) in MainWindow.prg
+Called from (b)TWINDOW(573) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:NCACTIVATE(0) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:HANDLEEVENT(0)
+Called from _FWH(4200) in source\classes\window.prg
+Called from DIALOGBOXINDIRECT(0)
+Called from TDIALOG:ACTIVATE(338) in source\classes\dialog.prg
+Called from ERRORDIALOG(478) in source\function\errsysw.prg
+Called from (b)ERRORSYS(24) in source\function\errsysw.prg
+Called from __ERRRT_SBASE(0)
+Called from UISTUDIOMAINWINDOW:ERROR(0) in ../../../tobject.prg
+Called from (b)HBOBJECT(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:MSGNOTFOUND(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:ONLOSTFOCUS(0) in ../../../tobject.prg
+Called from (b)UISTUDIOMAINWINDOW_CONNECTEVENTS(1058) in MainWindow.prg
+Called from (b)TWINDOW(573) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:NCACTIVATE(0) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:HANDLEEVENT(0)
+Called from _FWH(4200) in source\classes\window.prg
+Called from DIALOGBOXINDIRECT(0)
+Called from TDIALOG:ACTIVATE(338) in source\classes\dialog.prg
+Called from ERRORDIALOG(478) in source\function\errsysw.prg
+Called from (b)ERRORSYS(24) in source\function\errsysw.prg
+Called from __ERRRT_SBASE(0)
+Called from UISTUDIOMAINWINDOW:ERROR(0) in ../../../tobject.prg
+Called from (b)HBOBJECT(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:MSGNOTFOUND(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:ONLOSTFOCUS(0) in ../../../tobject.prg
+Called from (b)UISTUDIOMAINWINDOW_CONNECTEVENTS(1058) in MainWindow.prg
+Called from (b)TWINDOW(573) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:NCACTIVATE(0) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:HANDLEEVENT(0)
+Called from _FWH(4200) in source\classes\window.prg
+Called from DIALOGBOXINDIRECT(0)
+Called from TDIALOG:ACTIVATE(338) in source\classes\dialog.prg
+Called from ERRORDIALOG(478) in source\function\errsysw.prg
+Called from (b)ERRORSYS(24) in source\function\errsysw.prg
+Called from __ERRRT_SBASE(0)
+Called from UISTUDIOMAINWINDOW:ERROR(0) in ../../../tobject.prg
+Called from (b)HBOBJECT(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:MSGNOTFOUND(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:ONLOSTFOCUS(0) in ../../../tobject.prg
+Called from (b)UISTUDIOMAINWINDOW_CONNECTEVENTS(1058) in MainWindow.prg
+Called from (b)TWINDOW(573) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:NCACTIVATE(0) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:HANDLEEVENT(0)
+Called from _FWH(4200) in source\classes\window.prg
+Called from DIALOGBOXINDIRECT(0)
+Called from TDIALOG:ACTIVATE(338) in source\classes\dialog.prg
+Called from ERRORDIALOG(478) in source\function\errsysw.prg
+Called from (b)ERRORSYS(24) in source\function\errsysw.prg
+Called from __ERRRT_SBASE(0)
+Called from UISTUDIOMAINWINDOW:ERROR(0) in ../../../tobject.prg
+Called from (b)HBOBJECT(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:MSGNOTFOUND(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:ONLOSTFOCUS(0) in ../../../tobject.prg
+Called from (b)UISTUDIOMAINWINDOW_CONNECTEVENTS(1058) in MainWindow.prg
+Called from (b)TWINDOW(573) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:NCACTIVATE(0) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:HANDLEEVENT(0)
+Called from _FWH(4200) in source\classes\window.prg
+Called from DIALOGBOXINDIRECT(0)
+Called from TDIALOG:ACTIVATE(338) in source\classes\dialog.prg
+Called from ERRORDIALOG(478) in source\function\errsysw.prg
+Called from (b)ERRORSYS(24) in source\function\errsysw.prg
+Called from __ERRRT_SBASE(0)
+Called from UISTUDIOMAINWINDOW:ERROR(0) in ../../../tobject.prg
+Called from (b)HBOBJECT(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:MSGNOTFOUND(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:ONLOSTFOCUS(0) in ../../../tobject.prg
+Called from (b)UISTUDIOMAINWINDOW_CONNECTEVENTS(1058) in MainWindow.prg
+Called from UISTUDIOMAINWINDOW:LOSTFOCUS(3834) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:HANDLEEVENT(0)
+Called from _FWH(4200) in source\classes\window.prg
+Called from DIALOGBOXINDIRECT(0)
+Called from TDIALOG:ACTIVATE(338) in source\classes\dialog.prg
+Called from ERRORDIALOG(478) in source\function\errsysw.prg
+Called from (b)ERRORSYS(24) in source\function\errsysw.prg
+Called from __ERRRT_SBASE(0)
+Called from UISTUDIOMAINWINDOW:ERROR(0) in ../../../tobject.prg
+Called from (b)HBOBJECT(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:MSGNOTFOUND(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:NCONFIGTIMERID(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:ONACTIVATE(1159) in MainWindow.prg
+Called from (b)UISTUDIOMAINWINDOW_CONNECTEVENTS(1067) in MainWindow.prg
+Called from UISTUDIOMAINWINDOW:GOTFOCUS(333) in source\classes\mdiframe.prg
+Called from UISTUDIOMAINWINDOW:HANDLEEVENT(0)
+Called from _FWH(4200) in source\classes\window.prg
+Called from SHOWWINDOW(0)
+Called from UISTUDIOMAINWINDOW:ACTIVATE(1198) in source\classes\window.prg
+Called from MAIN(190) in uistudio.prg
+------------------------------------------------------------------------
+Application Internal Error - C:\PRG\XDCODE\PRJ\UISTUDIO\Src\UIStudio.exe
+Terminated at: 2026-12-16 01:18:40
+Unrecoverable error 9003: Too many recursive error handler calls
+Called from TYPE(0)
+Called from TSAY:NEW(87) in source\classes\say.prg
+Called from ERRORDIALOG(417) in source\function\errsysw.prg
+Called from (b)ERRORSYS(24) in source\function\errsysw.prg
+Called from __ERRRT_SBASE(0)
+Called from UISTUDIOMAINWINDOW:ERROR(0) in ../../../tobject.prg
+Called from (b)HBOBJECT(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:MSGNOTFOUND(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:ONLOSTFOCUS(0) in ../../../tobject.prg
+Called from (b)UISTUDIOMAINWINDOW_CONNECTEVENTS(1114) in MainWindow.prg
+Called from (b)TWINDOW(573) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:NCACTIVATE(0) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:HANDLEEVENT(0)
+Called from _FWH(4200) in source\classes\window.prg
+Called from DIALOGBOXINDIRECT(0)
+Called from TDIALOG:ACTIVATE(338) in source\classes\dialog.prg
+Called from ERRORDIALOG(478) in source\function\errsysw.prg
+Called from (b)ERRORSYS(24) in source\function\errsysw.prg
+Called from __ERRRT_SBASE(0)
+Called from UISTUDIOMAINWINDOW:ERROR(0) in ../../../tobject.prg
+Called from (b)HBOBJECT(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:MSGNOTFOUND(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:ONLOSTFOCUS(0) in ../../../tobject.prg
+Called from (b)UISTUDIOMAINWINDOW_CONNECTEVENTS(1114) in MainWindow.prg
+Called from (b)TWINDOW(573) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:NCACTIVATE(0) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:HANDLEEVENT(0)
+Called from _FWH(4200) in source\classes\window.prg
+Called from DIALOGBOXINDIRECT(0)
+Called from TDIALOG:ACTIVATE(338) in source\classes\dialog.prg
+Called from ERRORDIALOG(478) in source\function\errsysw.prg
+Called from (b)ERRORSYS(24) in source\function\errsysw.prg
+Called from __ERRRT_SBASE(0)
+Called from UISTUDIOMAINWINDOW:ERROR(0) in ../../../tobject.prg
+Called from (b)HBOBJECT(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:MSGNOTFOUND(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:ONLOSTFOCUS(0) in ../../../tobject.prg
+Called from (b)UISTUDIOMAINWINDOW_CONNECTEVENTS(1114) in MainWindow.prg
+Called from (b)TWINDOW(573) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:NCACTIVATE(0) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:HANDLEEVENT(0)
+Called from _FWH(4200) in source\classes\window.prg
+Called from DIALOGBOXINDIRECT(0)
+Called from TDIALOG:ACTIVATE(338) in source\classes\dialog.prg
+Called from ERRORDIALOG(478) in source\function\errsysw.prg
+Called from (b)ERRORSYS(24) in source\function\errsysw.prg
+Called from __ERRRT_SBASE(0)
+Called from UISTUDIOMAINWINDOW:ERROR(0) in ../../../tobject.prg
+Called from (b)HBOBJECT(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:MSGNOTFOUND(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:ONLOSTFOCUS(0) in ../../../tobject.prg
+Called from (b)UISTUDIOMAINWINDOW_CONNECTEVENTS(1114) in MainWindow.prg
+Called from (b)TWINDOW(573) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:NCACTIVATE(0) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:HANDLEEVENT(0)
+Called from _FWH(4200) in source\classes\window.prg
+Called from DIALOGBOXINDIRECT(0)
+Called from TDIALOG:ACTIVATE(338) in source\classes\dialog.prg
+Called from ERRORDIALOG(478) in source\function\errsysw.prg
+Called from (b)ERRORSYS(24) in source\function\errsysw.prg
+Called from __ERRRT_SBASE(0)
+Called from UISTUDIOMAINWINDOW:ERROR(0) in ../../../tobject.prg
+Called from (b)HBOBJECT(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:MSGNOTFOUND(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:ONLOSTFOCUS(0) in ../../../tobject.prg
+Called from (b)UISTUDIOMAINWINDOW_CONNECTEVENTS(1114) in MainWindow.prg
+Called from (b)TWINDOW(573) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:NCACTIVATE(0) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:HANDLEEVENT(0)
+Called from _FWH(4200) in source\classes\window.prg
+Called from DIALOGBOXINDIRECT(0)
+Called from TDIALOG:ACTIVATE(338) in source\classes\dialog.prg
+Called from ERRORDIALOG(478) in source\function\errsysw.prg
+Called from (b)ERRORSYS(24) in source\function\errsysw.prg
+Called from __ERRRT_SBASE(0)
+Called from UISTUDIOMAINWINDOW:ERROR(0) in ../../../tobject.prg
+Called from (b)HBOBJECT(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:MSGNOTFOUND(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:ONLOSTFOCUS(0) in ../../../tobject.prg
+Called from (b)UISTUDIOMAINWINDOW_CONNECTEVENTS(1114) in MainWindow.prg
+Called from (b)TWINDOW(573) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:NCACTIVATE(0) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:HANDLEEVENT(0)
+Called from _FWH(4200) in source\classes\window.prg
+Called from DIALOGBOXINDIRECT(0)
+Called from TDIALOG:ACTIVATE(338) in source\classes\dialog.prg
+Called from ERRORDIALOG(478) in source\function\errsysw.prg
+Called from (b)ERRORSYS(24) in source\function\errsysw.prg
+Called from __ERRRT_SBASE(0)
+Called from UISTUDIOMAINWINDOW:ERROR(0) in ../../../tobject.prg
+Called from (b)HBOBJECT(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:MSGNOTFOUND(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:ONLOSTFOCUS(0) in ../../../tobject.prg
+Called from (b)UISTUDIOMAINWINDOW_CONNECTEVENTS(1114) in MainWindow.prg
+Called from (b)TWINDOW(573) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:NCACTIVATE(0) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:HANDLEEVENT(0)
+Called from _FWH(4200) in source\classes\window.prg
+Called from DIALOGBOXINDIRECT(0)
+Called from TDIALOG:ACTIVATE(338) in source\classes\dialog.prg
+Called from ERRORDIALOG(478) in source\function\errsysw.prg
+Called from (b)ERRORSYS(24) in source\function\errsysw.prg
+Called from __ERRRT_SBASE(0)
+Called from UISTUDIOMAINWINDOW:ERROR(0) in ../../../tobject.prg
+Called from (b)HBOBJECT(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:MSGNOTFOUND(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:ONLOSTFOCUS(0) in ../../../tobject.prg
+Called from (b)UISTUDIOMAINWINDOW_CONNECTEVENTS(1114) in MainWindow.prg
+Called from UISTUDIOMAINWINDOW:LOSTFOCUS(3834) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:HANDLEEVENT(0)
+Called from _FWH(4200) in source\classes\window.prg
+Called from SHOWWINDOW(0)
+Called from UISTUDIOMAINWINDOW:ACTIVATE(1198) in source\classes\window.prg
+Called from MAIN(190) in uistudio.prg
+------------------------------------------------------------------------
+Application Internal Error - C:\PRG\XDCODE\PRJ\UISTUDIO\Src\UIStudio.exe
+Terminated at: 2026-12-16 01:20:43
+Unrecoverable error 9003: Too many recursive error handler calls
+Called from TYPE(0)
+Called from TSAY:NEW(87) in source\classes\say.prg
+Called from ERRORDIALOG(417) in source\function\errsysw.prg
+Called from (b)ERRORSYS(24) in source\function\errsysw.prg
+Called from __ERRRT_SBASE(0)
+Called from UISTUDIOMAINWINDOW:ERROR(0) in ../../../tobject.prg
+Called from (b)HBOBJECT(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:MSGNOTFOUND(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:ONLOSTFOCUS(0) in ../../../tobject.prg
+Called from (b)UISTUDIOMAINWINDOW_CONNECTEVENTS(1114) in MainWindow.prg
+Called from (b)TWINDOW(573) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:NCACTIVATE(0) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:HANDLEEVENT(0)
+Called from _FWH(4200) in source\classes\window.prg
+Called from DIALOGBOXINDIRECT(0)
+Called from TDIALOG:ACTIVATE(338) in source\classes\dialog.prg
+Called from ERRORDIALOG(478) in source\function\errsysw.prg
+Called from (b)ERRORSYS(24) in source\function\errsysw.prg
+Called from __ERRRT_SBASE(0)
+Called from UISTUDIOMAINWINDOW:ERROR(0) in ../../../tobject.prg
+Called from (b)HBOBJECT(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:MSGNOTFOUND(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:ONLOSTFOCUS(0) in ../../../tobject.prg
+Called from (b)UISTUDIOMAINWINDOW_CONNECTEVENTS(1114) in MainWindow.prg
+Called from (b)TWINDOW(573) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:NCACTIVATE(0) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:HANDLEEVENT(0)
+Called from _FWH(4200) in source\classes\window.prg
+Called from DIALOGBOXINDIRECT(0)
+Called from TDIALOG:ACTIVATE(338) in source\classes\dialog.prg
+Called from ERRORDIALOG(478) in source\function\errsysw.prg
+Called from (b)ERRORSYS(24) in source\function\errsysw.prg
+Called from __ERRRT_SBASE(0)
+Called from UISTUDIOMAINWINDOW:ERROR(0) in ../../../tobject.prg
+Called from (b)HBOBJECT(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:MSGNOTFOUND(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:ONLOSTFOCUS(0) in ../../../tobject.prg
+Called from (b)UISTUDIOMAINWINDOW_CONNECTEVENTS(1114) in MainWindow.prg
+Called from (b)TWINDOW(573) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:NCACTIVATE(0) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:HANDLEEVENT(0)
+Called from _FWH(4200) in source\classes\window.prg
+Called from DIALOGBOXINDIRECT(0)
+Called from TDIALOG:ACTIVATE(338) in source\classes\dialog.prg
+Called from ERRORDIALOG(478) in source\function\errsysw.prg
+Called from (b)ERRORSYS(24) in source\function\errsysw.prg
+Called from __ERRRT_SBASE(0)
+Called from UISTUDIOMAINWINDOW:ERROR(0) in ../../../tobject.prg
+Called from (b)HBOBJECT(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:MSGNOTFOUND(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:ONLOSTFOCUS(0) in ../../../tobject.prg
+Called from (b)UISTUDIOMAINWINDOW_CONNECTEVENTS(1114) in MainWindow.prg
+Called from (b)TWINDOW(573) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:NCACTIVATE(0) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:HANDLEEVENT(0)
+Called from _FWH(4200) in source\classes\window.prg
+Called from DIALOGBOXINDIRECT(0)
+Called from TDIALOG:ACTIVATE(338) in source\classes\dialog.prg
+Called from ERRORDIALOG(478) in source\function\errsysw.prg
+Called from (b)ERRORSYS(24) in source\function\errsysw.prg
+Called from __ERRRT_SBASE(0)
+Called from UISTUDIOMAINWINDOW:ERROR(0) in ../../../tobject.prg
+Called from (b)HBOBJECT(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:MSGNOTFOUND(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:ONLOSTFOCUS(0) in ../../../tobject.prg
+Called from (b)UISTUDIOMAINWINDOW_CONNECTEVENTS(1114) in MainWindow.prg
+Called from (b)TWINDOW(573) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:NCACTIVATE(0) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:HANDLEEVENT(0)
+Called from _FWH(4200) in source\classes\window.prg
+Called from DIALOGBOXINDIRECT(0)
+Called from TDIALOG:ACTIVATE(338) in source\classes\dialog.prg
+Called from ERRORDIALOG(478) in source\function\errsysw.prg
+Called from (b)ERRORSYS(24) in source\function\errsysw.prg
+Called from __ERRRT_SBASE(0)
+Called from UISTUDIOMAINWINDOW:ERROR(0) in ../../../tobject.prg
+Called from (b)HBOBJECT(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:MSGNOTFOUND(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:ONLOSTFOCUS(0) in ../../../tobject.prg
+Called from (b)UISTUDIOMAINWINDOW_CONNECTEVENTS(1114) in MainWindow.prg
+Called from (b)TWINDOW(573) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:NCACTIVATE(0) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:HANDLEEVENT(0)
+Called from _FWH(4200) in source\classes\window.prg
+Called from DIALOGBOXINDIRECT(0)
+Called from TDIALOG:ACTIVATE(338) in source\classes\dialog.prg
+Called from ERRORDIALOG(478) in source\function\errsysw.prg
+Called from (b)ERRORSYS(24) in source\function\errsysw.prg
+Called from __ERRRT_SBASE(0)
+Called from UISTUDIOMAINWINDOW:ERROR(0) in ../../../tobject.prg
+Called from (b)HBOBJECT(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:MSGNOTFOUND(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:ONLOSTFOCUS(0) in ../../../tobject.prg
+Called from (b)UISTUDIOMAINWINDOW_CONNECTEVENTS(1114) in MainWindow.prg
+Called from (b)TWINDOW(573) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:NCACTIVATE(0) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:HANDLEEVENT(0)
+Called from _FWH(4200) in source\classes\window.prg
+Called from DIALOGBOXINDIRECT(0)
+Called from TDIALOG:ACTIVATE(338) in source\classes\dialog.prg
+Called from ERRORDIALOG(478) in source\function\errsysw.prg
+Called from (b)ERRORSYS(24) in source\function\errsysw.prg
+Called from __ERRRT_SBASE(0)
+Called from UISTUDIOMAINWINDOW:ERROR(0) in ../../../tobject.prg
+Called from (b)HBOBJECT(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:MSGNOTFOUND(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:ONLOSTFOCUS(0) in ../../../tobject.prg
+Called from (b)UISTUDIOMAINWINDOW_CONNECTEVENTS(1114) in MainWindow.prg
+Called from (b)TWINDOW(573) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:NCACTIVATE(0) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:HANDLEEVENT(0)
+Called from _FWH(4200) in source\classes\window.prg
+Called from SHOWWINDOW(0)
+Called from UISTUDIOMAINWINDOW:ACTIVATE(1198) in source\classes\window.prg
+Called from MAIN(190) in uistudio.prg
+------------------------------------------------------------------------
+Application Internal Error - C:\PRG\XDCODE\PRJ\UISTUDIO\Src\UIStudio.exe
+Terminated at: 2026-12-16 01:21:42
+Unrecoverable error 9003: Too many recursive error handler calls
+Called from TYPE(0)
+Called from TSAY:NEW(87) in source\classes\say.prg
+Called from ERRORDIALOG(417) in source\function\errsysw.prg
+Called from (b)ERRORSYS(24) in source\function\errsysw.prg
+Called from __ERRRT_SBASE(0)
+Called from UISTUDIOMAINWINDOW:ERROR(0) in ../../../tobject.prg
+Called from (b)HBOBJECT(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:MSGNOTFOUND(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:ONLOSTFOCUS(0) in ../../../tobject.prg
+Called from (b)UISTUDIOMAINWINDOW_CONNECTEVENTS(1115) in MainWindow.prg
+Called from (b)TWINDOW(573) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:NCACTIVATE(0) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:HANDLEEVENT(0)
+Called from _FWH(4200) in source\classes\window.prg
+Called from DIALOGBOXINDIRECT(0)
+Called from TDIALOG:ACTIVATE(338) in source\classes\dialog.prg
+Called from ERRORDIALOG(478) in source\function\errsysw.prg
+Called from (b)ERRORSYS(24) in source\function\errsysw.prg
+Called from __ERRRT_SBASE(0)
+Called from UISTUDIOMAINWINDOW:ERROR(0) in ../../../tobject.prg
+Called from (b)HBOBJECT(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:MSGNOTFOUND(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:ONLOSTFOCUS(0) in ../../../tobject.prg
+Called from (b)UISTUDIOMAINWINDOW_CONNECTEVENTS(1115) in MainWindow.prg
+Called from (b)TWINDOW(573) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:NCACTIVATE(0) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:HANDLEEVENT(0)
+Called from _FWH(4200) in source\classes\window.prg
+Called from DIALOGBOXINDIRECT(0)
+Called from TDIALOG:ACTIVATE(338) in source\classes\dialog.prg
+Called from ERRORDIALOG(478) in source\function\errsysw.prg
+Called from (b)ERRORSYS(24) in source\function\errsysw.prg
+Called from __ERRRT_SBASE(0)
+Called from UISTUDIOMAINWINDOW:ERROR(0) in ../../../tobject.prg
+Called from (b)HBOBJECT(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:MSGNOTFOUND(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:ONLOSTFOCUS(0) in ../../../tobject.prg
+Called from (b)UISTUDIOMAINWINDOW_CONNECTEVENTS(1115) in MainWindow.prg
+Called from (b)TWINDOW(573) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:NCACTIVATE(0) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:HANDLEEVENT(0)
+Called from _FWH(4200) in source\classes\window.prg
+Called from DIALOGBOXINDIRECT(0)
+Called from TDIALOG:ACTIVATE(338) in source\classes\dialog.prg
+Called from ERRORDIALOG(478) in source\function\errsysw.prg
+Called from (b)ERRORSYS(24) in source\function\errsysw.prg
+Called from __ERRRT_SBASE(0)
+Called from UISTUDIOMAINWINDOW:ERROR(0) in ../../../tobject.prg
+Called from (b)HBOBJECT(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:MSGNOTFOUND(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:ONLOSTFOCUS(0) in ../../../tobject.prg
+Called from (b)UISTUDIOMAINWINDOW_CONNECTEVENTS(1115) in MainWindow.prg
+Called from (b)TWINDOW(573) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:NCACTIVATE(0) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:HANDLEEVENT(0)
+Called from _FWH(4200) in source\classes\window.prg
+Called from DIALOGBOXINDIRECT(0)
+Called from TDIALOG:ACTIVATE(338) in source\classes\dialog.prg
+Called from ERRORDIALOG(478) in source\function\errsysw.prg
+Called from (b)ERRORSYS(24) in source\function\errsysw.prg
+Called from __ERRRT_SBASE(0)
+Called from UISTUDIOMAINWINDOW:ERROR(0) in ../../../tobject.prg
+Called from (b)HBOBJECT(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:MSGNOTFOUND(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:ONLOSTFOCUS(0) in ../../../tobject.prg
+Called from (b)UISTUDIOMAINWINDOW_CONNECTEVENTS(1115) in MainWindow.prg
+Called from (b)TWINDOW(573) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:NCACTIVATE(0) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:HANDLEEVENT(0)
+Called from _FWH(4200) in source\classes\window.prg
+Called from DIALOGBOXINDIRECT(0)
+Called from TDIALOG:ACTIVATE(338) in source\classes\dialog.prg
+Called from ERRORDIALOG(478) in source\function\errsysw.prg
+Called from (b)ERRORSYS(24) in source\function\errsysw.prg
+Called from __ERRRT_SBASE(0)
+Called from UISTUDIOMAINWINDOW:ERROR(0) in ../../../tobject.prg
+Called from (b)HBOBJECT(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:MSGNOTFOUND(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:ONLOSTFOCUS(0) in ../../../tobject.prg
+Called from (b)UISTUDIOMAINWINDOW_CONNECTEVENTS(1115) in MainWindow.prg
+Called from (b)TWINDOW(573) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:NCACTIVATE(0) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:HANDLEEVENT(0)
+Called from _FWH(4200) in source\classes\window.prg
+Called from DIALOGBOXINDIRECT(0)
+Called from TDIALOG:ACTIVATE(338) in source\classes\dialog.prg
+Called from ERRORDIALOG(478) in source\function\errsysw.prg
+Called from (b)ERRORSYS(24) in source\function\errsysw.prg
+Called from __ERRRT_SBASE(0)
+Called from UISTUDIOMAINWINDOW:ERROR(0) in ../../../tobject.prg
+Called from (b)HBOBJECT(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:MSGNOTFOUND(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:ONLOSTFOCUS(0) in ../../../tobject.prg
+Called from (b)UISTUDIOMAINWINDOW_CONNECTEVENTS(1115) in MainWindow.prg
+Called from (b)TWINDOW(573) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:NCACTIVATE(0) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:HANDLEEVENT(0)
+Called from _FWH(4200) in source\classes\window.prg
+Called from DIALOGBOXINDIRECT(0)
+Called from TDIALOG:ACTIVATE(338) in source\classes\dialog.prg
+Called from ERRORDIALOG(478) in source\function\errsysw.prg
+Called from (b)ERRORSYS(24) in source\function\errsysw.prg
+Called from __ERRRT_SBASE(0)
+Called from UISTUDIOMAINWINDOW:ERROR(0) in ../../../tobject.prg
+Called from (b)HBOBJECT(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:MSGNOTFOUND(0) in ../../../tobject.prg
+Called from UISTUDIOMAINWINDOW:ONLOSTFOCUS(0) in ../../../tobject.prg
+Called from (b)UISTUDIOMAINWINDOW_CONNECTEVENTS(1115) in MainWindow.prg
+Called from (b)TWINDOW(573) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:NCACTIVATE(0) in source\classes\window.prg
+Called from UISTUDIOMAINWINDOW:HANDLEEVENT(0)
+Called from _FWH(4200) in source\classes\window.prg
+Called from SHOWWINDOW(0)
+Called from UISTUDIOMAINWINDOW:ACTIVATE(1198) in source\classes\window.prg
+Called from MAIN(190) in uistudio.prg
+------------------------------------------------------------------------

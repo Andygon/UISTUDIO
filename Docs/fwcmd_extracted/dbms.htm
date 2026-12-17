@@ -1,0 +1,84 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<script type="text/javascript" src="helpman_topicinit.js"></script>
+
+   <title>Dbms</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="Dbms" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+</head>
+<body style="margin:0px 0px 0px 0px; background:#FFFFE1;">
+
+
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%; background:#D4D0C8;">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <p class="p_Heading1"><span class="f_Heading1">Dbms</span></p>
+
+    </td>
+    <td style="text-align:right">
+     <span style="font-size:9pt">
+     <a href="introduction.htm">Top</a>&nbsp;
+     <a href="dbcombo.htm">Previous</a>&nbsp;
+     <a href="dbms_dictionary.htm">Next</a>
+     </span>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p><span class="f_Heading1">&nbsp;</span></p>
+<p><span style="font-weight: bold;">Defining a new dbms</span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">DEFINE DBMS</span> <span style="font-weight: bold;">&lt;oDbms&gt;</span> ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ FILE <span style="font-weight: bold;">&lt;cFile&gt;</span> ]</p>
+<p>&nbsp;</p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">END DBMS</span></p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold;">Adding a new field</span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">DEFINE FIELD </span><span style="font-weight: bold;">&lt;cField&gt;</span> ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ AS STRING | AS NUMBER | AS LOGIC | AS DATE | AS MEMO ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ LEN <span style="font-weight: bold;">&lt;nLen&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ DEC <span style="font-weight: bold;">&lt;nDec&gt;</span> ]</p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p><span style="font-weight: bold;">Adding a new index</span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">DEFINE INDEX </span><span style="font-weight: bold;">&lt;cName&gt;</span> <span style="color: #0000ff;">ON </span><span style="font-weight: bold;">&lt;key&gt;</span> ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ TO <span style="font-weight: bold;">&lt;cFile&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ FOR | FILTER <span style="font-weight: bold;">&lt;for&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ UNIQUE ]</p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p><span style="font-weight: bold;">Redefining a dbms</span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">REDEFINE DBMS </span><span style="font-weight: bold;">&lt;oDbms&gt;</span> <span style="color: #0000ff;">FROM FILE </span><span style="font-weight: bold;">&lt;cFile&gt;</span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oDbms&gt; &nbsp; &nbsp; &nbsp; &nbsp;</span>A reference to the dbms object.</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cFile&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The dbms filename.</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cField&gt; &nbsp; &nbsp; &nbsp; &nbsp;</span>The name of the field.</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;aIndex&gt; &nbsp; &nbsp; &nbsp; &nbsp;</span>An array of index objects.</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nLen&gt; &nbsp; &nbsp; &nbsp; &nbsp;</span>The field length.</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nDec&gt; &nbsp; &nbsp; &nbsp; &nbsp;</span>The number of decimals of the field.</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cName&gt; &nbsp; &nbsp; &nbsp; &nbsp;</span>The name of the index.</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;key&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The index key expression.</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;for&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The index FOR expression.</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold; color: #000080;">CLAUSES</span></p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">AS STRING &nbsp; &nbsp; &nbsp; &nbsp;</span>To create a character field.</p>
+<p><span style="font-weight: bold; color: #800000;">AS NUMBER &nbsp; &nbsp; &nbsp; &nbsp;</span>To create a numeric field.</p>
+<p><span style="font-weight: bold; color: #800000;">AS LOGIC &nbsp; &nbsp; &nbsp; &nbsp;</span>To create a logical field.</p>
+<p><span style="font-weight: bold; color: #800000;">AS DATE &nbsp; &nbsp; &nbsp; &nbsp;</span>To create a date field.</p>
+<p><span style="font-weight: bold; color: #800000;">AS MEMO &nbsp; &nbsp; &nbsp; &nbsp;</span>To create a memo field.</p>
+<p><span style="font-weight: bold; color: #800000;">UNIQUE &nbsp; &nbsp; &nbsp; &nbsp;</span>To create a UNIQUE index.</p>
+<p>&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

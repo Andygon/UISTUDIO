@@ -1,0 +1,110 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<script type="text/javascript" src="helpman_topicinit.js"></script>
+
+   <title>Bitmaps</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="Bitmaps" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+</head>
+<body style="margin:0px 0px 0px 0px; background:#FFFFE1;">
+
+
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%; background:#D4D0C8;">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <p class="p_Heading1"><span class="f_Heading1">Bitmaps</span></p>
+
+    </td>
+    <td style="text-align:right">
+     <span style="font-size:9pt">
+     <a href="introduction.htm">Top</a>&nbsp;
+     <a href="bar.htm">Previous</a>&nbsp;
+     <a href="browse.htm">Next</a>
+     </span>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p><span class="f_Heading1">&nbsp;</span></p>
+<p><span style="font-weight: bold;">Creating a bitmap from source code&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p>@ &lt;nRow&gt;, &lt;nCol&gt;<span style="color: #0000ff;"> BITMAP</span> [ <span style="font-weight: bold;">&lt;oBmp&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ NAME | RESNAME | RESOURCE <span style="font-weight: bold;">&lt;cResName&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ FILE | FILENAME | DISK <span style="font-weight: bold;">&lt;cBmpFile&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ NOBORDER | NO BORDER ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ SIZE <span style="font-weight: bold;">&lt;nWidth&gt;,</span> <span style="font-weight: bold;">&lt;nHeight&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ OF | WINDOW | DIALOG <span style="font-weight: bold;">&lt;oWnd&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ ON CLICK | ON LEFT CLICK <span style="font-weight: bold;">&lt;uLClick&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ ON RIGHT CLICK <span style="font-weight: bold;">&lt;uRClick&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ SCROLL ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ ADJUST ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ CURSOR <span style="font-weight: bold;">&lt;oCursor&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ PIXEL ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ MESSAGE <span style="font-weight: bold;">&lt;cMsg&gt;</span> &nbsp; ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ UPDATE ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ WHEN <span style="font-weight: bold;">&lt;WhenFunc&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ VALID <span style="font-weight: bold;">&lt;uValid&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ DESIGN ] </p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold;">Creating a bitmap from resources&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p><span style="color: #0000ff;">DEFINE BITMAP</span> [ <span style="font-weight: bold;">&lt;oBmp&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ NAME | RESNAME | RESOURCE <span style="font-weight: bold;">&lt;cResName&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;"><span style="font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial';">[</span> FILE | FILENAME | DISK <span style="font-weight: bold;">&lt;cBmpFile&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ OF | WINDOW | DIALOG <span style="font-weight: bold;">&lt;oWnd&gt;</span> ] </p>
+<p>&nbsp;</p>
+<p><span style="color: #0000ff;">REDEFINE BITMAP</span> [ <span style="font-weight: bold;">&lt;oBmp&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ ID <span style="font-weight: bold;">&lt;nId&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ OF | WINDOW | DIALOG <span style="font-weight: bold;">&lt;oWnd&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ NAME | RESNAME | RESOURCE <span style="font-weight: bold;">&lt;cResName&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;"><span style="font-family: 'Arial Unicode MS', 'Lucida Sans Unicode', 'Arial';">[</span> FILE | FILENAME | DISK <span style="font-weight: bold;">&lt;cBmpFile&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ ON ClICK | ON LEFT CLICK <span style="font-weight: bold;">&lt;uLClick&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ ON RIGHT CLICK <span style="font-weight: bold;">&lt;uRClick&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ SCROLL ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ ADJUST ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ CURSOR <span style="font-weight: bold;">&lt;oCursor&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ MESSAGE <span style="font-weight: bold;">&lt;cMsg&gt;</span> &nbsp; ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ UPDATE ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ WHEN <span style="font-weight: bold;">&lt;WhenFunc&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ VALID <span style="font-weight: bold;">&lt;uValid&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ TRANSPAREN ]</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nRow&gt;, &lt;nCol&gt; &nbsp; &nbsp; &nbsp; &nbsp;</span>The coordinates on screen. We simulate Text coordinates. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oBmp&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A reference to the Bitmap Object. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cResName&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The name of the bitmap resource bitmap when loading a bitmap from a .RC, .RES or a .DLL file . &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cBmpFile&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The name of the BMP file when loading a bitmap directly from a BMP file. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nWidth&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The desired width of the bitmap. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nHeight&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The desired height of the bitmap. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oWnd&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The container window of the Bitmap control. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uLClick&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The action(s) to be performed when left clicking over the&nbsp; Bitmap. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uRClick&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The action(s) to be performed when right clicking over the Bitmap &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oCursor&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A reference to the Cursor Object to display over this control. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cMsg&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The associated message of this control. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nId&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The numeric resource identifier of the Control. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;WhenFunc&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An expression indicating when this control will be active or not  &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uValid&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An expression to evaluate when this control looses its focus &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold; color: #000080;">CLAUSES</span></p>
+<p><span style="font-weight: bold; color: #000080;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #800000;">NO BORDER NOBORDER &nbsp; &nbsp; &nbsp; &nbsp;</span>It does not place a border around the control &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">UPDATE &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>This control may be updated from TDialog:Update() METHOD &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">PIXEL  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>To use pixel coordinates instead of Text coordinates &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">SCROLL &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Enable the use of scrollbars to scroll the bitmap into its visible area. This let the user review bitmaps larger than the control. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">ADJUST  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Automatically adjusts the bitmap(s) to the size of the&nbsp; control. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">TRANSPAREN &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The bitmap pixel located at 0, 0 is used as the color for a mask to turn its background transparent. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">DESIGN &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Allows the user to move and resize with the mouse &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #000080;">&nbsp;</span></p>
+<p><span style="font-weight: bold;">See also: </span><span style="font-weight: bold;"><a href="image.htm">TImage</a></span></p>
+
+</td></tr></table>
+
+</body>
+</html>

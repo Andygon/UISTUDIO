@@ -1,0 +1,140 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<script type="text/javascript" src="helpman_topicinit.js"></script>
+
+   <title>Menus</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="Menus" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+</head>
+<body style="margin:0px 0px 0px 0px; background:#FFFFE1;">
+
+
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%; background:#D4D0C8;">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <p class="p_Heading1"><span class="f_Heading1">Menus</span></p>
+
+    </td>
+    <td style="text-align:right">
+     <span style="font-size:9pt">
+     <a href="introduction.htm">Top</a>&nbsp;
+     <a href="mdi.htm">Previous</a>&nbsp;
+     <a href="metafile_controls.htm">Next</a>
+     </span>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p><span class="f_Heading1">&nbsp;</span></p>
+<p><span style="font-weight: bold;">Creating a pulldown menu from source code </span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">MENU</span> [ <span style="font-weight: bold;">&lt;objMenu&gt;</span> ] [POPUP]</p>
+<p>&nbsp;</p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">MENUITEM</span> [ <span style="font-weight: bold;">&lt;oMenuItem&gt;</span> PROMPT ] <span style="font-weight: bold;">&lt;cPrompt&gt;</span> ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ MESSAGE <span style="font-weight: bold;">&lt;cMsg&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 94px;">[ CHECK | CHECKED | MARK ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ENABLED | DISABLED ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ FILE | FILENAME | DISK <span style="font-weight: bold;">&lt;cBmpFile&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 94px;">[ RESOURCE | RESNAME | NAME <span style="font-weight: bold;">&lt;ResName&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 94px;">[ ACTION <span style="font-weight: bold;">&lt;uAction&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ BLOCK <span style="font-weight: bold;">&lt;bAction&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ OF | MENU | SYSMENU <span style="font-weight: bold;">&lt;oMenu&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 94px;">[ ACCELERATOR <span style="font-weight: bold;">&lt;nState&gt;, &lt;nVirtKey&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ HELP ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ HELP ID | HELPID <span style="font-weight: bold;">&lt;nHelpId&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ WHEN <span style="font-weight: bold;">&lt;uWhen&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 94px;">[ BREAK ]</p>
+<p>&nbsp;</p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">SEPARATOR</span> [<span style="font-weight: bold;">&lt;oMenuItem&gt;</span>]</p>
+<p>&nbsp;</p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">MRU</span> <span style="font-weight: bold;">&lt;oMru&gt; </span>;</p>
+<p style="margin: 0px 0px 0px 94px;">[ INI | ININAME | FILENAME | NAME | DISK <span style="font-weight: bold;">&lt;cIniFile&gt;</span> ] </p>
+<p style="margin: 0px 0px 0px 94px;">[ SECTION <span style="font-weight: bold;">&lt;cSection&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ SIZE | ITEMS<span style="font-weight: bold;"> &lt;nItems&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ MESSAGE <span style="font-weight: bold;">&lt;cMsg&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ACTION <span style="font-weight: bold;">&lt;uAction&gt;</span> ]</p>
+<p>&nbsp;</p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">ENDMENU</span></p>
+<p><span style="color: #0000ff;">&nbsp;</span></p>
+<p><span style="font-weight: bold;">Creating a pulldown menu&nbsp; from resources&nbsp; </span></p>
+<p><span style="color: #0000ff;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">DEFINE MENU</span> <span style="font-weight: bold;">&lt;oMenu&gt;</span> ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ RESOURCE | NAME | RESNAME <span style="font-weight: bold;">&lt;cResName&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 94px;">[ POPUP ] ;</p>
+<p>&nbsp;</p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">REDEFINE MENUITEM</span> [ <span style="font-weight: bold;">&lt;oMenuItem&gt;</span> ;PROMPT <span style="font-weight: bold;">&lt;cPrompt&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ID<span style="font-weight: bold;"> &lt;nId&gt; </span>OF | MENU <span style="font-weight: bold;">&lt;oMenu&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ACTION <span style="font-weight: bold;">&lt;uAction&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ BLOCK&nbsp; <span style="font-weight: bold;">&lt;bAction&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ MESSAGE <span style="font-weight: bold;">&lt;cMsg&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ CHECK | CHECKED | MARK ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ENABLED | DISABLED ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ FILE | FILENAME | DISK <span style="font-weight: bold;">&lt;cBmpFile&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 94px;">[ RESOURCE | RESNAME | NAME <span style="font-weight: bold;">&lt;cResName&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ACCELERATOR <span style="font-weight: bold;">&lt;nState&gt;, &lt;nVirtKey&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ HEPL ID | HELPID <span style="font-weight: bold;">&lt;nHelpId&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 94px;">[ WHEN <span style="font-weight: bold;">&lt;uWhen&gt;</span> ]</p>
+<p style="margin: 0px 0px 0px 94px;">&nbsp;</p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">DEFINE MENU</span> &lt;o menu&gt; OF &lt;oWnd&gt;</p>
+<p style="margin: 0px 0px 0px 57px;">&nbsp;</p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">SET</span> <span style="color: #0000ff;">MENU </span>OF&nbsp; &lt;oWnd&gt; TO &lt;oMenu&gt;</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold;">Activating a Popup Menu</span> &nbsp;&nbsp;&nbsp; </p>
+<p>&nbsp;</p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">ACTIVATE </span>POPUP | MENU <span style="font-weight: bold;">&lt;oMenu&gt;</span> ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ AT <span style="font-weight: bold;">&lt;nRow&gt;, &lt;nCol&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ OF | WINDOW | DIALOG<span style="font-weight: bold;"> &lt;oWnd&gt;</span> ]</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold;">Redefining the System Menu of a Window&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></p>
+<p style="margin: 0px 0px 0px 57px;">&nbsp;</p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">REDEFINE SYSMENU</span> <span style="font-weight: bold;">&lt;oMenu&gt;</span> ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ OF | WINDOW | DIALOG <span style="font-weight: bold;">&lt;oWnd&gt;</span> ]</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -MenuItems same as above...-</p>
+<p>&nbsp;</p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">ENDSYSMENU</span></p>
+<p><span style="color: #0000ff;">&nbsp;</span></p>
+<p><span style="color: #0000ff;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oMenu&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A reference to the Menu Object. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oMenuItem&gt;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A reference to one of the menuitems of the menu. Each menuitem of a menu object is also an object. SEPARATOR clause also may specify an optional menuitem variable to store its related value. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cMsg&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The associated message of this control. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cBmpFile&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The name of a BMP file to be used as the label for a menuitem of the menu. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cResName&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The resource name of the menu. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uAction&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The action to be performed for a specific menuitem. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;bAction&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The same action as above expressed as a codeblock. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nRow&gt;, &lt;nCol&gt;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The coordinates where to place the Popup Menu. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oWnd&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The container window of the Menu. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nState&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The state of they accelerator key (see VKEY.CH) &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nVirtKey&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>ASCII value of the accelerator key. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nHelpId&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The help topic identifier of a specific menuitem. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uWhen&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An expression to be bloquified and evaluated to check if a menuitem should be enabled or disabled. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nId&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The numeric resource identifier of the menuitem. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cPrompt&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The label of the menuitem. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;bAction&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The action to be performed when the Button is pressed. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oMru&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A reference to a new MRU object created &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cIniFile&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The name of the related INI file to use with a MRU object. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cSection&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The section inside the INI file where to store the MRU items. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nItems&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The number of items to be managed by the MRU object. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uAction&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The action to perform when selecting a MRU item. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="color: #0000ff;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #000080;">CLAUSES</span></p>
+<p><span style="font-weight: bold; color: #000080;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #800000;">CHECK CHECKED MARK &nbsp; &nbsp; &nbsp; &nbsp;</span>If the menuitem has to appear initially as checked. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">ENABLED&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>If the menuitem has to appear initially as enabled. by default it is enabled. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">DISABLED&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>If the menuitem has to appear initiall as disabled. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">HELP&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>If the menuitem has to appear by the op right of the pulldown menu. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">POPUP&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>To create a popup menu instead of a pulldown menu. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p>&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

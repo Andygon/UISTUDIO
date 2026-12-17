@@ -1,0 +1,109 @@
+﻿<!DOCTYPE html>
+
+<html>
+	
+<head>
+	<title>Restore</title>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="description" content="" />
+    <meta name="generator" content="HelpNDoc Personal Edition 8.3.1.337" />
+	
+	
+	
+	<link type="text/css" rel="stylesheet" media="all" href="css/reset.css" />
+	<link type="text/css" rel="stylesheet" media="all" href="css/base.css" />
+	<link type="text/css" rel="stylesheet" media="all" href="css/hnd.css" />
+	<!--[if lte IE 8]>
+		<link type="text/css" rel="stylesheet" media="all" href="css/ielte8.css" />
+	<![endif]-->
+
+	<style type="text/css">
+		#topic_header
+		{
+			background-color: #EFEFEF;
+		}
+	</style>
+
+	
+
+	<script type="text/javascript" src="js/chmRelative.js"></script>
+	
+	
+</head>
+
+<body>
+
+
+
+	
+		<div id="topic_header">
+			<div id="topic_header_content">
+				<h1>Restore</h1>
+				
+				
+				<div id="topic_breadcrumb">
+					<a href="BackupandRestore.htm">Backup and Restore</a> &rsaquo;&rsaquo; 
+				</div>
+				
+			</div>
+			
+			<div id="topic_header_nav">
+				
+				
+				<a href="BackupandRestore.htm"><img src="img/arrow_up.png" alt="Parent"/></a>
+				
+				
+				
+				<a href="Backup.htm"><img src="img/arrow_left.png" alt="Previous"/></a>
+				
+				
+				
+				<a href="SilentAutomaticDailyBackups.htm"><img src="img/arrow_right.png" alt="Next"/></a>
+				
+				
+			</div>
+			
+			<div class="clear"></div>
+		</div>
+	
+	
+	<div id="topic_content">
+		
+<p class="rvps2"><span class="rvts11"><br/></span></p>
+<p class="rvps5"><span class="rvts15">METHOD Restore( cBackUpFile, [ aTables ], [bProgress],&nbsp;[cNewDB]&nbsp;)&nbsp;</span></p>
+<p class="rvps6"><span class="rvts11"></span><br/><span class="rvts15">cBackUpFile - </span><span class="rvts11">Backup file name.&nbsp;This parameter is necessary. This file should be a valid backup file created by METHOD Backup.&nbsp;</span><br/><span class="rvts11">If this file is a valid MySQLDump file, this method calls the method RestorefromSqlDump( cBackupFile, [bProgress] )&nbsp;</span><br/><span class="rvts11"></span><br/><span class="rvts15">aTables</span><span class="rvts11">(Optional) - One table name or an array of table names.&nbsp;Optional.</span></p>
+<p class="rvps9"><span class="rvts11"></span><br/><span class="rvts11">(a) If the second parameter is ommitted:</span><br/><span class="rvts11">(i) If the backup file is for a full database, the entire database is created if does not exist on the server and all the tables are created/overwritten in that database.</span><br/><span class="rvts11">(ii) If the backup file is for some tables only, all these tables are created/overwritten in the currently selected database on the server.</span><br/><span class="rvts11">(b) If the second parameter is supplied:</span><br/><span class="rvts11">All the tables specified, if exist in the backupfile, are created/overwritten in the currently selected database on the server.</span></p>
+<p class="rvps6"><span class="rvts11"></span><br/><span class="rvts15">bProgress</span><span class="rvts11">(Optional) - If specified, this codeblock is evaluated with each table name.</span></p>
+<p class="rvps6"><span class="rvts11"></span><br/><span class="rvts15">cNewDB</span><span class="rvts11">(Optional) - If specified for a full database backup, the backup will be restored with new database name : cNewDB. This parameter enables duplication of an existing database.</span><br/><span class="rvts11"></span><br/><span class="rvts11">Explanation:</span><br/><span class="rvts11"></span><br/><span class="rvts11">1) When cBackUpFile is Full Database Backup and 2nd and 4th parameters are omitted, full database and tables are restored to the same database from which the backup was made.</span><br/><span class="rvts11">2) When cBackUpFile is Full Database Backup and 4th parameter is specified, new database cNewDB is created and all tables are restored to cNewDB.</span><br/><span class="rvts11">3) If 2nd parameter is specified, table[s] named in the 2nd parameter are restored to the Currently logged in database, irrespective of the database from which the backup was made.</span></p>
+<p class="rvps6"><span class="rvts11">4) Restore returns </span><span class="rvts15">.T.</span><span class="rvts11"> on success and </span><span class="rvts15">.F.</span><span class="rvts11"> on failure.</span><br/><span class="rvts11"></span><br/><span class="rvts11">This enables copying some table[s] from one database to other database.</span></p>
+<p class="rvps5"><span class="rvts11"><br/></span></p>
+<p class="rvps9"><span class="rvts11">oCn:SelectDB(&nbsp;"db1"&nbsp;)</span><br/><span class="rvts11">oCn:BackUp(&nbsp;{&nbsp;"table1",&nbsp;"table2"&nbsp;},&nbsp;"temp.sql"&nbsp;)</span><br/><span class="rvts11">oCn:SelectDB(&nbsp;"db2"&nbsp;)</span><br/><span class="rvts11">oCn:Restore(&nbsp;"temp.sql",&nbsp;{&nbsp;"table1"&nbsp;}&nbsp;)</span><br/><span class="rvts11">&nbsp;</span></p>
+<p class="rvps6"><span class="rvts11">In the above example, table1 of db1 is copied as table1 in db2.</span></p>
+<p class="rvps2"><span class="rvts11"></span><br/><span class="rvts11"></span><br/><span class="rvts15">METHOD RestoreFromSqlDump( cFile, bProgress )</span></p>
+<p class="rvps5"><span class="rvts11"></span><br/><span class="rvts11">This method enables restoring from a MySqlDump file.</span></p>
+<p class="rvps2"><span class="rvts11"><br/></span></p>
+<p class="rvps2"><span class="rvts11"></span><span class="rvts6"></span></p>
+<p class="rvps4" style="clear: both;"><span class="rvts12">Created with the Personal Edition of HelpNDoc: </span><a class="rvts13" href="https://www.helpndoc.com/feature-tour/iphone-website-generation">Free iPhone documentation generator</a></p>
+
+	</div>
+	
+	
+		<div id="topic_footer">
+
+			<div id="topic_footer_content">
+				Copyright &copy; &lt;Dates&gt; by &lt;Authors&gt;. All Rights Reserved.
+			</div>
+		</div>
+	
+
+	<div id="custom_footer"></div>
+
+	
+	
+
+	
+</body>
+	
+</html>
+

@@ -1,0 +1,78 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<html>
+<head>
+   <title>Destroy</title>
+   <meta name="generator" content="Help & Manual">
+   <meta name="keywords" content="TWindow:Destroy">
+</head>
+
+
+
+<body bgcolor="#FFFFE1">
+
+
+<table width="100%" border="0" cellspacing="0" cellpadding="2" bgcolor="#C0C0C0">
+  <tr>
+    <td align="left">
+      
+<span style="font-family:Courier New; font-size:12pt; color:#000000"><b>TWindow:Destroy
+<br>
+</b></span>
+    </td>
+    <td align="right">
+     <font face="Arial" size="2">
+     <a href="twindowddeterminate.htm">Previous</a>&nbsp;
+     <a href="tacctable.htm">Top</a>&nbsp;
+     <a href="twindowdisable.htm">Next</a>
+     </font>
+    </td>
+  </tr>
+</table>
+<br>
+
+
+<span style="font-family:Courier New; font-size:10pt; color:#000000">
+<br>
+Destroy a window     
+<br>
+   
+<br>
+TWindow:Destroy(  )  --&gt; NIL
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Function:
+<br>
+</b></span><span style="font-family:Courier New; font-size:10pt; color:#000000">
+<br>
+This method handles the actual removal of a window. It should NOT be called directly. If you want to end a window's existence you should
+<br>
+call the End() method. The Destroy() method also destroys (ie releases) the following objects if they were associated with the window:
+<br>
+        ::oBrush
+<br>
+        ::oCursor
+<br>
+        ::oIcon
+<br>
+        ::oFont
+<br>
+        ::oMenu
+<br>
+        ::oSysMenu
+<br>
+        ::oVScroll
+<br>
+        ::oHScroll
+<br>
+
+<br>
+and the handling of Drag-and-Drop if it was installed. If the window was the main window off the application it will also close the main window and proceed with the code behind the activation of the window.
+<br>
+
+<br>
+</span></span></span>
+
+</body>
+</html>
+

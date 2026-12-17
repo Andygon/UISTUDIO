@@ -1,0 +1,94 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<script type="text/javascript" src="helpman_topicinit.js"></script>
+
+   <title>Buttons</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="Buttons" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+</head>
+<body style="margin:0px 0px 0px 0px; background:#FFFFE1;">
+
+
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%; background:#D4D0C8;">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <p class="p_Heading1"><span class="f_Heading1">Buttons</span></p>
+
+    </td>
+    <td style="text-align:right">
+     <span style="font-size:9pt">
+     <a href="introduction.htm">Top</a>&nbsp;
+     <a href="brushes.htm">Previous</a>&nbsp;
+     <a href="btnbmp.htm">Next</a>
+     </span>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p><span class="f_Heading1">&nbsp;</span></p>
+<p><span style="font-weight: bold;">Creating Buttons from source code&nbsp;&nbsp;&nbsp; </span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p>@ <span style="font-weight: bold;">&lt;nRow&gt;,</span> <span style="font-weight: bold;">&lt;nCol&gt;</span> <span style="color: #0000ff;">BUTTON</span> [ <span style="font-weight: bold;">&lt;oBtn&gt;</span> ][ PROMPT <span style="font-weight: bold;">&lt;cCaption&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ SIZE <span style="font-weight: bold;">&lt;nWidth&gt;,</span> <span style="font-weight: bold;">&lt;nHeight&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ ACTION <span style="font-weight: bold;">&lt;uAction&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ OF | WINDOW | DIALOG <span style="font-weight: bold;">&lt;oWnd&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ MESSAGE <span style="font-weight: bold;">&lt;cMsg&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ WHEN <span style="font-weight: bold;">&lt;WhenFunc&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ DEFAULT ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ HELP | HELPID | HELP ID <span style="font-weight: bold;">&lt;nHelpId&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ FONT <span style="font-weight: bold;">&lt;oFont&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ PIXEL ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ DESIGN ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ UPDATE ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ VALID <span style="font-weight: bold;">&lt;uValid&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ CANCEL ] </p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold;">Using Buttons from resources&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p><span style="color: #0000ff;">REDEFINE BUTTON</span> [<span style="font-weight: bold;">&lt;oBtn&gt;</span>] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ ID <span style="font-weight: bold;">&lt;nId&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ OF | WINDOW | DIALOG <span style="font-weight: bold;">&lt;oDlg&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ ACTION&nbsp; <span style="font-weight: bold;">&lt;uAction&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ HELP | HELPID | HELP ID <span style="font-weight: bold;">&lt;nHelpId&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ MESSAGE <span style="font-weight: bold;">&lt;cMsg&gt;</span> ]; </p>
+<p style="margin: 0px 0px 0px 39px;">[ UPDATE ];</p>
+<p style="margin: 0px 0px 0px 39px;">[ WHEN <span style="font-weight: bold;">&lt;WhenFunc&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ VALID <span style="font-weight: bold;">&lt;uValid&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 39px;">[ PROMPT <span style="font-weight: bold;">&lt;cCaption&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 39px;">[ CANCEL ] </p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nRow&gt;, &lt;nCol&gt; &nbsp; &nbsp; &nbsp; &nbsp;</span>The coordinates of the Button. They mimic text mode coordinates. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oBtn&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A reference to the Button Object. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cCaption&gt;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The label of the Button. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nHelpId&gt;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The help topic identifier of the Button. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oWnd&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The container window of the Button. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uAction&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;</span>The action to be performed when the Button is pressed. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oFont&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A reference to the Font Object to use with the Button. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nWidth&gt;&nbsp; &lt;nHeigth&gt;&nbsp;&nbsp; </span>The dimensions of the Button. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cMsg&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The associated message of this control &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;WhenFunc&gt;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;</span>It is an expression to evaluate indicating if the control is or not enable. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nId&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The numeric resource identifier of the Control. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uValid&gt;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An expression to validate when the control is going to lose the focus. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold; color: #000080;">CLAUSES</span></p>
+<p><span style="color: #000080;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #800000;">DEFAULT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>For default PushButtons: Automatically executes when&nbsp; the user press Enter, even from other controls. Use this clause only when building the Button from source code. When using resources, this clause must&nbsp; be specifies from the resource editor. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">DESIGN&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Allows the user to move and resize with the mouse &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">PIXEL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>To use pixel coordinates instead of Text coordinates. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">UPDATE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>This control may be updated from TDialog:Update() METHOD &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">CANCEL &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Using this clause you may bypass any current VALID clause and cancel the entire DialogBox. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="color: #000080;">&nbsp;</span></p>
+<p>See also: <a href="btnbmp.htm">BtnBmp</a></p>
+
+</td></tr></table>
+
+</body>
+</html>

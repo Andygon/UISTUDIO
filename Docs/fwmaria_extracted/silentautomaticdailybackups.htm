@@ -1,0 +1,100 @@
+﻿<!DOCTYPE html>
+
+<html>
+	
+<head>
+	<title>Silent Automatic Daily Backups</title>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="description" content="" />
+    <meta name="generator" content="HelpNDoc Personal Edition 8.3.1.337" />
+	
+	
+	
+	<link type="text/css" rel="stylesheet" media="all" href="css/reset.css" />
+	<link type="text/css" rel="stylesheet" media="all" href="css/base.css" />
+	<link type="text/css" rel="stylesheet" media="all" href="css/hnd.css" />
+	<!--[if lte IE 8]>
+		<link type="text/css" rel="stylesheet" media="all" href="css/ielte8.css" />
+	<![endif]-->
+
+	<style type="text/css">
+		#topic_header
+		{
+			background-color: #EFEFEF;
+		}
+	</style>
+
+	
+
+	<script type="text/javascript" src="js/chmRelative.js"></script>
+	
+	
+</head>
+
+<body>
+
+
+
+	
+		<div id="topic_header">
+			<div id="topic_header_content">
+				<h1>Silent Automatic Daily Backups</h1>
+				
+				
+				<div id="topic_breadcrumb">
+					<a href="BackupandRestore.htm">Backup and Restore</a> &rsaquo;&rsaquo; 
+				</div>
+				
+			</div>
+			
+			<div id="topic_header_nav">
+				
+				
+				<a href="BackupandRestore.htm"><img src="img/arrow_up.png" alt="Parent"/></a>
+				
+				
+				
+				<a href="Restore.htm"><img src="img/arrow_left.png" alt="Previous"/></a>
+				
+				
+				
+				<a href="EncryptedBackupfiles.htm"><img src="img/arrow_right.png" alt="Next"/></a>
+				
+				
+			</div>
+			
+			<div class="clear"></div>
+		</div>
+	
+	
+	<div id="topic_content">
+		
+<p class="rvps2"><span class="rvts11">Implementing a</span><span class="rvts15"> silent automatic backup</span><span class="rvts11"> with FWH is easy, just build the exe of the code bellow &nbsp;in c:\fwh\samples folder.</span></p>
+<p class="rvps5"><span class="rvts11"></span><br/><span class="rvts14">#include&nbsp;"fivewin.ch"</span><br/><span class="rvts14"></span><br/><span class="rvts14">function&nbsp;Main()</span><br/><span class="rvts14"></span><br/><span class="rvts14">&nbsp; &nbsp;local&nbsp;oCn</span><br/><span class="rvts14"></span><br/><span class="rvts14">&nbsp; &nbsp;oCn := mysql_Connect(&nbsp;"localhost",&nbsp;"fwh",&nbsp;"gnrao",&nbsp;"secret"&nbsp;)&nbsp;// DB selected is FWH</span><br/><span class="rvts14">&nbsp; &nbsp;oCn:BackUp(&nbsp;NIL,&nbsp;"c:\mysqlbackups\"&nbsp;)</span><br/><span class="rvts14"></span><br/><span class="rvts14">return nil</span></p>
+<p class="rvps2"><span class="rvts14"></span><br/><span class="rvts11">Now use Windows TaskSheduler to run this program every night at 03:00 AM silently using SYSTEM user account.</span><br/><span class="rvts11"></span><br/><span class="rvts11">Every morning this program creates a new folder with the weekday name and creates a backup in that folder.&nbsp;</span></p>
+<p class="rvps2"><span class="rvts11">Example:</span></p>
+<p class="rvps5"><span class="rvts11"></span><br/><span class="rvts11">c:\mysqlbackups\monday\fwh.sql</span><br/><span class="rvts11">c:\mysqlbackups\tuesday\fwh.sql</span><br/><span class="rvts11">etc.</span><span class="rvts6"></span></p>
+<p class="rvps4" style="clear: both;"><span class="rvts12">Created with the Personal Edition of HelpNDoc: </span><a class="rvts13" href="https://www.helpndoc.com/help-authoring-tool">Easy to use tool to create HTML Help files and Help web sites</a></p>
+
+	</div>
+	
+	
+		<div id="topic_footer">
+
+			<div id="topic_footer_content">
+				Copyright &copy; &lt;Dates&gt; by &lt;Authors&gt;. All Rights Reserved.
+			</div>
+		</div>
+	
+
+	<div id="custom_footer"></div>
+
+	
+	
+
+	
+</body>
+	
+</html>
+

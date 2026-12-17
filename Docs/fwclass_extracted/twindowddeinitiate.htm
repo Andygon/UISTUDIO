@@ -1,0 +1,76 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<html>
+<head>
+   <title>DDEInitiate</title>
+   <meta name="generator" content="Help & Manual">
+   <meta name="keywords" content="TWindow:DDEInitiate">
+</head>
+
+
+
+<body bgcolor="#FFFFE1">
+
+
+<table width="100%" border="0" cellspacing="0" cellpadding="2" bgcolor="#C0C0C0">
+  <tr>
+    <td align="left">
+      
+<span style="font-family:Courier New; font-size:12pt; color:#000000"><b>TWindow:DDEInitiate
+<br>
+</b></span>
+    </td>
+    <td align="right">
+     <font face="Arial" size="2">
+     <a href="twindowddeexecute.htm">Previous</a>&nbsp;
+     <a href="tacctable.htm">Top</a>&nbsp;
+     <a href="twindowddeterminate.htm">Next</a>
+     </font>
+    </td>
+  </tr>
+</table>
+<br>
+
+
+<span style="font-family:Courier New; font-size:10pt; color:#000000">
+<br>
+Initiate DDE session from the window  
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax:
+<br>
+</b></span><span style="font-family:Courier New; font-size:10pt; color:#000000">   
+<br>
+TWindow:DdeInitiate( &lt;hWndClient&gt;, &lt;nAppName&gt;, &lt;nTopicName&gt; )  \\
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters:
+<br>
+</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">
+<br>
+<b>&lt;hWndClient&gt; </b>The handle of the client window for which the DDE session has to be initiated.
+<br>
+
+<br>
+<b>&lt;nAppName&gt;</b> The handle to a global atom (created by GetGlobalAtom() ) which contains the name of the DDE server.
+<br>
+
+<br>
+<b>&lt;nTopicName&gt; </b>The handle to a global atom which contains the name of the topic for with which the DDE session is to be initiated.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Purpose:
+<br>
+</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">
+<br>
+The DDEInitiate() method is called by the eventhandler of a DDE server(normally themain window of an application) when a DDE client wants to start a session. The method also receives the name of the application that want a connection and the topic the client program wants a DDE link for.
+<br>
+
+<br>
+</span></span></span>
+
+</body>
+</html>
+

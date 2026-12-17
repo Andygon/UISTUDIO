@@ -1,0 +1,80 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<script type="text/javascript" src="helpman_topicinit.js"></script>
+
+   <title>Struct</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="Struct" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+</head>
+<body style="margin:0px 0px 0px 0px; background:#FFFFE1;">
+
+
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%; background:#D4D0C8;">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <p class="p_Heading1"><span class="f_Heading1">Struct</span></p>
+
+    </td>
+    <td style="text-align:right">
+     <span style="font-size:9pt">
+     <a href="introduction.htm">Top</a>&nbsp;
+     <a href="statusbars.htm">Previous</a>&nbsp;
+     <a href="tabs.htm">Next</a>
+     </span>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p><span class="f_Heading1">&nbsp;</span></p>
+<p><span style="font-weight: bold;">C like structures (#include Struc.ch)</span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 47px;"><span style="color: #0000ff;">STRUCT</span> <span style="font-weight: bold;">&lt;oStruct&gt;</span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 47px;"><span style="color: #0000ff;">MEMBER </span><span style="font-weight: bold;">&lt;cName&gt;</span> <span style="color: #0000ff;">AS</span> <span style="font-weight: bold;">&lt;type&gt;</span></p>
+<p style="margin: 0px 0px 0px 94px;">[ LEN <span style="font-weight: bold;">&lt;nLen&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 94px;">[ INIT <span style="font-weight: bold;">&lt;uValue&gt;</span> ];</p>
+<p>&nbsp;</p>
+<p style="margin: 0px 0px 0px 47px;"><span style="color: #0000ff;">ENDSTRUCT</span></p>
+<p><span style="color: #0000ff;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oStruct&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The variable to hold this object. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;type&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The struct member type. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nLen&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The struct member length. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cName&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The struct member name. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uValue&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The struct member initial value. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="color: #0000ff;">&nbsp;</span></p>
+<p><span style="font-weight: bold;">Fivewin Structures (#include Exstruc.ch)</span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 47px;"><span style="color: #0000ff;">STRUC</span> <span style="font-weight: bold;">&lt;oStruct&gt;</span> </p>
+<p style="margin: 0px 0px 0px 47px;">&nbsp;</p>
+<p style="text-indent: -37px; margin: 0px 0px 0px 85px;"><span style="color: #0000ff;">MEMBER</span> <span style="font-weight: bold;">&lt;xData, ...&gt;</span> ;</p>
+<p style="text-indent: -27px; margin: 0px 0px 0px 75px;"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;[ AS LOGICAL, NUMERIC, NUMBER, CHARACTER, DATE, BLOCK, ARRAY, OBJECT ] ;</p>
+<p style="margin: 0px 0px 0px 47px;"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;[ DEFAULT, INIT <span style="font-weight: bold;">&lt;default&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 47px;"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;[ SIZE <span style="font-weight: bold;">&lt;nSize&gt;</span> ] </p>
+<p style="margin: 0px 0px 0px 47px;">&nbsp;</p>
+<p style="margin: 0px 0px 0px 47px;"><span style="color: #0000ff;">MEMBER</span> <span style="font-weight: bold;">&lt;oSt&gt;</span> AS STRUC </p>
+<p style="margin: 0px 0px 0px 47px;">&nbsp;</p>
+<p style="margin: 0px 0px 0px 47px;"><span style="color: #0000ff;">END STRUC</span> </p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oStruct&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The variable to hold this object. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;xData&gt;, ... &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The struct member names separated by commas (only the first 9 characters are relevant) &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;default&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Default value for the structure member/s &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nSize&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The struct member size &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oSt&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The struct member as another strucure &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold; color: #000080;">CLAUSES</span></p>
+<p><span style="font-weight: bold; color: #000080;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #800000;">AS LOGICAL, NUMERIC, NUMBER, CHARACTER, DATE, BLOCK, ARRAY, OBJECT, STRUC &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The structure member type &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #000080;">&nbsp;</span></p>
+<p><span style="font-weight: bold;">Note: </span>The two type of structures can not be used in the same PRG file since they use the same syntax.</p>
+
+</td></tr></table>
+
+</body>
+</html>

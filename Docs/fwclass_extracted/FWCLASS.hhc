@@ -1,0 +1,1571 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML//EN">
+<HTML>
+<BODY>
+<OBJECT type="text/site properties">
+	<param name="FrameName" value="content">
+</OBJECT>
+<UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Alphabetically ordered">
+</OBJECT>
+<UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="A, B">
+</OBJECT>
+<UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TAccTable">
+	<param name="Local" value="tacctable.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TActiveX">
+	<param name="Local" value="tactivex.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TAnimate">
+	<param name="Local" value="tanimate.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TApplication">
+	<param name="Local" value="tapplication.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TBar">
+	<param name="Local" value="tbar.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TBitmap">
+	<param name="Local" value="tbitmap.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TBlock">
+	<param name="Local" value="tblock.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TBrush">
+	<param name="Local" value="tbrush.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TBtnBmp">
+	<param name="Local" value="tbtnbmp.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TButton">
+	<param name="Local" value="tbutton.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TButtonBmp">
+	<param name="Local" value="tbuttonbmp.htm">
+</OBJECT>
+</UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="C">
+</OBJECT>
+<UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TCBrowse">
+	<param name="Local" value="tcbrowse.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TCColumn">
+	<param name="Local" value="tccolumn.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TCheckBox">
+	<param name="Local" value="tcheckbox.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TClipBoard">
+	<param name="Local" value="tclipboard.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TComboBox">
+	<param name="Local" value="tcombobox.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TComm">
+	<param name="Local" value="tcomm.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TComObject">
+	<param name="Local" value="tcomobject.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TComponent">
+	<param name="Local" value="tcomponent.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TControl">
+	<param name="Local" value="tcontrol.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TCtrlSocket">
+	<param name="Local" value="tctrlsocket.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TCursor">
+	<param name="Local" value="tcursor.htm">
+</OBJECT>
+</UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="D, E">
+</OBJECT>
+<UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TDatabase">
+	<param name="Local" value="tdatabase.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TDatePick">
+	<param name="Local" value="tdatepick.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TDBase">
+	<param name="Local" value="tdbase.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TDBCombo">
+	<param name="Local" value="tdbcombo.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TDbfComp">
+	<param name="Local" value="tdbfcomp.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TDbm">
+	<param name="Local" value="tdbm.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TDbms">
+	<param name="Local" value="tdbms.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TDbOdbc">
+	<param name="Local" value="tdbodbc.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TDbOdbcDirect">
+	<param name="Local" value="tdbodbcdirect.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TDDE">
+	<param name="Local" value="tdde.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TDDEClient">
+	<param name="Local" value="tddeclient.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TDDEMLClient">
+	<param name="Local" value="tddemlclient.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TDDEMLServer">
+	<param name="Local" value="tddemlserver.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TDDEServer">
+	<param name="Local" value="tddeserver.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TDialog">
+	<param name="Local" value="tdialog.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TDict">
+	<param name="Local" value="tdict.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TDlgFind">
+	<param name="Local" value="tdlgfind.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TDosPrn">
+	<param name="Local" value="tdosprn.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TEnhMetaFile">
+	<param name="Local" value="tenhmetafile.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TExStruct">
+	<param name="Local" value="texstruct.htm">
+</OBJECT>
+</UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="F">
+</OBJECT>
+<UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TFGet">
+	<param name="Local" value="tfget.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TField">
+	<param name="Local" value="tfield.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TFile">
+	<param name="Local" value="tfile.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TFileGTF">
+	<param name="Local" value="tfilegtf.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TFLine">
+	<param name="Local" value="tfline.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TFolder">
+	<param name="Local" value="tfolder.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TFont">
+	<param name="Local" value="tfont.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TForm">
+	<param name="Local" value="tform.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TFTP">
+	<param name="Local" value="tftp.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TFTPClient">
+	<param name="Local" value="tftpclient.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TFTPFile">
+	<param name="Local" value="tftpfile.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TFTPServer">
+	<param name="Local" value="tftpserver.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TFTPSession">
+	<param name="Local" value="tftpsession.htm">
+</OBJECT>
+</UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="G, H">
+</OBJECT>
+<UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TGet">
+	<param name="Local" value="tget.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TGraph">
+	<param name="Local" value="tgraph.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TGroup">
+	<param name="Local" value="tgroup.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="THeader">
+	<param name="Local" value="theader.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="THtmlPage">
+	<param name="Local" value="thtmlpage.htm">
+</OBJECT>
+</UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="I, J">
+</OBJECT>
+<UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TIcon">
+	<param name="Local" value="ticon.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TIconGet">
+	<param name="Local" value="ticonget.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TIconGroup">
+	<param name="Local" value="ticongroup.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TImage">
+	<param name="Local" value="timage.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TImageList">
+	<param name="Local" value="timagelist.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TIndex">
+	<param name="Local" value="tindex.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TIni">
+	<param name="Local" value="tini.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TInternet">
+	<param name="Local" value="tinternet.htm">
+</OBJECT>
+</UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="K, L">
+</OBJECT>
+<UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TLex">
+	<param name="Local" value="tlex.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TLibFile">
+	<param name="Local" value="tlibfile.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TLinkList">
+	<param name="Local" value="tlinklist.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TListBox">
+	<param name="Local" value="tlistbox.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TListView">
+	<param name="Local" value="tlistview.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TLocks">
+	<param name="Local" value="tlocks.htm">
+</OBJECT>
+</UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="M, N">
+</OBJECT>
+<UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TMail">
+	<param name="Local" value="tmail.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TMci">
+	<param name="Local" value="tmci.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TMdiChild">
+	<param name="Local" value="tmdichild.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TMdiClient">
+	<param name="Local" value="tmdiclient.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TMdiFrame">
+	<param name="Local" value="tmdiframe.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TMenu">
+	<param name="Local" value="tmenu.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TMenuItem">
+	<param name="Local" value="tmenuitem.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TMetaFile">
+	<param name="Local" value="tmetafile.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TMeter">
+	<param name="Local" value="tmeter.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TMnuComp">
+	<param name="Local" value="tmnucomp.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TMru">
+	<param name="Local" value="tmru.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TMsgBar">
+	<param name="Local" value="tmsgbar.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TMsgItem">
+	<param name="Local" value="tmsgitem.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TMultiGet">
+	<param name="Local" value="tmultiget.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TNewsInstance">
+	<param name="Local" value="tnewsinstance.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TNewsServer">
+	<param name="Local" value="tnewsserver.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TNg">
+	<param name="Local" value="tng.htm">
+</OBJECT>
+</UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="O, P">
+</OBJECT>
+<UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TObjFile">
+	<param name="Local" value="tobjfile.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TOdbc">
+	<param name="Local" value="todbc.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TOrdInfo">
+	<param name="Local" value="tordinfo.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TOutLook">
+	<param name="Local" value="toutlook.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TOutLook2003">
+	<param name="Local" value="toutlook2003.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TOutLook2003Group">
+	<param name="Local" value="toutlook2003group.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TPages">
+	<param name="Local" value="tpages.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TPanel">
+	<param name="Local" value="tpanel.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TParser">
+	<param name="Local" value="tparser.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TPen">
+	<param name="Local" value="tpen.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TPOP3">
+	<param name="Local" value="tpop3.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TPreview">
+	<param name="Local" value="tpreview.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TPrinter">
+	<param name="Local" value="tprinter.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TProgress">
+	<param name="Local" value="tprogress.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TProxy">
+	<param name="Local" value="tproxy.htm">
+</OBJECT>
+</UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Q, R">
+</OBJECT>
+<UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TRadio">
+	<param name="Local" value="tradio.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TRadMenu">
+	<param name="Local" value="tradmenu.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TRas">
+	<param name="Local" value="tras.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TRColumn">
+	<param name="Local" value="trcolumn.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TRdd">
+	<param name="Local" value="trdd.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TRddOdbc">
+	<param name="Local" value="trddodbc.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TReBar">
+	<param name="Local" value="trebar.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TRect">
+	<param name="Local" value="trect.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TReg32">
+	<param name="Local" value="treg32.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TReport">
+	<param name="Local" value="treport.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TRFile">
+	<param name="Local" value="trfile.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TRGroup">
+	<param name="Local" value="trgroup.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TRichEdit">
+	<param name="Local" value="trichedit.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TRLine">
+	<param name="Local" value="trline.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TRtfFile">
+	<param name="Local" value="trtffile.htm">
+</OBJECT>
+</UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="S">
+</OBJECT>
+<UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TSay">
+	<param name="Local" value="tsay.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TScrollBar">
+	<param name="Local" value="tscrollbar.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TSelector">
+	<param name="Local" value="tselector.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TSlider">
+	<param name="Local" value="tslider.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TSMTP">
+	<param name="Local" value="tsmtp.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TSocket">
+	<param name="Local" value="tsocket.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TSplitter">
+	<param name="Local" value="tsplitter.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TSqlError">
+	<param name="Local" value="tsqlerror.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TStatusBar">
+	<param name="Local" value="tstatusbar.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TString">
+	<param name="Local" value="tstring.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TStruct">
+	<param name="Local" value="tstruct.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TSymbol">
+	<param name="Local" value="tsymbol.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TSymTable">
+	<param name="Local" value="tsymtable.htm">
+</OBJECT>
+</UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="T">
+</OBJECT>
+<UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TTabControl">
+	<param name="Local" value="ttabcontrol.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TTable">
+	<param name="Local" value="ttable.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TTabs">
+	<param name="Local" value="ttabs.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TTime">
+	<param name="Local" value="ttime.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TTimePick">
+	<param name="Local" value="ttimepick.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TTimer">
+	<param name="Local" value="ttimer.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TToolBar">
+	<param name="Local" value="ttoolbar.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TTrackBar">
+	<param name="Local" value="ttrackbar.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TTrayIcon">
+	<param name="Local" value="ttrayicon.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TTreeItem">
+	<param name="Local" value="ttreeitem.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TTreeView">
+	<param name="Local" value="ttreeview.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TTVItem">
+	<param name="Local" value="ttvitem.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TTxtEdit">
+	<param name="Local" value="ttxtedit.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TTxtFile">
+	<param name="Local" value="ttxtfile.htm">
+</OBJECT>
+</UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="U,V">
+</OBJECT>
+<UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TUrlLink">
+	<param name="Local" value="turllink.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TVbControl">
+	<param name="Local" value="tvbcontrol.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TVbxArray">
+	<param name="Local" value="tvbxarray.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TVideo">
+	<param name="Local" value="tvideo.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TView">
+	<param name="Local" value="tview.htm">
+</OBJECT>
+</UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="W">
+</OBJECT>
+<UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TWBrowse">
+	<param name="Local" value="twbrowse.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TWebClient">
+	<param name="Local" value="twebclient.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TWebServer">
+	<param name="Local" value="twebserver.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TWindow">
+</OBJECT>
+<UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Datas">
+	<param name="Local" value="twindow_datas.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Methods">
+	<param name="Local" value="twindow_methods.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Methods">
+</OBJECT>
+<UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Activate">
+	<param name="Local" value="topic192.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="AddControl">
+	<param name="Local" value="twindowaddcontrol.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="BeginPaint">
+	<param name="Local" value="twindowbeginpaint.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Box">
+	<param name="Local" value="twindowbox.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Capture">
+	<param name="Local" value="twindowcapture.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Center">
+	<param name="Local" value="twindowcenter.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Circle">
+	<param name="Local" value="twindowcircle.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Command">
+	<param name="Local" value="twindowcommand.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="CoorsUpdate">
+	<param name="Local" value="twindowcoorsupdate.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Copy">
+	<param name="Local" value="twindowcopy.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Create">
+	<param name="Local" value="twindowcreate.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="cTitle">
+	<param name="Local" value="twindowctitle.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="CtlColor">
+	<param name="Local" value="twindowctlcolor.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DDEAck">
+	<param name="Local" value="twindowddeack.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DDEExecute">
+	<param name="Local" value="twindowddeexecute.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DDEInitiate">
+	<param name="Local" value="twindowddeinitiate.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DDETerminate">
+	<param name="Local" value="twindowddeterminate.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Destroy">
+	<param name="Local" value="twindowdestroy.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Disable">
+	<param name="Local" value="twindowdisable.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DrawItem">
+	<param name="Local" value="twindowdrawitem.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DropFiles">
+	<param name="Local" value="twindowdropfiles.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="New">
+	<param name="Local" value="topic191.htm">
+</OBJECT>
+</UL>
+</UL>
+</UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="X, Y, Z">
+</OBJECT>
+<UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TXBrowse">
+	<param name="Local" value="txbrowse.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TXBrwColumn">
+	<param name="Local" value="txbrwcolumn.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TYacc">
+	<param name="Local" value="tyacc.htm">
+</OBJECT>
+</UL>
+</UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="By Categhory">
+</OBJECT>
+<UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Applications development">
+</OBJECT>
+<UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TApplication">
+	<param name="Local" value="tapplication.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TDict">
+	<param name="Local" value="tdict.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TForm">
+	<param name="Local" value="tform.htm">
+</OBJECT>
+</UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Controls">
+</OBJECT>
+<UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Fivewin controls">
+</OBJECT>
+<UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Bar controls">
+</OBJECT>
+<UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TBar">
+	<param name="Local" value="tbar.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TMsgBar">
+	<param name="Local" value="tmsgbar.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TMsgItem">
+	<param name="Local" value="tmsgitem.htm">
+</OBJECT>
+</UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Bitmap controls">
+</OBJECT>
+<UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TBitmap">
+	<param name="Local" value="tbitmap.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TBtnBmp">
+	<param name="Local" value="tbtnbmp.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TButtonBmp">
+	<param name="Local" value="tbuttonbmp.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TImage">
+	<param name="Local" value="timage.htm">
+</OBJECT>
+</UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Database controls">
+</OBJECT>
+<UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TCBrowse">
+	<param name="Local" value="tcbrowse.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TCColumn">
+	<param name="Local" value="tccolumn.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TDBCombo">
+	<param name="Local" value="tdbcombo.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TIndex">
+	<param name="Local" value="tindex.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TWBrowse">
+	<param name="Local" value="twbrowse.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TXBrowse">
+	<param name="Local" value="txbrowse.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TXBrwColumn">
+	<param name="Local" value="txbrwcolumn.htm">
+</OBJECT>
+</UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Rest">
+</OBJECT>
+<UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TActiveX">
+	<param name="Local" value="tactivex.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TAnimate">
+	<param name="Local" value="tanimate.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TComponent">
+	<param name="Local" value="tcomponent.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TDatePick">
+	<param name="Local" value="tdatepick.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TEnhMetaFile">
+	<param name="Local" value="tenhmetafile.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TFGet">
+	<param name="Local" value="tfget.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TFLine">
+	<param name="Local" value="tfline.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TFolder">
+	<param name="Local" value="tfolder.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TGraph">
+	<param name="Local" value="tgraph.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="THeader">
+	<param name="Local" value="theader.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TIconGet">
+	<param name="Local" value="ticonget.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TIconGroup">
+	<param name="Local" value="ticongroup.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TImageList">
+	<param name="Local" value="timagelist.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TListView">
+	<param name="Local" value="tlistview.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TMetaFile">
+	<param name="Local" value="tmetafile.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TMeter">
+	<param name="Local" value="tmeter.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TMnuComp">
+	<param name="Local" value="tmnucomp.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TOutLook">
+	<param name="Local" value="toutlook.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TOutLook2003">
+	<param name="Local" value="toutlook2003.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TOutLook2003Group">
+	<param name="Local" value="toutlook2003group.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TPages">
+	<param name="Local" value="tpages.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TPanel">
+	<param name="Local" value="tpanel.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TProgress">
+	<param name="Local" value="tprogress.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TReBar">
+	<param name="Local" value="trebar.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TSelector">
+	<param name="Local" value="tselector.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TSlider">
+	<param name="Local" value="tslider.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TSplitter">
+	<param name="Local" value="tsplitter.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TTabControl">
+	<param name="Local" value="ttabcontrol.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TTabs">
+	<param name="Local" value="ttabs.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TTimePick">
+	<param name="Local" value="ttimepick.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TToolBar">
+	<param name="Local" value="ttoolbar.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TTrackBar">
+	<param name="Local" value="ttrackbar.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TTreeItem">
+	<param name="Local" value="ttreeitem.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TTreeView">
+	<param name="Local" value="ttreeview.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TTVItem">
+	<param name="Local" value="ttvitem.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TTxtEdit">
+	<param name="Local" value="ttxtedit.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TUrlLink">
+	<param name="Local" value="turllink.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TVbControl">
+	<param name="Local" value="tvbcontrol.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TVbxArray">
+	<param name="Local" value="tvbxarray.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TVideo">
+	<param name="Local" value="tvideo.htm">
+</OBJECT>
+</UL>
+</UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Standard controls">
+</OBJECT>
+<UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TButton">
+	<param name="Local" value="tbutton.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TCheckBox">
+	<param name="Local" value="tcheckbox.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TComboBox">
+	<param name="Local" value="tcombobox.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TControl">
+	<param name="Local" value="tcontrol.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TGet">
+	<param name="Local" value="tget.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TGroup">
+	<param name="Local" value="tgroup.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TListBox">
+	<param name="Local" value="tlistbox.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TMultiGet">
+	<param name="Local" value="tmultiget.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TRadio">
+	<param name="Local" value="tradio.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TRadMenu">
+	<param name="Local" value="tradmenu.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TSay">
+	<param name="Local" value="tsay.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TScrollBar">
+	<param name="Local" value="tscrollbar.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TStatusBar">
+	<param name="Local" value="tstatusbar.htm">
+</OBJECT>
+</UL>
+</UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Database">
+</OBJECT>
+<UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TDatabase">
+	<param name="Local" value="tdatabase.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TDBase">
+	<param name="Local" value="tdbase.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TDbfComp">
+	<param name="Local" value="tdbfcomp.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TDbm">
+	<param name="Local" value="tdbm.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TDbms">
+	<param name="Local" value="tdbms.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TDbOdbc">
+	<param name="Local" value="tdbodbc.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TDict">
+	<param name="Local" value="tdict.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TField">
+	<param name="Local" value="tfield.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TLocks">
+	<param name="Local" value="tlocks.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TOdbc">
+	<param name="Local" value="todbc.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TOrdInfo">
+	<param name="Local" value="tordinfo.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TRdd">
+	<param name="Local" value="trdd.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TRddOdbc">
+	<param name="Local" value="trddodbc.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TSqlError">
+	<param name="Local" value="tsqlerror.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TTable">
+	<param name="Local" value="ttable.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TView">
+	<param name="Local" value="tview.htm">
+</OBJECT>
+</UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DDE">
+</OBJECT>
+<UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TDDE">
+	<param name="Local" value="tdde.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TDDEClient">
+	<param name="Local" value="tddeclient.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TDDEMLClient">
+	<param name="Local" value="tddemlclient.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TDDEMLServer">
+	<param name="Local" value="tddemlserver.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TDDEServer">
+	<param name="Local" value="tddeserver.htm">
+</OBJECT>
+</UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="File management">
+</OBJECT>
+<UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TFile">
+	<param name="Local" value="tfile.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TIni">
+	<param name="Local" value="tini.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TLex">
+	<param name="Local" value="tlex.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TLibFile">
+	<param name="Local" value="tlibfile.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TLinkList">
+	<param name="Local" value="tlinklist.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TNg">
+	<param name="Local" value="tng.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TObjFile">
+	<param name="Local" value="tobjfile.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TRtfFile">
+	<param name="Local" value="trtffile.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TTxtFile">
+	<param name="Local" value="ttxtfile.htm">
+</OBJECT>
+</UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Internet">
+</OBJECT>
+<UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TInternet">
+	<param name="Local" value="tinternet.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TCtrlSocket">
+	<param name="Local" value="tctrlsocket.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TFTP">
+	<param name="Local" value="tftp.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TFTPClient">
+	<param name="Local" value="tftpclient.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TFTPFile">
+	<param name="Local" value="tftpfile.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TFTPServer">
+	<param name="Local" value="tftpserver.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TFTPSession">
+	<param name="Local" value="tftpsession.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="THtmlPage">
+	<param name="Local" value="thtmlpage.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TNewsInstance">
+	<param name="Local" value="tnewsinstance.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TNewsServer">
+	<param name="Local" value="tnewsserver.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TPOP3">
+	<param name="Local" value="tpop3.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TProxy">
+	<param name="Local" value="tproxy.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TRas">
+	<param name="Local" value="tras.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TSMTP">
+	<param name="Local" value="tsmtp.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TSocket">
+	<param name="Local" value="tsocket.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TWebClient">
+	<param name="Local" value="twebclient.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TWebServer">
+	<param name="Local" value="twebserver.htm">
+</OBJECT>
+</UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Menus">
+</OBJECT>
+<UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TAccTable">
+	<param name="Local" value="tacctable.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TMenu">
+	<param name="Local" value="tmenu.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TMenuItem">
+	<param name="Local" value="tmenuitem.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TMru">
+	<param name="Local" value="tmru.htm">
+</OBJECT>
+</UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Miscellaneous">
+</OBJECT>
+<UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Standard">
+</OBJECT>
+<UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TBlock">
+	<param name="Local" value="tblock.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TExStruc">
+	<param name="Local" value="texstruct.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TRect">
+	<param name="Local" value="trect.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TString">
+	<param name="Local" value="tstring.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TStruct">
+	<param name="Local" value="tstruct.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TSymbol">
+	<param name="Local" value="tsymbol.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TSymTable">
+	<param name="Local" value="tsymtable.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TTime">
+	<param name="Local" value="ttime.htm">
+</OBJECT>
+</UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Windows">
+</OBJECT>
+<UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TBrush">
+	<param name="Local" value="tbrush.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TClipBoard">
+	<param name="Local" value="tclipboard.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TComm">
+	<param name="Local" value="tcomm.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TComObject">
+	<param name="Local" value="tcomobject.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TCursor">
+	<param name="Local" value="tcursor.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TFont">
+	<param name="Local" value="tfont.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TIcon">
+	<param name="Local" value="ticon.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TMail">
+	<param name="Local" value="tmail.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TMci">
+	<param name="Local" value="tmci.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TPen">
+	<param name="Local" value="tpen.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TReg32">
+	<param name="Local" value="treg32.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TTimer">
+	<param name="Local" value="ttimer.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TTrayIcon">
+	<param name="Local" value="ttrayicon.htm">
+</OBJECT>
+</UL>
+</UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Printing">
+</OBJECT>
+<UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TDosPrn">
+	<param name="Local" value="tdosprn.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TPreview">
+	<param name="Local" value="tpreview.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TPrinter">
+	<param name="Local" value="tprinter.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TRColumn">
+	<param name="Local" value="trcolumn.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TReport">
+	<param name="Local" value="treport.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TRFile">
+	<param name="Local" value="trfile.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TRGroup">
+	<param name="Local" value="trgroup.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TRLine">
+	<param name="Local" value="trline.htm">
+</OBJECT>
+</UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Windows &amp; Dialogs">
+</OBJECT>
+<UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TDialog">
+	<param name="Local" value="tdialog.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TDlgFind">
+	<param name="Local" value="tdlgfind.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TMdiChild">
+	<param name="Local" value="tmdichild.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TMdiClient">
+	<param name="Local" value="tmdiclient.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TMdiFrame">
+	<param name="Local" value="tmdiframe.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TWindow">
+</OBJECT>
+<UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Datas">
+	<param name="Local" value="twindow_datas.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Methods">
+	<param name="Local" value="twindow_methods.htm">
+</OBJECT>
+</UL>
+</UL>
+</UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Classes Hierarchy">
+	<param name="Local" value="classes_hierarchy.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Non-documented classes">
+	<param name="Local" value="topic184.htm">
+</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Objects engine syntax">
+	<param name="Local" value="objects_engine_syntax.htm">
+</OBJECT>
+</UL>
+</BODY></HTML>

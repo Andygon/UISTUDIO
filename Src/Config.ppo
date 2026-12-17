@@ -1,0 +1,151 @@
+#line 12 "Config.prg"
+_HB_CLASS Config ; function Config ( ... ) ; STATIC s_oClass ; LOCAL nScope, oClass, oInstance ; IF s_oClass == NIL .AND. __clsLockDef( @s_oClass ) ; BEGIN SEQUENCE ; nScope := 1 ; ( ( nScope ) ) ; oClass := iif( .F.,, HBClass():new( "Config", iif( .F., { }, { @HBObject() } ), @Config() ) ) ;
+
+   _HB_MEMBER { cIniFile } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"cIniFile"}, .F. )
+   _HB_MEMBER { cSection } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"cSection"}, .F. )
+
+
+
+
+
+   _HB_MEMBER New( cIniFile); oClass:AddMethod( "New", @Config_New(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER { cIniFile } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"cIniFile"}, .F. )
+   _HB_MEMBER { cSection } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"cSection"}, .F. )
+
+   _HB_MEMBER Read( cKey, cDefault, cSection); oClass:AddMethod( "Read", @Config_Read(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER Write( cKey, cValue, cSection); oClass:AddMethod( "Write", @Config_Write(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER ReadBool( cKey, lDefault, cSection); oClass:AddMethod( "ReadBool", @Config_ReadBool(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER WriteBool( cKey, lValue, cSection); oClass:AddMethod( "WriteBool", @Config_WriteBool(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER ReadInt( cKey, nDefault, cSection); oClass:AddMethod( "ReadInt", @Config_ReadInt(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER WriteInt( cKey, nValue, cSection); oClass:AddMethod( "WriteInt", @Config_WriteInt(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER ReadArray( cKey, cSection); oClass:AddMethod( "ReadArray", @Config_ReadArray(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER WriteArray( cKey, aValue, cSection); oClass:AddMethod( "WriteArray", @Config_WriteArray(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetEditorConfig(); oClass:AddMethod( "GetEditorConfig", @Config_GetEditorConfig(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER SetEditorConfig( oCfg); oClass:AddMethod( "SetEditorConfig", @Config_SetEditorConfig(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+oClass:Create() ; ; ALWAYS ; __clsUnlockDef( @s_oClass, oClass ) ; end ; oInstance := oClass:Instance() ; IF __objHasMsg( oInstance, "InitClass" ) ; oInstance:InitClass( ... ) ; END ; RETURN oInstance ; END ; RETURN s_oClass:Instance() AS CLASS Config ;
+
+
+
+
+
+static FUNCTION Config_New( cIniFile ) ; local Self AS CLASS Config := QSelf() AS CLASS Config
+   LOCAL cDir
+
+   ::cIniFile := cIniFile
+   ::cSection := "UIStudio"
+
+
+   cDir := Left( ::cIniFile, RAt( "\", ::cIniFile ) - 1 )
+   IF !Empty( cDir ) .AND. !hb_DirExists( cDir )
+      MakeDir( cDir )
+   ENDIF
+
+RETURN Self
+
+
+
+
+
+static FUNCTION Config_Read( cKey, cDefault, cSection ) ; local Self AS CLASS Config := QSelf() AS CLASS Config
+   LOCAL cValue
+   LOCAL oIni := TIni():New( ::cIniFile )
+
+   IF Empty( cSection )
+      cSection := ::cSection
+   ENDIF
+
+   cValue := oIni:Get( cSection, cKey, cDefault )
+
+RETURN cValue
+
+static FUNCTION Config_Write( cKey, cValue, cSection ) ; local Self AS CLASS Config := QSelf() AS CLASS Config
+   LOCAL oIni := TIni():New( ::cIniFile )
+
+   IF Empty( cSection )
+      cSection := ::cSection
+   ENDIF
+
+   oIni:Set( cSection, cKey, cValue )
+
+RETURN .T.
+
+static FUNCTION Config_ReadBool( cKey, lDefault, cSection ) ; local Self AS CLASS Config := QSelf() AS CLASS Config
+RETURN ( ::Read( cKey, If( lDefault, "1", "0" ), cSection ) == "1" )
+
+static FUNCTION Config_WriteBool( cKey, lValue, cSection ) ; local Self AS CLASS Config := QSelf() AS CLASS Config
+RETURN ::Write( cKey, If( lValue, "1", "0" ), cSection )
+
+static FUNCTION Config_ReadInt( cKey, nDefault, cSection ) ; local Self AS CLASS Config := QSelf() AS CLASS Config
+RETURN Val( ::Read( cKey, Str( nDefault ), cSection ) )
+
+static FUNCTION Config_WriteInt( cKey, nValue, cSection ) ; local Self AS CLASS Config := QSelf() AS CLASS Config
+RETURN ::Write( cKey, Str( nValue ), cSection )
+
+static FUNCTION Config_ReadArray( cKey, cSection ) ; local Self AS CLASS Config := QSelf() AS CLASS Config
+   LOCAL aResult := {}
+   LOCAL i := 1
+   LOCAL cVal
+
+   while .T.
+      cVal := ::Read( cKey + Str( i ), "", cSection )
+      IF Empty( cVal )
+         EXIT
+      ENDIF
+      AAdd( aResult, cVal )
+      i++
+   ENDDO
+
+RETURN aResult
+
+static FUNCTION Config_WriteArray( cKey, aValue, cSection ) ; local Self AS CLASS Config := QSelf() AS CLASS Config
+   LOCAL i
+
+
+   i := 1
+   while .T.
+      IF Empty( ::Read( cKey + Str( i ), "", cSection ) )
+         EXIT
+      ENDIF
+      ::Write( cSection, cKey + Str( i ), "" )
+      i++
+   ENDDO
+
+
+   FOR i := 1 TO Len( aValue )
+      ::Write( cKey + Str( i ), aValue[ i ], cSection )
+   NEXT
+
+RETURN .T.
+
+
+
+
+
+static FUNCTION Config_GetEditorConfig( ) ; local Self AS CLASS Config := QSelf() AS CLASS Config
+   LOCAL oCfg := {=>}
+
+   oCfg[ "Font" ]        := ::Read( "Font", "Consolas", "Editor" )
+   oCfg[ "FontSize" ]    := ::ReadInt( "FontSize", 10, "Editor" )
+   oCfg[ "DarkMode" ]    := ::ReadBool( "DarkMode", .T., "Editor" )
+   oCfg[ "LineNumbers" ] := ::ReadBool( "LineNumbers", .T., "Editor" )
+   oCfg[ "Folding" ]     := ::ReadBool( "Folding", .T., "Editor" )
+   oCfg[ "AutoComplete" ]:= ::ReadBool( "AutoComplete", .T., "Editor" )
+   oCfg[ "CallTips" ]    := ::ReadBool( "CallTips", .T., "Editor" )
+   oCfg[ "TabSize" ]     := ::ReadInt( "TabSize", 4, "Editor" )
+   oCfg[ "UseTabs" ]     := ::ReadBool( "UseTabs", .F., "Editor" )
+
+RETURN oCfg
+
+static FUNCTION Config_SetEditorConfig( oCfg ) ; local Self AS CLASS Config := QSelf() AS CLASS Config
+   ::Write( "Font", oCfg[ "Font" ], "Editor" )
+   ::WriteInt( "FontSize", oCfg[ "FontSize" ], "Editor" )
+   ::WriteBool( "DarkMode", oCfg[ "DarkMode" ], "Editor" )
+   ::WriteBool( "LineNumbers", oCfg[ "LineNumbers" ], "Editor" )
+   ::WriteBool( "Folding", oCfg[ "Folding" ], "Editor" )
+   ::WriteBool( "AutoComplete", oCfg[ "AutoComplete" ], "Editor" )
+   ::WriteBool( "CallTips", oCfg[ "CallTips" ], "Editor" )
+   ::WriteInt( "TabSize", oCfg[ "TabSize" ], "Editor" )
+   ::WriteBool( "UseTabs", oCfg[ "UseTabs" ], "Editor" )
+
+RETURN .T.

@@ -1,0 +1,1904 @@
+
+
+
+
+STATIC oMenu
+STATIC oMruFiles
+STATIC oMruProjects
+#line 4 "FiveWinPatched.ch"
+static aFwStack      := {}
+static _fwhtmp_      := nil
+#line 133 "FiveWinPatched.ch"
+EXTERNAL FW_GT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+extern errorsys
+#line 19 "MainWindow.prg"
+FUNCTION OnFileNew_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnFileNew()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnFileOpen_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnFileOpen()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnFileRecent_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnFileRecent()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnFileClose_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnFileClose()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnFileCloseAll_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnFileCloseAll()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnFileSave_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnFileSave()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnFileSaveAs_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnFileSaveAs()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnFileSaveAll_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnFileSaveAll()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnFileExit_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnFileExit()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnEditUndo_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnEditUndo()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnEditRedo_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnEditRedo()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnEditCut_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnEditCut()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnEditCopy_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnEditCopy()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnEditPaste_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnEditPaste()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnEditDelete_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnEditDelete()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnEditSelectAll_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnEditSelectAll()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnEditFind_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnEditFind()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnEditFindNext_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnEditFindNext()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnEditFindPrev_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnEditFindPrev()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnEditReplace_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnEditReplace()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnEditToggleComment_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnEditToggleComment()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnEditAutoComplete_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnEditAutoComplete()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnSearchInFiles_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnSearchInFiles()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnReplaceInFiles_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnReplaceInFiles()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnGoToLine_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnGoToLine()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnGoToDefinition_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnGoToDefinition()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnFindReferences_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnFindReferences()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnViewProjectExplorer_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnViewProjectExplorer()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnViewOutputPanel_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnViewOutputPanel()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnViewErrorList_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnViewErrorList()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnViewToolbars_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnViewToolbars()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnViewStatusBar_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnViewStatusBar()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnToggleDarkMode_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnToggleDarkMode()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnProjectNew_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnProjectNew()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnProjectOpen_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnProjectOpen()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnProjectRecent_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnProjectRecent()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnProjectAddFile_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnProjectAddFile()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnProjectAddExisting_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnProjectAddExisting()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnProjectRemoveFile_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnProjectRemoveFile()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnProjectOptions_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnProjectOptions()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnProjectBuild_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnProjectBuild()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnProjectRebuild_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnProjectRebuild()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnProjectClean_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnProjectClean()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnSetStartupProject_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnSetStartupProject()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnRun_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnRun()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnRunNoDebug_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnRunNoDebug()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnDebug_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnDebug()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnToggleBreakpoint_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnToggleBreakpoint()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnStepOver_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnStepOver()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnStepInto_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnStepInto()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnStepOut_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnStepOut()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnStop_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnStop()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnBreakpoints_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnBreakpoints()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnWatch_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnWatch()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnCallStack_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnCallStack()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnOptions_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnOptions()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnEditorColors_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnEditorColors()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnKeyboardShortcuts_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnKeyboardShortcuts()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnCommandLine_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnCommandLine()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnExternalTools_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnExternalTools()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnWindowNext_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnWindowNext()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnWindowPrev_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnWindowPrev()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnWindowCloseAll_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnWindowCloseAll()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnWindowList_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnWindowList()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnHelpDoc_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnHelpDoc()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnHelpHarbour_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnHelpHarbour()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnHelpFiveWin_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnHelpFiveWin()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnAbout_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnAbout()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnNavigateBack_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnNavigateBack()
+   ENDIF
+RETURN NIL
+
+FUNCTION OnNavigateForward_CB()
+   LOCAL oWnd := GetWndDefault()
+   IF oWnd <> NIL
+      oWnd:OnNavigateForward()
+   ENDIF
+RETURN NIL
+
+
+
+
+
+
+oMenu := MenuBegin( .F.,,, .F., .F.,,,,,,,,,, .F.,, .F., .F., .F., .F.,, ,,,,,, .F.,, .F., .F.,,,,,,,,,, .F.,,,,,,, )
+   MenuAddItem( "&New File\tCtrl+N",, .F.,, {|oMenuItem|OnFileNew_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem( "&Open...\tCtrl+O",, .F.,, {|oMenuItem|OnFileOpen_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem( "Open &Recent",, .F.,, {|oMenuItem|OnFileRecent_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem( "&Close\tCtrl+W",, .F.,, {|oMenuItem|OnFileClose_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem( "Close &All",, .F.,, {|oMenuItem|OnFileCloseAll_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem( "&Save\tCtrl+S",, .F.,, {|oMenuItem|OnFileSave_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem( "Save &As...",, .F.,, {|oMenuItem|OnFileSaveAs_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem( "Save A&ll",, .F.,, {|oMenuItem|OnFileSaveAll_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem(,,,,,,,,,,,,,,,,,.T.,,,,,,,,,,,,,,,,,)
+   MenuAddItem( "New &Project...",, .F.,, {|oMenuItem|OnProjectNew_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem( "Open &Project...",, .F.,, {|oMenuItem|OnProjectOpen_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem( "Recent &Projects",, .F.,, {|oMenuItem|OnProjectRecent_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem(,,,,,,,,,,,,,,,,,.T.,,,,,,,,,,,,,,,,,)
+   MenuAddItem( "E&xit\tAlt+F4",, .F.,, {|oMenuItem|OnFileExit_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+MenuEnd()
+
+
+oMenu := MenuBegin( .F.,,, .F., .F.,,,,,,,,,, .F.,, .F., .F., .F., .F.,, ,,,,,, .F.,, .F., .F.,,,,,,,,,, .F.,,,,,,, )
+   MenuAddItem( "&Undo\tCtrl+Z",, .F.,, {|oMenuItem|OnEditUndo_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem( "&Redo\tCtrl+Y",, .F.,, {|oMenuItem|OnEditRedo_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem(,,,,,,,,,,,,,,,,,.T.,,,,,,,,,,,,,,,,,)
+   MenuAddItem( "Cu&t\tCtrl+X",, .F.,, {|oMenuItem|OnEditCut_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem( "&Copy\tCtrl+C",, .F.,, {|oMenuItem|OnEditCopy_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem( "&Paste\tCtrl+V",, .F.,, {|oMenuItem|OnEditPaste_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem( "De&lete\tDel",, .F.,, {|oMenuItem|OnEditDelete_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem(,,,,,,,,,,,,,,,,,.T.,,,,,,,,,,,,,,,,,)
+   MenuAddItem( "Select &All\tCtrl+A",, .F.,, {|oMenuItem|OnEditSelectAll_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem(,,,,,,,,,,,,,,,,,.T.,,,,,,,,,,,,,,,,,)
+   MenuAddItem( "&Find...\tCtrl+F",, .F.,, {|oMenuItem|OnEditFind_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem( "Find &Next\tF3",, .F.,, {|oMenuItem|OnEditFindNext_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem( "Find &Previous\tShift+F3",, .F.,, {|oMenuItem|OnEditFindPrev_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem( "&Replace...\tCtrl+H",, .F.,, {|oMenuItem|OnEditReplace_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem(,,,,,,,,,,,,,,,,,.T.,,,,,,,,,,,,,,,,,)
+   MenuAddItem( "Toggle &Comment\tCtrl+/",, .F.,, {|oMenuItem|OnEditToggleComment_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem( "Auto-Complete\tCtrl+Space",, .F.,, {|oMenuItem|OnEditAutoComplete_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+MenuEnd()
+
+
+oMenu := MenuBegin( .F.,,, .F., .F.,,,,,,,,,, .F.,, .F., .F., .F., .F.,, ,,,,,, .F.,, .F., .F.,,,,,,,,,, .F.,,,,,,, )
+   MenuAddItem( "&Find in Files...\tCtrl+Shift+F",, .F.,, {|oMenuItem|OnSearchInFiles_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem( "&Replace in Files...",, .F.,, {|oMenuItem|OnReplaceInFiles_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem(,,,,,,,,,,,,,,,,,.T.,,,,,,,,,,,,,,,,,)
+   MenuAddItem( "&Go to Line...\tCtrl+G",, .F.,, {|oMenuItem|OnGoToLine_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem( "&Go to Definition\tF12",, .F.,, {|oMenuItem|OnGoToDefinition_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem( "Find &References\tShift+F12",, .F.,, {|oMenuItem|OnFindReferences_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+MenuEnd()
+
+
+oMenu := MenuBegin( .F.,,, .F., .F.,,,,,,,,,, .F.,, .F., .F., .F., .F.,, ,,,,,, .F.,, .F., .F.,,,,,,,,,, .F.,,,,,,, )
+   MenuAddItem( "&Project Explorer\tCtrl+Alt+P",, .F.,, {|oMenuItem|OnViewProjectExplorer_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem( "&Output Panel\tCtrl+Alt+O",, .F.,, {|oMenuItem|OnViewOutputPanel_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem( "&Error List",, .F.,, {|oMenuItem|OnViewErrorList_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem(,,,,,,,,,,,,,,,,,.T.,,,,,,,,,,,,,,,,,)
+   MenuAddItem( "&Toolbars",, .F.,, {|oMenuItem|OnViewToolbars_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem( "&Status Bar",, .F.,, {|oMenuItem|OnViewStatusBar_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem(,,,,,,,,,,,,,,,,,.T.,,,,,,,,,,,,,,,,,)
+   MenuAddItem( "&Dark Mode",, .F.,, {|oMenuItem|OnToggleDarkMode_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+MenuEnd()
+
+
+oMenu := MenuBegin( .F.,,, .F., .F.,,,,,,,,,, .F.,, .F., .F., .F., .F.,, ,,,,,, .F.,, .F., .F.,,,,,,,,,, .F.,,,,,,, )
+   MenuAddItem( "&Add File...",, .F.,, {|oMenuItem|OnProjectAddFile_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem( "Add &Existing File...",, .F.,, {|oMenuItem|OnProjectAddExisting_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem( "Remo&ve File",, .F.,, {|oMenuItem|OnProjectRemoveFile_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem(,,,,,,,,,,,,,,,,,.T.,,,,,,,,,,,,,,,,,)
+   MenuAddItem( "&Project Options...",, .F.,, {|oMenuItem|OnProjectOptions_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem( "&Build\tF7",, .F.,, {|oMenuItem|OnProjectBuild_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem( "&Rebuild",, .F.,, {|oMenuItem|OnProjectRebuild_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem( "&Clean",, .F.,, {|oMenuItem|OnProjectClean_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem(,,,,,,,,,,,,,,,,,.T.,,,,,,,,,,,,,,,,,)
+   MenuAddItem( "Set as &Startup Project",, .F.,, {|oMenuItem|OnSetStartupProject_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+MenuEnd()
+
+
+oMenu := MenuBegin( .F.,,, .F., .F.,,,,,,,,,, .F.,, .F., .F., .F., .F.,, ,,,,,, .F.,, .F., .F.,,,,,,,,,, .F.,,,,,,, )
+   MenuAddItem( "&Run\tF5",, .F.,, {|oMenuItem|OnRun_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem( "Run &Without Debugging\tCtrl+F5",, .F.,, {|oMenuItem|OnRunNoDebug_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem( "&Debug\tF8",, .F.,, {|oMenuItem|OnDebug_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem(,,,,,,,,,,,,,,,,,.T.,,,,,,,,,,,,,,,,,)
+   MenuAddItem( "Toggle &Breakpoint\tF9",, .F.,, {|oMenuItem|OnToggleBreakpoint_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem( "Step &Over\tF10",, .F.,, {|oMenuItem|OnStepOver_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem( "Step &Into\tF11",, .F.,, {|oMenuItem|OnStepInto_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem( "Step O&ut\tShift+F11",, .F.,, {|oMenuItem|OnStepOut_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem( "&Stop\tShift+F5",, .F.,, {|oMenuItem|OnStop_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem(,,,,,,,,,,,,,,,,,.T.,,,,,,,,,,,,,,,,,)
+   MenuAddItem( "&Breakpoints...",, .F.,, {|oMenuItem|OnBreakpoints_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem( "&Watch...",, .F.,, {|oMenuItem|OnWatch_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem( "&Call Stack",, .F.,, {|oMenuItem|OnCallStack_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+MenuEnd()
+
+
+oMenu := MenuBegin( .F.,,, .F., .F.,,,,,,,,,, .F.,, .F., .F., .F., .F.,, ,,,,,, .F.,, .F., .F.,,,,,,,,,, .F.,,,,,,, )
+   MenuAddItem( "&Options...",, .F.,, {|oMenuItem|OnOptions_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem( "&Editor Colors...",, .F.,, {|oMenuItem|OnEditorColors_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem( "&Keyboard Shortcuts...",, .F.,, {|oMenuItem|OnKeyboardShortcuts_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem(,,,,,,,,,,,,,,,,,.T.,,,,,,,,,,,,,,,,,)
+   MenuAddItem( "&Command Line...",, .F.,, {|oMenuItem|OnCommandLine_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem( "External &Tools...",, .F.,, {|oMenuItem|OnExternalTools_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+MenuEnd()
+
+
+oMenu := MenuBegin( .F.,,, .F., .F.,,,,,,,,,, .F.,, .F., .F., .F., .F.,, ,,,,,, .F.,, .F., .F.,,,,,,,,,, .F.,,,,,,, )
+   MenuAddItem( "&Next\tCtrl+Tab",, .F.,, {|oMenuItem|OnWindowNext_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem( "&Previous\tCtrl+Shift+Tab",, .F.,, {|oMenuItem|OnWindowPrev_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem( "&Close All",, .F.,, {|oMenuItem|OnWindowCloseAll_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem(,,,,,,,,,,,,,,,,,.T.,,,,,,,,,,,,,,,,,)
+   MenuAddItem( "&Windows...",, .F.,, {|oMenuItem|OnWindowList_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem(,,,,,,,,,,,,,,,,,.T.,,,,,,,,,,,,,,,,,)
+   oMruFiles := TMru():New( GetAppState():cIniFile, "MRUFiles", 10,, {|cMruItem,oMenuItem|OnFileRecent_CB()}, oMenu,,,, .F. )
+   MenuAddItem(,,,,,,,,,,,,,,,,,.T.,,,,,,,,,,,,,,,,,)
+   oMruProjects := TMru():New( GetAppState():cIniFile, "MRUProjects", 10,, {|cMruItem,oMenuItem|OnProjectRecent_CB()}, oMenu,,,, .F. )
+MenuEnd()
+
+
+oMenu := MenuBegin( .F.,,, .F., .F.,,,,,,,,,, .F.,, .F., .F., .F., .F.,, ,,,,,, .F.,, .F., .F.,,,,,,,,,, .F.,,,,,,, )
+   MenuAddItem( "&Documentation",, .F.,, {|oMenuItem|OnHelpDoc_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem( "&Harbour Reference",, .F.,, {|oMenuItem|OnHelpHarbour_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem( "&FiveWin Reference",, .F.,, {|oMenuItem|OnHelpFiveWin_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem(,,,,,,,,,,,,,,,,,.T.,,,,,,,,,,,,,,,,,)
+   MenuAddItem( "&About " + "UIStudio" + "...",, .F.,, {|oMenuItem|OnAbout_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+MenuEnd()
+
+
+oMenu := MenuBegin( .F.,,, .F., .F.,,,,,,,,,, .F.,, .F., .F., .F., .F.,, ,,,,,, .F.,, .F., .F.,,,,,,,,,, .F.,,,,,,, )
+   MenuAddItem( "&Navigate Back",, .F.,, {|oMenuItem|OnNavigateBack_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+   MenuAddItem( "&Navigate Forward",, .F.,, {|oMenuItem|OnNavigateForward_CB()},,,,,,, .F.,,, .F., ,.F., .F.,,,,,,,,,, .F., .F.,,,,,,, ,, .F., .F., .F.,,,,, .F., .F., .F. )
+MenuEnd()
+#line 651 "MainWindow.prg"
+_HB_CLASS UIStudioMainWindow ; function UIStudioMainWindow ( ... ) ; STATIC s_oClass ; LOCAL nScope, oClass, oInstance ; IF s_oClass == NIL .AND. __clsLockDef( @s_oClass ) ; BEGIN SEQUENCE ; nScope := 1 ; ( ( nScope ) ) ; oClass := iif( .F.,, HBClass():new( "UIStudioMainWindow", iif( .T., { @TMDIFrame() }, { @HBObject() } ), @UIStudioMainWindow() ) ) ;
+
+
+   _HB_MEMBER { oMenuBar } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"oMenuBar"}, .F. )
+   _HB_MEMBER { oToolBar } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"oToolBar"}, .F. )
+   _HB_MEMBER { oStatusBar } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"oStatusBar"}, .F. )
+   _HB_MEMBER { oProjectTree } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"oProjectTree"}, .F. )
+   _HB_MEMBER { oEditorTabs } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"oEditorTabs"}, .F. )
+   _HB_MEMBER { oOutputPanel } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"oOutputPanel"}, .F. )
+   _HB_MEMBER { oSplitterV } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"oSplitterV"}, .F. )
+   _HB_MEMBER { oSplitterH } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"oSplitterH"}, .F. )
+
+
+   _HB_MEMBER { aOpenEditors } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"aOpenEditors"}, .F. )
+   _HB_MEMBER { nActiveEditor } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"nActiveEditor"}, .F. )
+   _HB_MEMBER { lLayoutReady } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"lLayoutReady"}, .F. )
+
+
+
+
+
+   _HB_MEMBER New(); oClass:AddMethod( "New", @UIStudioMainWindow_New(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+
+   _HB_MEMBER Initialize(); oClass:AddMethod( "Initialize", @UIStudioMainWindow_Initialize(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER CreateToolBar(); oClass:AddMethod( "CreateToolBar", @UIStudioMainWindow_CreateToolBar(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER CreateStatusBar(); oClass:AddMethod( "CreateStatusBar", @UIStudioMainWindow_CreateStatusBar(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER CreateLayout(); oClass:AddMethod( "CreateLayout", @UIStudioMainWindow_CreateLayout(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER ConnectEvents(); oClass:AddMethod( "ConnectEvents", @UIStudioMainWindow_ConnectEvents(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+
+   _HB_MEMBER OnSize( nSizeType, nW, nH); oClass:AddMethod( "OnSize", @UIStudioMainWindow_OnSize(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnSplitterVMove( nPos); oClass:AddMethod( "OnSplitterVMove", @UIStudioMainWindow_OnSplitterVMove(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnSplitterHMove( nPos); oClass:AddMethod( "OnSplitterHMove", @UIStudioMainWindow_OnSplitterHMove(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnClose(); oClass:AddMethod( "OnClose", @UIStudioMainWindow_OnClose(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnActivate(); oClass:AddMethod( "OnActivate", @UIStudioMainWindow_OnActivate(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnDeactivate(); oClass:AddMethod( "OnDeactivate", @UIStudioMainWindow_OnDeactivate(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+
+   _HB_MEMBER OnFileNew(); oClass:AddMethod( "OnFileNew", @UIStudioMainWindow_OnFileNew(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnFileOpen(); oClass:AddMethod( "OnFileOpen", @UIStudioMainWindow_OnFileOpen(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnFileRecent(); oClass:AddMethod( "OnFileRecent", @UIStudioMainWindow_OnFileRecent(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnFileClose(); oClass:AddMethod( "OnFileClose", @UIStudioMainWindow_OnFileClose(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnFileCloseAll(); oClass:AddMethod( "OnFileCloseAll", @UIStudioMainWindow_OnFileCloseAll(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnFileSave(); oClass:AddMethod( "OnFileSave", @UIStudioMainWindow_OnFileSave(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnFileSaveAs(); oClass:AddMethod( "OnFileSaveAs", @UIStudioMainWindow_OnFileSaveAs(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnFileSaveAll(); oClass:AddMethod( "OnFileSaveAll", @UIStudioMainWindow_OnFileSaveAll(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnFileExit(); oClass:AddMethod( "OnFileExit", @UIStudioMainWindow_OnFileExit(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+
+   _HB_MEMBER OnEditUndo(); oClass:AddMethod( "OnEditUndo", @UIStudioMainWindow_OnEditUndo(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnEditRedo(); oClass:AddMethod( "OnEditRedo", @UIStudioMainWindow_OnEditRedo(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnEditCut(); oClass:AddMethod( "OnEditCut", @UIStudioMainWindow_OnEditCut(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnEditCopy(); oClass:AddMethod( "OnEditCopy", @UIStudioMainWindow_OnEditCopy(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnEditPaste(); oClass:AddMethod( "OnEditPaste", @UIStudioMainWindow_OnEditPaste(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnEditDelete(); oClass:AddMethod( "OnEditDelete", @UIStudioMainWindow_OnEditDelete(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnEditSelectAll(); oClass:AddMethod( "OnEditSelectAll", @UIStudioMainWindow_OnEditSelectAll(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnEditFind(); oClass:AddMethod( "OnEditFind", @UIStudioMainWindow_OnEditFind(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnEditFindNext(); oClass:AddMethod( "OnEditFindNext", @UIStudioMainWindow_OnEditFindNext(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnEditFindPrev(); oClass:AddMethod( "OnEditFindPrev", @UIStudioMainWindow_OnEditFindPrev(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnEditReplace(); oClass:AddMethod( "OnEditReplace", @UIStudioMainWindow_OnEditReplace(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnEditToggleComment(); oClass:AddMethod( "OnEditToggleComment", @UIStudioMainWindow_OnEditToggleComment(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnEditAutoComplete(); oClass:AddMethod( "OnEditAutoComplete", @UIStudioMainWindow_OnEditAutoComplete(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+
+   _HB_MEMBER OnSearchInFiles(); oClass:AddMethod( "OnSearchInFiles", @UIStudioMainWindow_OnSearchInFiles(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnReplaceInFiles(); oClass:AddMethod( "OnReplaceInFiles", @UIStudioMainWindow_OnReplaceInFiles(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnGoToLine(); oClass:AddMethod( "OnGoToLine", @UIStudioMainWindow_OnGoToLine(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnGoToDefinition(); oClass:AddMethod( "OnGoToDefinition", @UIStudioMainWindow_OnGoToDefinition(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnFindReferences(); oClass:AddMethod( "OnFindReferences", @UIStudioMainWindow_OnFindReferences(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+
+   _HB_MEMBER OnViewProjectExplorer(); oClass:AddMethod( "OnViewProjectExplorer", @UIStudioMainWindow_OnViewProjectExplorer(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnViewOutputPanel(); oClass:AddMethod( "OnViewOutputPanel", @UIStudioMainWindow_OnViewOutputPanel(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnViewErrorList(); oClass:AddMethod( "OnViewErrorList", @UIStudioMainWindow_OnViewErrorList(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnViewToolbars(); oClass:AddMethod( "OnViewToolbars", @UIStudioMainWindow_OnViewToolbars(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnViewStatusBar(); oClass:AddMethod( "OnViewStatusBar", @UIStudioMainWindow_OnViewStatusBar(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnToggleDarkMode(); oClass:AddMethod( "OnToggleDarkMode", @UIStudioMainWindow_OnToggleDarkMode(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER ApplyDarkMode( lDark); oClass:AddMethod( "ApplyDarkMode", @UIStudioMainWindow_ApplyDarkMode(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+
+   _HB_MEMBER OnProjectNew(); oClass:AddMethod( "OnProjectNew", @UIStudioMainWindow_OnProjectNew(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnProjectOpen(); oClass:AddMethod( "OnProjectOpen", @UIStudioMainWindow_OnProjectOpen(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnProjectRecent(); oClass:AddMethod( "OnProjectRecent", @UIStudioMainWindow_OnProjectRecent(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnProjectAddFile(); oClass:AddMethod( "OnProjectAddFile", @UIStudioMainWindow_OnProjectAddFile(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnProjectAddExisting(); oClass:AddMethod( "OnProjectAddExisting", @UIStudioMainWindow_OnProjectAddExisting(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnProjectRemoveFile(); oClass:AddMethod( "OnProjectRemoveFile", @UIStudioMainWindow_OnProjectRemoveFile(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnProjectOptions(); oClass:AddMethod( "OnProjectOptions", @UIStudioMainWindow_OnProjectOptions(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnProjectBuild(); oClass:AddMethod( "OnProjectBuild", @UIStudioMainWindow_OnProjectBuild(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnProjectRebuild(); oClass:AddMethod( "OnProjectRebuild", @UIStudioMainWindow_OnProjectRebuild(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnProjectClean(); oClass:AddMethod( "OnProjectClean", @UIStudioMainWindow_OnProjectClean(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnSetStartupProject(); oClass:AddMethod( "OnSetStartupProject", @UIStudioMainWindow_OnSetStartupProject(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+
+   _HB_MEMBER NewProject(); oClass:AddMethod( "NewProject", @UIStudioMainWindow_NewProject(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OpenProject( cFile); oClass:AddMethod( "OpenProject", @UIStudioMainWindow_OpenProject(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER SaveProject(); oClass:AddMethod( "SaveProject", @UIStudioMainWindow_SaveProject(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER SaveProjectAs(); oClass:AddMethod( "SaveProjectAs", @UIStudioMainWindow_SaveProjectAs(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER CloseProject(); oClass:AddMethod( "CloseProject", @UIStudioMainWindow_CloseProject(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER AddFileToProject( cFile); oClass:AddMethod( "AddFileToProject", @UIStudioMainWindow_AddFileToProject(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER RemoveFileFromProject( cFile); oClass:AddMethod( "RemoveFileFromProject", @UIStudioMainWindow_RemoveFileFromProject(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+
+   _HB_MEMBER OnRun(); oClass:AddMethod( "OnRun", @UIStudioMainWindow_OnRun(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnRunNoDebug(); oClass:AddMethod( "OnRunNoDebug", @UIStudioMainWindow_OnRunNoDebug(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnDebug(); oClass:AddMethod( "OnDebug", @UIStudioMainWindow_OnDebug(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnToggleBreakpoint(); oClass:AddMethod( "OnToggleBreakpoint", @UIStudioMainWindow_OnToggleBreakpoint(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnStepOver(); oClass:AddMethod( "OnStepOver", @UIStudioMainWindow_OnStepOver(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnStepInto(); oClass:AddMethod( "OnStepInto", @UIStudioMainWindow_OnStepInto(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnStepOut(); oClass:AddMethod( "OnStepOut", @UIStudioMainWindow_OnStepOut(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnStop(); oClass:AddMethod( "OnStop", @UIStudioMainWindow_OnStop(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnBreakpoints(); oClass:AddMethod( "OnBreakpoints", @UIStudioMainWindow_OnBreakpoints(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnWatch(); oClass:AddMethod( "OnWatch", @UIStudioMainWindow_OnWatch(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnCallStack(); oClass:AddMethod( "OnCallStack", @UIStudioMainWindow_OnCallStack(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+
+   _HB_MEMBER OnOptions(); oClass:AddMethod( "OnOptions", @UIStudioMainWindow_OnOptions(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnEditorColors(); oClass:AddMethod( "OnEditorColors", @UIStudioMainWindow_OnEditorColors(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnKeyboardShortcuts(); oClass:AddMethod( "OnKeyboardShortcuts", @UIStudioMainWindow_OnKeyboardShortcuts(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnCommandLine(); oClass:AddMethod( "OnCommandLine", @UIStudioMainWindow_OnCommandLine(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnExternalTools(); oClass:AddMethod( "OnExternalTools", @UIStudioMainWindow_OnExternalTools(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+
+   _HB_MEMBER OnWindowNext(); oClass:AddMethod( "OnWindowNext", @UIStudioMainWindow_OnWindowNext(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnWindowPrev(); oClass:AddMethod( "OnWindowPrev", @UIStudioMainWindow_OnWindowPrev(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnWindowCloseAll(); oClass:AddMethod( "OnWindowCloseAll", @UIStudioMainWindow_OnWindowCloseAll(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnWindowList(); oClass:AddMethod( "OnWindowList", @UIStudioMainWindow_OnWindowList(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+
+   _HB_MEMBER OnHelpDoc(); oClass:AddMethod( "OnHelpDoc", @UIStudioMainWindow_OnHelpDoc(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnHelpHarbour(); oClass:AddMethod( "OnHelpHarbour", @UIStudioMainWindow_OnHelpHarbour(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnHelpFiveWin(); oClass:AddMethod( "OnHelpFiveWin", @UIStudioMainWindow_OnHelpFiveWin(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnAbout(); oClass:AddMethod( "OnAbout", @UIStudioMainWindow_OnAbout(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+
+   _HB_MEMBER OnNavigateBack(); oClass:AddMethod( "OnNavigateBack", @UIStudioMainWindow_OnNavigateBack(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnNavigateForward(); oClass:AddMethod( "OnNavigateForward", @UIStudioMainWindow_OnNavigateForward(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+
+   _HB_MEMBER NewEditorTab( cFileName); oClass:AddMethod( "NewEditorTab", @UIStudioMainWindow_NewEditorTab(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OpenFile( cFileName); oClass:AddMethod( "OpenFile", @UIStudioMainWindow_OpenFile(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER CloseEditorTab( nIndex); oClass:AddMethod( "CloseEditorTab", @UIStudioMainWindow_CloseEditorTab(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER NextEditorTab(); oClass:AddMethod( "NextEditorTab", @UIStudioMainWindow_NextEditorTab(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER PrevEditorTab(); oClass:AddMethod( "PrevEditorTab", @UIStudioMainWindow_PrevEditorTab(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnEditorTabChange( nTab); oClass:AddMethod( "OnEditorTabChange", @UIStudioMainWindow_OnEditorTabChange(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnProjectTreeSelectionChange( oTree); oClass:AddMethod( "OnProjectTreeSelectionChange", @UIStudioMainWindow_OnProjectTreeSelectionChange(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnProjectTreeFileActivate( cFile); oClass:AddMethod( "OnProjectTreeFileActivate", @UIStudioMainWindow_OnProjectTreeFileActivate(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+
+   _HB_MEMBER OpenProject( cFile); oClass:AddMethod( "OpenProject", @UIStudioMainWindow_OpenProject(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER BuildProject( lRebuild); oClass:AddMethod( "BuildProject", @UIStudioMainWindow_BuildProject(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER OnBuildComplete( lSuccess); oClass:AddMethod( "OnBuildComplete", @UIStudioMainWindow_OnBuildComplete(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER CleanProject(); oClass:AddMethod( "CleanProject", @UIStudioMainWindow_CleanProject(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER RunProject( lDebug); oClass:AddMethod( "RunProject", @UIStudioMainWindow_RunProject(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+
+   _HB_MEMBER UpdateStatusBar(); oClass:AddMethod( "UpdateStatusBar", @UIStudioMainWindow_UpdateStatusBar(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER UpdateWindowMenu(); oClass:AddMethod( "UpdateWindowMenu", @UIStudioMainWindow_UpdateWindowMenu(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+
+   _HB_MEMBER GetActiveEditor(); oClass:AddMethod( "GetActiveEditor", @UIStudioMainWindow_GetActiveEditor(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetProjectTree(); oClass:AddMethod( "GetProjectTree", @UIStudioMainWindow_GetProjectTree(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetOutputPanel(); oClass:AddMethod( "GetOutputPanel", @UIStudioMainWindow_GetOutputPanel(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetEditorTabs(); oClass:AddMethod( "GetEditorTabs", @UIStudioMainWindow_GetEditorTabs(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+oClass:Create() ; ; ALWAYS ; __clsUnlockDef( @s_oClass, oClass ) ; end ; oInstance := oClass:Instance() ; IF __objHasMsg( oInstance, "InitClass" ) ; oInstance:InitClass( ... ) ; END ; RETURN oInstance ; END ; RETURN s_oClass:Instance() AS CLASS UIStudioMainWindow ;
+
+
+
+
+
+static FUNCTION UIStudioMainWindow_New( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   ::aOpenEditors := {}
+   ::nActiveEditor := 0
+   ::lLayoutReady := .F.
+
+
+
+
+
+
+
+
+
+
+   ::Super:New( 0, 0, 900, 1400, "UIStudio" + " " + "0.1.0-alpha", nOR( (0 + 12582912 + 524288 + 262144 + 131072 + 65536), 33554432, 67108864 ), oMenu, NIL, NIL, GetSysColor( 8 ), GetSysColor( 12 ), .F., .F., NIL, NIL, NIL, .F., NIL, NIL, FW_SetUnicode(), 1400, 900 )
+
+RETURN Self
+
+
+
+
+
+static FUNCTION UIStudioMainWindow_Initialize( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   LOCAL lSuccess := .T.
+
+
+
+
+
+   IF !::CreateToolBar()
+      lSuccess := .F.
+   ENDIF
+
+
+   IF !::CreateStatusBar()
+      lSuccess := .F.
+   ENDIF
+
+
+   IF !::CreateLayout()
+      lSuccess := .F.
+   ENDIF
+
+
+   ::ConnectEvents()
+
+   ::lLayoutReady := .T.
+
+RETURN lSuccess
+
+
+
+
+
+static FUNCTION UIStudioMainWindow_CreateToolBar( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   LOCAL cIcoDir := GetAppState():GetFWRoot() + "\bitmaps\"
+
+
+   ::oToolBar := TToolBar():New( Self, 33, 33 )
+
+
+
+
+
+   ::oToolBar:AddButton( {|| ::OnFileNew() }, "New File", "New", NIL, "New File (Ctrl+N)" )
+   ::oToolBar:AddButton( {|| ::OnFileOpen() }, "Open File", "Open", NIL, "Open File (Ctrl+O)" )
+   ::oToolBar:AddButton( {|| ::OnFileSave() }, "Save", "Save", NIL, "Save (Ctrl+S)" )
+   ::oToolBar:AddButton( {|| ::OnFileSaveAll() }, "Save All", "Save All", NIL, "Save All" )
+
+   ::oToolBar:AddSeparator()
+
+   ::oToolBar:AddButton( {|| ::OnEditCut() }, "Cut", "Cut", NIL, "Cut (Ctrl+X)" )
+   ::oToolBar:AddButton( {|| ::OnEditCopy() }, "Copy", "Copy", NIL, "Copy (Ctrl+C)" )
+   ::oToolBar:AddButton( {|| ::OnEditPaste() }, "Paste", "Paste", NIL, "Paste (Ctrl+V)" )
+
+   ::oToolBar:AddSeparator()
+
+   ::oToolBar:AddButton( {|| ::OnEditUndo() }, "Undo", "Undo", NIL, "Undo (Ctrl+Z)" )
+   ::oToolBar:AddButton( {|| ::OnEditRedo() }, "Redo", "Redo", NIL, "Redo (Ctrl+Y)" )
+
+   ::oToolBar:AddSeparator()
+
+
+   ::oToolBar:AddButton( {|| ::OnProjectBuild() }, "Build", "Build", NIL, "Build (F7)" )
+   ::oToolBar:AddButton( {|| ::OnProjectRebuild() }, "Rebuild", "Rebuild", NIL, "Rebuild" )
+   ::oToolBar:AddButton( {|| ::OnProjectClean() }, "Clean", "Clean", NIL, "Clean" )
+
+   ::oToolBar:AddSeparator()
+
+
+   ::oToolBar:AddButton( {|| ::OnRun() }, "Run", "Run", NIL, "Run (F5)" )
+   ::oToolBar:AddButton( {|| ::OnDebug() }, "Debug", "Debug", NIL, "Debug (F8)" )
+   ::oToolBar:AddButton( {|| ::OnStop() }, "Stop", "Stop", NIL, "Stop (Shift+F5)" )
+
+   ::oToolBar:AddSeparator()
+
+
+   ::oToolBar:AddButton( {|| ::OnNavigateBack() }, "Back", "Back", NIL, "Navigate Backward" )
+   ::oToolBar:AddButton( {|| ::OnNavigateForward() }, "Forward", "Forward", NIL, "Navigate Forward" )
+
+RETURN .T.
+
+static FUNCTION UIStudioMainWindow_CreateStatusBar( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+
+
+   LOCAL aWidths := { 200, 100, 80, 100, 80, -1 }
+   LOCAL aPrompts := { "Ready", "Ln 1, Col 1", "UTF-8", "Windows (CRLF)", "Debug", "MSVC x64" }
+
+   ::oStatusBar := TStatusBar():New( Self, "", aWidths, aPrompts, .F. )
+
+RETURN .T.
+
+static FUNCTION UIStudioMainWindow_CreateLayout( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   LOCAL nTreeW := GetAppState():GetTreeWidth()
+   LOCAL nOutH  := GetAppState():GetOutputHeight()
+   LOCAL nBarH  := 32
+   LOCAL nStatusH := 24
+   LOCAL nWindowH := 900
+   LOCAL nClientH := nWindowH - nBarH - nStatusH
+   LOCAL nClientW := 1400
+
+
+   ::oProjectTree := ProjectTree():New( 0, 0, nTreeW, 100, Self, {|oSelf| ::OnProjectTreeSelectionChange( oSelf ) } )
+   ::oProjectTree:bOnFileActivate := { | cFile | ::OnProjectTreeFileActivate( cFile ) }
+   ::oProjectTree:Activate()
+
+
+   ::oEditorTabs := EditorTabs():New( nTreeW, 0, 100, 100, Self )
+   ::oEditorTabs:Activate()
+
+
+   ::oEditorTabs:bOnTabChange := {|nTab| ::OnEditorTabChange( nTab ) }
+
+
+   ::oOutputPanel := OutputPanel():New( 0, 100, 100, nOutH, Self )
+   ::oOutputPanel:Activate()
+
+
+
+
+
+
+   ::oSplitterV := TSplitter():New( 0, nTreeW, .T., { ::oProjectTree }, .T., { ::oEditorTabs }, .T.,  {|| 0 }, {|| 0 }, Self, {|nPos| ::OnSplitterVMove( nPos ) },  4, 100, .F., .F. )
+    ::oSplitterV:Activate()
+
+
+
+
+
+    ::oSplitterH := TSplitter():New( nClientH - nOutH, 0, .F., { ::oEditorTabs }, .T., { ::oOutputPanel }, .T.,  {|| 0 }, {|| 0 }, Self, {|nPos| ::OnSplitterHMove( nPos ) },  100, 4, .F., .F. )
+    ::oSplitterH:Activate()
+
+
+
+
+
+
+    ::oSplitterV:bChange := {|nPos| ::OnSplitterVMove( ::oSplitterV:nFirst ) }
+    ::oSplitterH:bChange := {|nPos| ::OnSplitterHMove( ::oSplitterH:nFirst ) }
+
+RETURN .T.
+
+static FUNCTION UIStudioMainWindow_ConnectEvents( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+
+
+
+
+
+   ::bResized := {|nSizeType, nWidth, nHeight| ::OnSize( nSizeType, nWidth, nHeight ) }
+   ::bValid := {|oSelf| ::OnClose() }
+   ::bGotFocus := {|| ::OnActivate() }
+   ::bLostFocus := {|| ::OnDeactivate() }
+RETURN NIL
+
+
+
+
+
+static FUNCTION UIStudioMainWindow_OnSize( nSizeType, nW, nH ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   LOCAL nBarH := 0
+   LOCAL nStatusH := 24
+   LOCAL nClientW, nClientH
+   LOCAL nTreeW := ::oProjectTree:nRight - ::oProjectTree:nLeft
+   LOCAL nOutH := ::oOutputPanel:nBottom - ::oOutputPanel:nTop
+   LOCAL nSplitterV := ::oSplitterV:nLeft
+   LOCAL nSplitterH := ::oSplitterH:nTop
+
+   IF ::oToolBar:hWnd <> 0
+      nBarH := ::oToolBar:nBottom - ::oToolBar:nTop
+   ENDIF
+
+   ::oToolBar:SetPos( 0, 0, nW, nBarH )
+
+   nClientW := nW
+   nClientH := nH - nBarH - 24
+
+   ::oProjectTree:SetPos( 0, 0, nSplitterV, nClientH - nOutH - 4 )
+   ::oSplitterV:SetPos( nSplitterV, 0, 4, nClientH )
+   ::oEditorTabs:SetPos( nSplitterV + 4, 0, nClientW - nSplitterV - 4, nClientH - nOutH - 4 )
+   ::oSplitterH:SetPos( 0, nClientH - nOutH, nClientW, 4 )
+   ::oOutputPanel:SetPos( 0, nClientH - nOutH + 4, nClientW, nOutH )
+   ::oStatusBar:SetPos( 0, nH - 24, nW, 24 )
+
+   IF ::nActiveEditor > 0 .AND. ::nActiveEditor <= Len( ::aOpenEditors )
+      ::aOpenEditors[ ::nActiveEditor ]:OnResize()
+   ENDIF
+
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnSplitterVMove( nPos ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   GetAppState():SetTreeWidth( ::oSplitterV:nFirst )
+   ::OnSize( 0, ::nRight - ::nLeft, ::nBottom - ::nTop )
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnSplitterHMove( nPos ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   LOCAL nClientH := ( ::nBottom - ::nTop ) - 24 - ( ::oToolBar:nBottom - ::oToolBar:nTop )
+   GetAppState():SetOutputHeight( nClientH - ::oSplitterH:nFirst - 4 )
+   ::OnSize( 0, ::nRight - ::nLeft, ::nBottom - ::nTop )
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnClose( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   LOCAL i
+
+   FOR i := 1 TO Len( ::aOpenEditors )
+      IF ::aOpenEditors[i]:IsModified()
+         IF !MsgYesNo( "Hay archivos sin guardar. ¿Salir de todos modos?", "UIStudio" )
+            RETURN .F.
+         ENDIF
+         EXIT
+      ENDIF
+   NEXT
+
+
+   GetAppState():SaveConfig()
+
+RETURN .T.
+
+static FUNCTION UIStudioMainWindow_OnActivate( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   ::UpdateStatusBar()
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnDeactivate( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+RETURN NIL
+
+
+
+
+
+static FUNCTION UIStudioMainWindow_OnFileNew( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   ::NewEditorTab( "" )
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnFileOpen( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   LOCAL cFile := cGetFile( "Harbour Files (*.prg,*.ch,*.hbp,*.uip)|*.prg;*.ch;*.hbp;*.uip|All Files (*.*)|*.*", "Open File" )
+   IF !Empty( cFile )
+      ::OpenFile( cFile )
+   ENDIF
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnFileRecent( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   LOCAL aMRU := GetAppState():GetMRUFiles()
+   LOCAL cFile
+
+   IF Empty( aMRU )
+      MsgInfo( "No hay archivos recientes", "UIStudio" )
+      RETURN NIL
+   ENDIF
+
+
+   cFile := aMRU[ Len( aMRU ) ]
+   IF File( cFile )
+      ::OpenFile( cFile )
+   ENDIF
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnFileClose( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   IF ::nActiveEditor > 0
+      ::CloseEditorTab( ::nActiveEditor )
+   ENDIF
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnFileCloseAll( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   LOCAL i
+   FOR i := Len( ::aOpenEditors ) TO 1 STEP -1
+      ::CloseEditorTab( i )
+   NEXT
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnFileSave( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   IF ::nActiveEditor > 0
+      ::aOpenEditors[ ::nActiveEditor ]:Save()
+   ENDIF
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnFileSaveAs( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   IF ::nActiveEditor > 0
+      ::aOpenEditors[ ::nActiveEditor ]:SaveAs()
+   ENDIF
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnFileSaveAll( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   LOCAL i
+   FOR i := 1 TO Len( ::aOpenEditors )
+      IF ::aOpenEditors[i]:IsModified()
+         ::aOpenEditors[i]:Save()
+      ENDIF
+   NEXT
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnFileExit( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   ::Close()
+RETURN NIL
+
+
+
+
+
+static FUNCTION UIStudioMainWindow_OnEditUndo( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   IF ::nActiveEditor > 0
+      ::aOpenEditors[ ::nActiveEditor ]:Undo()
+   ENDIF
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnEditRedo( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   IF ::nActiveEditor > 0
+      ::aOpenEditors[ ::nActiveEditor ]:Redo()
+   ENDIF
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnEditCut( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   IF ::nActiveEditor > 0
+      ::aOpenEditors[ ::nActiveEditor ]:Cut()
+   ENDIF
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnEditCopy( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   IF ::nActiveEditor > 0
+      ::aOpenEditors[ ::nActiveEditor ]:Copy()
+   ENDIF
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnEditPaste( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   IF ::nActiveEditor > 0
+      ::aOpenEditors[ ::nActiveEditor ]:Paste()
+   ENDIF
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnEditDelete( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   IF ::nActiveEditor > 0
+      ::aOpenEditors[ ::nActiveEditor ]:Clear()
+   ENDIF
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnEditSelectAll( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   IF ::nActiveEditor > 0
+      ::aOpenEditors[ ::nActiveEditor ]:SelectAll()
+   ENDIF
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnEditFind( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   IF ::nActiveEditor > 0
+      ::aOpenEditors[ ::nActiveEditor ]:ShowFindDialog()
+   ENDIF
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnEditFindNext( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   IF ::nActiveEditor > 0
+      ::aOpenEditors[ ::nActiveEditor ]:FindNext()
+   ENDIF
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnEditFindPrev( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   IF ::nActiveEditor > 0
+      ::aOpenEditors[ ::nActiveEditor ]:FindPrev()
+   ENDIF
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnEditReplace( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   IF ::nActiveEditor > 0
+      ::aOpenEditors[ ::nActiveEditor ]:ShowReplaceDialog()
+   ENDIF
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnEditToggleComment( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   IF ::nActiveEditor > 0
+      ::aOpenEditors[ ::nActiveEditor ]:ToggleComment()
+   ENDIF
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnEditAutoComplete( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   IF ::nActiveEditor > 0
+      ::aOpenEditors[ ::nActiveEditor ]:TriggerAutoComplete()
+   ENDIF
+RETURN NIL
+
+
+
+
+
+static FUNCTION UIStudioMainWindow_OnSearchInFiles( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   MsgInfo( "Buscar en archivos - Por implementar", "UIStudio" )
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnReplaceInFiles( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   MsgInfo( "Reemplazar en archivos - Por implementar", "UIStudio" )
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnGoToLine( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   IF ::nActiveEditor > 0
+      ::aOpenEditors[ ::nActiveEditor ]:ShowGoToLineDialog()
+   ENDIF
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnGoToDefinition( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   MsgInfo( "Ir a definición - Requiere LSP/Parser", "UIStudio" )
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnFindReferences( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   MsgInfo( "Buscar referencias - Requiere LSP/Parser", "UIStudio" )
+RETURN NIL
+
+
+
+
+
+static FUNCTION UIStudioMainWindow_OnViewProjectExplorer( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   ::oProjectTree:ToggleVisible()
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnViewOutputPanel( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   ::oOutputPanel:ToggleVisible()
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnViewErrorList( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   ::oOutputPanel:ShowErrorList()
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnViewToolbars( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   MsgInfo( "Configurar toolbars - Por implementar", "UIStudio" )
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnViewStatusBar( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   ::oStatusBar:ToggleVisible()
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnToggleDarkMode( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   GetAppState():SetDarkMode( !GetAppState():IsDarkMode() )
+   ::ApplyDarkMode( GetAppState():IsDarkMode() )
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_ApplyDarkMode( lDark ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   MsgInfo( "Dark mode toggle - Por implementar completamente", "UIStudio" )
+RETURN NIL
+
+
+
+
+
+static FUNCTION UIStudioMainWindow_OnProjectNew( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   ::NewProject()
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnProjectOpen( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   LOCAL cFile := cGetFile( "UIStudio Project (*.uip)|*.uip|Harbour Project (*.hbp)|*.hbp|All Files (*.*)|*.*", "Open Project" )
+   IF !Empty( cFile )
+      ::OpenProject( cFile )
+   ENDIF
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnProjectRecent( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   LOCAL aMRU := GetAppState():GetMRUProjects()
+   LOCAL cFile
+
+   IF Empty( aMRU )
+      MsgInfo( "No hay proyectos recientes", "UIStudio" )
+      RETURN NIL
+   ENDIF
+
+   cFile := aMRU[ Len( aMRU ) ]
+   IF File( cFile )
+      ::OpenProject( cFile )
+   ENDIF
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnProjectAddFile( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   LOCAL cFile := cGetFile( "Harbour Files (*.prg,*.ch,*.hbp,*.uip)|*.prg;*.ch;*.hbp;*.uip|All Files (*.*)|*.*", "Add File to Project" )
+   IF !Empty( cFile )
+      ::AddFileToProject( cFile )
+   ENDIF
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnProjectAddExisting( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   LOCAL cFile := cGetFile( "All Files (*.*)|*.*", "Add Existing File to Project" )
+   IF !Empty( cFile )
+      ::AddFileToProject( cFile )
+   ENDIF
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnProjectRemoveFile( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   IF ::nActiveEditor > 0
+      ::RemoveFileFromProject( ::aOpenEditors[ ::nActiveEditor ]:cFileName )
+   ENDIF
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnProjectOptions( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   MsgInfo( "Opciones del proyecto - Por implementar", "UIStudio" )
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnProjectBuild( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   ::BuildProject( .F. )
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnProjectRebuild( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   ::BuildProject( .T. )
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnProjectClean( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   ::CleanProject()
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnSetStartupProject( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   MsgInfo( "Establecer proyecto de inicio - Por implementar", "UIStudio" )
+RETURN NIL
+
+
+
+
+
+static FUNCTION UIStudioMainWindow_OnRun( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   ::RunProject( .F. )
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnRunNoDebug( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   ::RunProject( .F. )
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnDebug( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   ::RunProject( .T. )
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnToggleBreakpoint( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   IF ::nActiveEditor > 0
+      ::aOpenEditors[ ::nActiveEditor ]:ToggleBreakpoint()
+   ENDIF
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnStepOver( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   MsgInfo( "Step Over - Requiere debugger", "UIStudio" )
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnStepInto( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   MsgInfo( "Step Into - Requiere debugger", "UIStudio" )
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnStepOut( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   MsgInfo( "Step Out - Requiere debugger", "UIStudio" )
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnStop( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   MsgInfo( "Stop - Requiere debugger", "UIStudio" )
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnBreakpoints( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   MsgInfo( "Breakpoints - Por implementar", "UIStudio" )
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnWatch( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   MsgInfo( "Watch - Por implementar", "UIStudio" )
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnCallStack( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   MsgInfo( "Call Stack - Por implementar", "UIStudio" )
+RETURN NIL
+
+
+
+
+
+static FUNCTION UIStudioMainWindow_OnOptions( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   MsgInfo( "Opciones - Por implementar", "UIStudio" )
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnEditorColors( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   MsgInfo( "Colores del editor - Por implementar", "UIStudio" )
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnKeyboardShortcuts( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   MsgInfo( "Atajos de teclado - Por implementar", "UIStudio" )
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnCommandLine( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   MsgInfo( "Línea de comandos - Por implementar", "UIStudio" )
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnExternalTools( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   MsgInfo( "Herramientas externas - Por implementar", "UIStudio" )
+RETURN NIL
+
+
+
+
+
+static FUNCTION UIStudioMainWindow_OnWindowNext( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   ::NextEditorTab()
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnWindowPrev( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   ::PrevEditorTab()
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnWindowCloseAll( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   ::OnFileCloseAll()
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnWindowList( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   MsgInfo( "Lista de ventanas - Por implementar", "UIStudio" )
+RETURN NIL
+
+
+
+
+
+static FUNCTION UIStudioMainWindow_OnHelpDoc( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   hb_Run( "https://github.com/harbour/core/wiki" )
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnHelpHarbour( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   hb_Run( "https://harbour.github.io/doc/" )
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnHelpFiveWin( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   hb_Run( "https://www.fivetechsoft.com/english/products/fwh.htm" )
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnAbout( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+
+
+
+   MsgInfo( "UIStudio" + " " + "0.1.0-alpha" + Chr(13)+Chr(10) +  "Copyright (c) 2026" + Chr(13)+Chr(10) + Chr(13)+Chr(10) +  "IDE para Harbour y FiveWin 64-bit" + Chr(13)+Chr(10) +  "Basado en FiveWin + Scintilla", "UIStudio" + " - Acerca de" )
+RETURN NIL
+
+
+
+
+
+static FUNCTION UIStudioMainWindow_OnNavigateBack( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   MsgInfo( "Navegar atrás - Por implementar", "UIStudio" )
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnNavigateForward( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   MsgInfo( "Navegar adelante - Por implementar", "UIStudio" )
+RETURN NIL
+
+
+
+
+
+static FUNCTION UIStudioMainWindow_NewEditorTab( cFileName ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   LOCAL oEditor := EditorControl():New( ::oEditorTabs )
+   LOCAL nTab := ::oEditorTabs:AddTab( oEditor, IIf(Empty(cFileName),"Untitled.prg",cFileName), cFileName )
+
+   AAdd( ::aOpenEditors, oEditor )
+   ::nActiveEditor := Len( ::aOpenEditors )
+
+
+
+   oEditor:Configure( GetAppState() )
+
+   IF !Empty( cFileName )
+      oEditor:OpenFile( cFileName )
+      GetAppState():AddMRUFile( cFileName )
+   ENDIF
+
+   ::UpdateWindowMenu()
+RETURN oEditor
+
+static FUNCTION UIStudioMainWindow_OpenFile( cFileName ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   LOCAL i, oEditor
+
+   FOR i := 1 TO Len( ::aOpenEditors )
+      IF Upper( ::aOpenEditors[i]:cFileName ) == Upper( cFileName )
+         ::oEditorTabs:SetActiveTab( i )
+         ::aOpenEditors[i]:SetFocus()
+         RETURN ::aOpenEditors[i]
+      ENDIF
+   NEXT
+
+   RETURN ::NewEditorTab( cFileName )
+
+static FUNCTION UIStudioMainWindow_CloseEditorTab( nIndex ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   LOCAL oEditor, nChoice
+
+   IF nIndex < 1 .OR. nIndex > Len( ::aOpenEditors )
+      RETURN .F.
+   ENDIF
+
+   oEditor := ::aOpenEditors[ nIndex ]
+
+   IF oEditor:IsModified()
+      nChoice := MsgYesNoCancel( "¿Guardar cambios en " + oEditor:GetTabTitle() + "?", "UIStudio" )
+      IF nChoice == 0
+         RETURN .F.
+      ELSEIF nChoice == 1
+         IF !oEditor:Save()
+            RETURN .F.
+         ENDIF
+      ENDIF
+   ENDIF
+
+
+   ::oEditorTabs:RemoveTab( nIndex )
+   ADel( ::aOpenEditors, nIndex )
+
+
+   ::nActiveEditor := ::oEditorTabs:nActiveTab
+
+   IF Len( ::aOpenEditors ) > 0
+      ::aOpenEditors[ ::nActiveEditor ]:SetFocus()
+   ELSE
+      ::nActiveEditor := 0
+   ENDIF
+
+   ::UpdateWindowMenu()
+RETURN .T.
+
+static FUNCTION UIStudioMainWindow_NextEditorTab( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   LOCAL nNext
+
+   IF Len( ::aOpenEditors ) > 1
+      nNext := ::oEditorTabs:nActiveTab + 1
+      IF nNext > Len( ::aOpenEditors )
+         nNext := 1
+      ENDIF
+      ::oEditorTabs:SetActiveTab( nNext )
+   ENDIF
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_PrevEditorTab( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   LOCAL nPrev
+
+   IF Len( ::aOpenEditors ) > 1
+      nPrev := ::oEditorTabs:nActiveTab - 1
+      IF nPrev < 1
+         nPrev := Len( ::aOpenEditors )
+      ENDIF
+      ::oEditorTabs:SetActiveTab( nPrev )
+   ENDIF
+RETURN NIL
+
+
+
+
+
+static FUNCTION UIStudioMainWindow_OnEditorTabChange( nTab ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   ::nActiveEditor := nTab
+
+   ::UpdateStatusBar()
+RETURN NIL
+
+
+
+
+
+static FUNCTION UIStudioMainWindow_OnProjectTreeSelectionChange( oTree ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+
+
+   LOCAL oItem := oTree:GetSelected()
+
+   IF oItem <> NIL
+
+      ::UpdateStatusBar()
+   ENDIF
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnProjectTreeFileActivate( cFile ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+
+   IF File( cFile )
+      ::OpenFile( cFile )
+   ENDIF
+RETURN NIL
+
+
+
+
+
+static FUNCTION UIStudioMainWindow_OpenProject( cFile ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   LOCAL oLoader := ProjectLoader():New()
+   LOCAL oProject
+
+
+   LOCAL cExt := Upper( GetFileExt( cFile ) )
+
+   IF cExt == "UIP"
+      oProject := ProjectLoader():LoadUIP( cFile )
+   ELSEIF cExt == "HBP"
+      oProject := ProjectLoader():LoadHBP( cFile )
+   ELSE
+      MsgStop( "Formato de proyecto no soportado: " + cExt, "UIStudio" )
+      RETURN NIL
+   ENDIF
+
+   IF oProject == NIL
+      MsgStop( "Error cargando proyecto: " + ProjectLoader():GetLastError(), "UIStudio" )
+      RETURN NIL
+   ENDIF
+
+
+   ::CloseProject()
+
+
+   ::oProjectTree:LoadProject( oProject )
+
+
+   GetAppState():oProject := oProject
+   GetAppState():AddMRUProject( cFile )
+
+
+   ::SetTitle( oProject:GetName() )
+
+RETURN oProject
+
+
+
+
+
+static FUNCTION UIStudioMainWindow_NewProject( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   LOCAL cDir := cGetFile( "Carpeta del proyecto", "Nuevo Proyecto", , .T. )
+   LOCAL cName
+   LOCAL oProject
+
+   IF Empty( cDir )
+      RETURN NIL
+   ENDIF
+
+
+   cName := ::InputDialog( "Nombre del proyecto:", "Nuevo Proyecto", GetFileName( cDir ) )
+   IF Empty( cName )
+      RETURN NIL
+   ENDIF
+
+
+   oProject := Project():New( cDir, cName )
+
+
+   ::CloseProject()
+
+
+   ::oProjectTree:LoadProject( oProject )
+
+
+   GetAppState():oProject := oProject
+
+
+   ::SetTitle( oProject:GetName() )
+
+RETURN oProject
+
+
+
+
+
+static FUNCTION UIStudioMainWindow_SaveProject( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   LOCAL oProject := GetAppState():oProject
+
+   IF oProject == NIL
+      RETURN ::SaveProjectAs()
+   ENDIF
+
+   IF !oProject:Save()
+      MsgStop( "Error guardando proyecto", "UIStudio" )
+      RETURN .F.
+   ENDIF
+
+   MsgInfo( "Proyecto guardado: " + oProject:cFileName, "UIStudio" )
+RETURN .T.
+
+static FUNCTION UIStudioMainWindow_SaveProjectAs( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   LOCAL oProject := GetAppState():oProject
+   LOCAL cFile := cGetFile( "UIStudio Project (*.uip)|*.uip", "Guardar Proyecto Como" )
+
+   IF Empty( cFile )
+      RETURN .F.
+   ENDIF
+
+   IF oProject == NIL
+      RETURN .F.
+   ENDIF
+
+   IF !oProject:SaveAs( cFile )
+      MsgStop( "Error guardando proyecto: " + cFile, "UIStudio" )
+      RETURN .F.
+   ENDIF
+
+   GetAppState():AddMRUProject( cFile )
+   MsgInfo( "Proyecto guardado como: " + cFile, "UIStudio" )
+RETURN .T.
+
+
+
+
+
+static FUNCTION UIStudioMainWindow_CloseProject( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   LOCAL oProject := GetAppState():oProject
+   LOCAL i, nChoice
+
+   IF oProject == NIL
+      RETURN .T.
+   ENDIF
+
+
+   FOR i := 1 TO Len( ::aOpenEditors )
+      IF ::aOpenEditors[ i ]:IsModified()
+         nChoice := MsgYesNoCancel( "Hay archivos sin guardar. ¿Guardar antes de cerrar?", "UIStudio" )
+         IF nChoice == 0
+            RETURN .F.
+         ELSEIF nChoice == 1
+            ::OnFileSaveAll()
+         ENDIF
+         EXIT
+      ENDIF
+   NEXT
+
+
+   ::OnFileCloseAll()
+
+
+   ::oProjectTree:LoadProject( NIL )
+
+
+   GetAppState():oProject := NIL
+
+
+   ::SetTitle( "UIStudio" )
+
+RETURN .T.
+
+
+
+
+
+static FUNCTION UIStudioMainWindow_AddFileToProject( cFile ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   LOCAL oProject := GetAppState():oProject
+
+   IF oProject == NIL
+      MsgStop( "No hay proyecto abierto", "UIStudio" )
+      RETURN .F.
+   ENDIF
+
+
+   IF oProject:HasFile( cFile )
+      MsgInfo( "El archivo ya está en el proyecto", "UIStudio" )
+      RETURN .T.
+   ENDIF
+
+
+   IF !File( cFile )
+      MsgStop( "El archivo no existe: " + cFile, "UIStudio" )
+      RETURN .F.
+   ENDIF
+
+
+   oProject:AddFile( cFile )
+
+
+   ::oProjectTree:LoadProject( GetAppState():oProject )
+
+   MsgInfo( "Archivo agregado al proyecto: " + GetFileName( cFile ), "UIStudio" )
+RETURN .T.
+
+
+
+
+
+static FUNCTION UIStudioMainWindow_RemoveFileFromProject( cFile ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   LOCAL oProject := GetAppState():oProject
+   LOCAL i
+
+   IF oProject == NIL
+      MsgStop( "No hay proyecto abierto", "UIStudio" )
+      RETURN .F.
+   ENDIF
+
+
+   IF !oProject:HasFile( cFile )
+      MsgInfo( "El archivo no está en el proyecto", "UIStudio" )
+      RETURN .T.
+   ENDIF
+
+
+   FOR i := 1 TO Len( ::aOpenEditors )
+      IF Upper( ::aOpenEditors[ i ]:cFileName ) == Upper( cFile )
+         ::CloseEditorTab( i )
+         EXIT
+      ENDIF
+   NEXT
+
+
+   oProject:RemoveFile( cFile )
+
+
+   ::oProjectTree:LoadProject( GetAppState():oProject )
+
+   MsgInfo( "Archivo quitado del proyecto: " + GetFileName( cFile ), "UIStudio" )
+RETURN .T.
+
+static FUNCTION UIStudioMainWindow_BuildProject( lRebuild ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   LOCAL oBuild := BuildEngine():New( GetAppState():oProject, GetAppState():GetDefaultProfile() )
+
+   ::oOutputPanel:Clear()
+   ::oOutputPanel:AddLine( "=== Building " + If(lRebuild,"Rebuild","Build") + " ===", 3 )
+
+   oBuild:bOnOutput := {|cLine| ::oOutputPanel:AddLine( cLine, 3 ) }
+   oBuild:bOnComplete := {|lSuccess| ::OnBuildComplete( lSuccess ) }
+
+   IF lRebuild
+      oBuild:RunRebuild()
+   ELSE
+      oBuild:Run()
+   ENDIF
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_OnBuildComplete( lSuccess ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   IF lSuccess
+      ::oOutputPanel:AddLine( "=== Build succeeded ===", 0 )
+      ::oStatusBar:PANELS[1] := "Build succeeded"
+   ELSE
+      ::oOutputPanel:AddLine( "=== Build failed ===", 2 )
+      ::oStatusBar:PANELS[1] := "Build failed"
+      ::oOutputPanel:ShowErrorList()
+   ENDIF
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_CleanProject( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   MsgInfo( "Clean project - Por implementar", "UIStudio" )
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_RunProject( lDebug ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   MsgInfo( "Run project - Por implementar (requiere build exitoso)", "UIStudio" )
+RETURN NIL
+
+
+
+
+
+static FUNCTION UIStudioMainWindow_UpdateStatusBar( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   LOCAL oEditor
+
+   IF ::nActiveEditor > 0 .AND. ::nActiveEditor <= Len( ::aOpenEditors )
+      oEditor := ::aOpenEditors[ ::nActiveEditor ]
+      ::oStatusBar:SetPartText( 2, "Ln " + Str( oEditor:GetCurrentLine() ) + ", Col " + Str( oEditor:GetCurrentColumn() ) )
+      ::oStatusBar:SetPartText( 3, oEditor:GetEncoding() )
+      ::oStatusBar:SetPartText( 4, oEditor:GetEOLMode() )
+   ENDIF
+
+   ::oStatusBar:SetPartText( 5, GetAppState():GetDefaultProfile() )
+   ::oStatusBar:SetPartText( 6, Upper( GetAppState():GetDefaultCompiler() ) + " " + Upper( GetAppState():GetDefaultArch() ) )
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_UpdateWindowMenu( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+RETURN NIL
+
+
+
+
+
+static FUNCTION UIStudioMainWindow_GetActiveEditor( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+   IF ::nActiveEditor > 0 .AND. ::nActiveEditor <= Len( ::aOpenEditors )
+      RETURN ::aOpenEditors[ ::nActiveEditor ]
+   ENDIF
+RETURN NIL
+
+static FUNCTION UIStudioMainWindow_GetProjectTree( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+RETURN ::oProjectTree
+
+static FUNCTION UIStudioMainWindow_GetOutputPanel( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+RETURN ::oOutputPanel
+
+static FUNCTION UIStudioMainWindow_GetEditorTabs( ) ; local Self AS CLASS UIStudioMainWindow := QSelf() AS CLASS UIStudioMainWindow
+RETURN ::oEditorTabs

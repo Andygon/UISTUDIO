@@ -1,0 +1,100 @@
+﻿<!DOCTYPE html>
+
+<html>
+	
+<head>
+	<title>Sorting and Searching</title>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="description" content="" />
+    <meta name="generator" content="HelpNDoc Personal Edition 8.3.1.337" />
+	
+	
+	
+	<link type="text/css" rel="stylesheet" media="all" href="css/reset.css" />
+	<link type="text/css" rel="stylesheet" media="all" href="css/base.css" />
+	<link type="text/css" rel="stylesheet" media="all" href="css/hnd.css" />
+	<!--[if lte IE 8]>
+		<link type="text/css" rel="stylesheet" media="all" href="css/ielte8.css" />
+	<![endif]-->
+
+	<style type="text/css">
+		#topic_header
+		{
+			background-color: #EFEFEF;
+		}
+	</style>
+
+	
+
+	<script type="text/javascript" src="js/chmRelative.js"></script>
+	
+	
+</head>
+
+<body>
+
+
+
+	
+		<div id="topic_header">
+			<div id="topic_header_content">
+				<h1>Sorting and Searching</h1>
+				
+				
+				<div id="topic_breadcrumb">
+					<a href="RowsetObject.htm">Rowset Object</a> &rsaquo;&rsaquo; 
+				</div>
+				
+			</div>
+			
+			<div id="topic_header_nav">
+				
+				
+				<a href="RowsetObject.htm"><img src="img/arrow_up.png" alt="Parent"/></a>
+				
+				
+				
+				<a href="Navigationmethodsanddatas.htm"><img src="img/arrow_left.png" alt="Previous"/></a>
+				
+				
+				
+				<a href="FilteringRowSet.htm"><img src="img/arrow_right.png" alt="Next"/></a>
+				
+				
+			</div>
+			
+			<div class="clear"></div>
+		</div>
+	
+	
+	<div id="topic_content">
+		
+<p class="rvps2"><span class="rvts11">Sorting is done totally in the memory of the client PC, whether or not the connection is still alive. Toggling ascend and descend orders does not involve any physical sorting but only reverses the direction of navigation logic. This makes it instantaneous.</span><br/><span class="rvts11"></span><br/><span class="rvts11">Other libs read the complete data again from the server altering the ORDER BY clause. This may have performance implications on slow and remote connections.</span><br/><span class="rvts11"></span><br/><span class="rvts15">oRs:aSortSecs</span><span class="rvts11"> --&gt; { nSecs, nOrder } // time taken for last sort.</span><br/><span class="rvts15"></span><br/><span class="rvts15">METHODS:</span></p>
+<p class="rvps5"><span class="rvts15"></span><br/><span class="rvts11"></span><br/><span class="rvts15">OrdSetFocus</span><span class="rvts11">( cFieldName/nFieldNo ) --&gt; cOrder</span><br/><span class="rvts15">OrdSetFocus</span><span class="rvts11">( 0 ) --&gt; "" // Restores natural order (RecNo() order)</span><br/><span class="rvts15">SetOrder</span><span class="rvts11">( cFieldName/nFieldNo, uIgnored, lDesc ) --&gt; cOrder</span><br/><span class="rvts15">OrdDescend</span><span class="rvts11">( cFieldName/nFieldNo, uIgnored, lDesc ) --&gt; lDesc</span><br/><span class="rvts15">oRs:Sort</span><span class="rvts11"> := &lt;cFieldName&gt; &lt;ASC/DESC&gt;</span><br/><span class="rvts11"></span><br/><span class="rvts11">All these methods work similar to DBF and RecordSet.</span><br/><span class="rvts11">If the value of a sorted field is changed, the record is repositioned in the sort order immediately, without the need for resorting.</span><br/><span class="rvts11"></span><br/><span class="rvts15">oRs:Seek( uValue, [lSoft], [lWild] )</span><span class="rvts11"> - Works similar to DBF, except that if the value is not found the record pointer stays on curernt record and eof is not set</span><br/><span class="rvts11"></span><br/><span class="rvts15">oRs:OrdWildSeek( cWild, lFromCurRec, lReverse )</span><span class="rvts11">&nbsp;- Works similar to DBF</span><br/><span class="rvts11"></span><br/><span class="rvts15">oRs:Locate( cExprn )</span><span class="rvts11"> -&gt; &nbsp;lSuccess&nbsp;</span></p>
+<p class="rvps5"><span class="rvts11">Use DBF syntax for cExprn. if not found the record pointer is not changed.</span><br/><span class="rvts11">oRs:Locate()&nbsp;without parameters finds next match if earlier call was successful. This is similar to executing CONTINUE in DBF after LOCATE succeeded.</span><br/><span class="rvts11"></span><br/><span class="rvts11">Example:</span></p>
+<p class="rvps6"><span class="rvts18"></span><br/><span class="rvts11">oRs:Locate(&nbsp;"state = 'NY' .and. Age &gt; 50"&nbsp;)&nbsp;--&gt; lFound</span><br/><span class="rvts11">oRs:Locate()&nbsp;// locate next match</span><br/><span class="rvts6">&nbsp;</span></p>
+<p class="rvps2"><span class="rvts6"></span><span class="rvts6"></span></p>
+<p class="rvps4" style="clear: both;"><span class="rvts12">Created with the Personal Edition of HelpNDoc: </span><a class="rvts13" href="https://www.helpndoc.com/create-epub-ebooks">Free EPub producer</a></p>
+
+	</div>
+	
+	
+		<div id="topic_footer">
+
+			<div id="topic_footer_content">
+				Copyright &copy; &lt;Dates&gt; by &lt;Authors&gt;. All Rights Reserved.
+			</div>
+		</div>
+	
+
+	<div id="custom_footer"></div>
+
+	
+	
+
+	
+</body>
+	
+</html>
+

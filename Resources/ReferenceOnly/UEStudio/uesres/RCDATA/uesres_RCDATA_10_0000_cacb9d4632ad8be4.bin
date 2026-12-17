@@ -1,0 +1,33 @@
+﻿<!doctype html>
+
+<html lang="en">
+  <head>
+    <meta http-equiv="X-UA-Compatible" content="IE=9" />
+    <meta charset="utf-8">
+    <title>Not genuine software</title>
+    <script src="res:/JS/#1781"></script>
+    <script src="res:/JS/#1782"></script>
+    <link rel="stylesheet" href="res:/CSS/#1780">
+  </head>
+
+  <body>
+
+
+    <div id="lng_top">
+      <h1><span class="l_notGenuineTitle"></span></h1>
+      <h2><span class="l_notGenuineSubtitle"></span></h2>
+      <p><span class="l_notGenuineParagraphText"></span></p>
+    </div>
+    
+    <div id="lng_buttons">
+      <a href="https://www.ultraedit.com/genuine-software.html?utm_source=lng_uew&utm_medium=dialog&utm_campaign=lng&tsrc=r" id="lng_btn_key" class="lng_btn" target="_blank"><span class="l_btnResolve"></span></a>
+    </div>
+    
+    <div id="lng_links">
+      <a href="#" id="showLicenseDialog" class="lng_action"><span id="showLicenseDialogText" class="l_enterKey"></span></a>
+    </div>
+
+
+
+  </body>
+</html>

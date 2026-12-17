@@ -1,0 +1,105 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<script type="text/javascript" src="helpman_topicinit.js"></script>
+
+   <title>Graphs</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="Graphs" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+</head>
+<body style="margin:0px 0px 0px 0px; background:#FFFFE1;">
+
+
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%; background:#D4D0C8;">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <p class="p_Heading1"><span class="f_Heading1">Graphs</span></p>
+
+    </td>
+    <td style="text-align:right">
+     <span style="font-size:9pt">
+     <a href="introduction.htm">Top</a>&nbsp;
+     <a href="gets.htm">Previous</a>&nbsp;
+     <a href="group.htm">Next</a>
+     </span>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p><span class="f_Heading1">&nbsp;</span></p>
+<p><span style="font-weight: bold;">Creating a Graph&nbsp; from source code</span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 57px;">@ <span style="font-weight: bold;">&lt;nRow&gt;,</span> <span style="font-weight: bold;">&lt;nCol&gt;</span> <span style="color: #0000ff;">GRAPH</span> [ <span style="font-weight: bold;">&lt;oGraph&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ OF | WINDOW | DIALOG <span style="font-weight: bold;">&lt;oWnd&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ SIZE <span style="font-weight: bold;">&lt;nWidth&gt;,</span> <span style="font-weight: bold;">&lt;nHeight&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ TITLE <span style="font-weight: bold;">&lt;cTitle&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ PIXEL ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ 3D ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ XGRID ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ YGRID ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ XVALUES ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ YVALUES ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ POPUP ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ LEGENDS ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ TYPE <span style="font-weight: bold;">&lt;nType&gt;</span> ]</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold;">Creating a Graph&nbsp; from resources</span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">REDEFINE GRAPH</span> [ <span style="font-weight: bold;">&lt;oGraph&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ ID <span style="font-weight: bold;">&lt;nId&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ OF | WINDOW | DIALOG <span style="font-weight: bold;">&lt;oWnd&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ TITLE <span style="font-weight: bold;">&lt;cTitle&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ 3D ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ XGRID ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ YGRID ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ XVALUES ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ YVALUES ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ POPUP ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ LEGENDS ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ TYPE <span style="font-weight: bold;">&lt;nType&gt;</span> ]</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold;">Adding series to a Graph</span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">ADD SERIE TO</span> <span style="font-weight: bold;">&lt;oGraph&gt;</span> ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ SERIE <span style="font-weight: bold;">&lt;aSerie&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ LEGEND <span style="font-weight: bold;">&lt;cLegend&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ COLOR <span style="font-weight: bold;">&lt;nClr&gt;</span> ]</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold;">Setting labels of a Graph</span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">SET Y LABELS OF</span> <span style="font-weight: bold;">&lt;oGraph&gt;</span> <span style="color: #0000ff;">TO</span> <span style="font-weight: bold;">&lt;ayLabels&gt;</span></p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nRow&gt;, &lt;nCol&gt; &nbsp; &nbsp; &nbsp; &nbsp;</span>The coordinates of the Graph. They mimic text mode coordinates.</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oGraph&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A reference to the Graph Object.</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oWnd&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The container window of the Graph.</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nWidth&gt;,&lt;nHeight&gt; &nbsp; &nbsp; &nbsp; &nbsp;</span>The dimensions of the Graph in pixels.</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cTitle&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The title of the Graph.</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nType&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The type of the Graph.</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nId&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The resource identifier of the Graph.</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;aSerie&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An array of values for the serie.</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cLegend&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The legend for the serie.</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nClr&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The color for the serie.</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;ayLabel&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An array of labels for the Y values of the Graph.</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold; color: #000080;">CLAUSES</span></p>
+<p><span style="font-weight: bold; color: #000080;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #800000;">PIXEL &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>To use pixel coordinates instead of Text coordinates.</p>
+<p><span style="font-weight: bold; color: #800000;">3D &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>To give 3D look to the Graph.</p>
+<p><span style="font-weight: bold; color: #800000;">XGRID &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>To show the X part of the grid.</p>
+<p><span style="font-weight: bold; color: #800000;">YGRID &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>To show the Y part of the grid.</p>
+<p><span style="font-weight: bold; color: #800000;">XVALUES &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>To show the X values.</p>
+<p><span style="font-weight: bold; color: #800000;">YVALUES &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>To show the Y values.</p>
+<p><span style="font-weight: bold; color: #800000;">POPUP &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>To show the Graph as a popup window.</p>
+<p><span style="font-weight: bold; color: #800000;">LEGENDS &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>To show the legends.</p>
+<p>&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

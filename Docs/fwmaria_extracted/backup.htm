@@ -1,0 +1,135 @@
+﻿<!DOCTYPE html>
+
+<html>
+	
+<head>
+	<title>Backup</title>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="description" content="" />
+    <meta name="generator" content="HelpNDoc Personal Edition 8.3.1.337" />
+	
+	
+	
+	<link type="text/css" rel="stylesheet" media="all" href="css/reset.css" />
+	<link type="text/css" rel="stylesheet" media="all" href="css/base.css" />
+	<link type="text/css" rel="stylesheet" media="all" href="css/hnd.css" />
+	<!--[if lte IE 8]>
+		<link type="text/css" rel="stylesheet" media="all" href="css/ielte8.css" />
+	<![endif]-->
+
+	<style type="text/css">
+		#topic_header
+		{
+			background-color: #EFEFEF;
+		}
+	</style>
+
+	
+
+	<script type="text/javascript" src="js/chmRelative.js"></script>
+	
+	
+</head>
+
+<body>
+
+
+
+	
+		<div id="topic_header">
+			<div id="topic_header_content">
+				<h1>Backup</h1>
+				
+				
+				<div id="topic_breadcrumb">
+					<a href="BackupandRestore.htm">Backup and Restore</a> &rsaquo;&rsaquo; 
+				</div>
+				
+			</div>
+			
+			<div id="topic_header_nav">
+				
+				
+				<a href="BackupandRestore.htm"><img src="img/arrow_up.png" alt="Parent"/></a>
+				
+				
+				
+				<a href="BackupandRestore.htm"><img src="img/arrow_left.png" alt="Previous"/></a>
+				
+				
+				
+				<a href="Restore.htm"><img src="img/arrow_right.png" alt="Next"/></a>
+				
+				
+			</div>
+			
+			<div class="clear"></div>
+		</div>
+	
+	
+	<div id="topic_content">
+		
+<p class="rvps2"><span class="rvts11">FWMariaConnection object provides 3 methods for backup and restore operations. As already mentioned, all features of FWH co-exist with other libraries like TMySql, TDolphin, etc and also ADO. Applications mainly relying on other libs can also use these methods for backup and restore.</span><br/><span class="rvts11"></span><br/><span class="rvts11">The backup/restore functions properly handle all types of fields, eg timestamps, autoincrement fields, memo fields with embedded CRLF and special characters, binary data like images, etc properly. Main purpose of backup/restore is to backup all objects of database with the ability to reconstruct the full database in case of need.</span></p>
+<p class="rvps2"><span class="rvts11"><br/></span></p>
+<p class="rvps2"><span class="rvts11">Backup of full database backsup Tables, Views, Triggers, Functions and Procedures. Restoring restores all these objects in proper order making it on par with other professional backup/restore tools.</span></p>
+<p class="rvps2"><span class="rvts6"><br/></span></p>
+<p class="rvps2"><span class="rvts6"><br/></span></p>
+<p class="rvps2"><span class="rvts11">For using these features we need to obtain a new FWH connection and close after use. In case the application is already connected using TMySql or ADO, it is very easy to open FWH Connection without providing user credentials again.</span></p>
+<p class="rvps5"><span class="rvts11"></span><br/><span class="rvts11">oFWCon := mysql_Connect( oAdoConObject ) // from ADO</span><br/><span class="rvts11">or</span><br/><span class="rvts11">oFWCon := mysql_Connect( oMySql ) // from TMySql</span><br/><span class="rvts11">or use the standard method of providing host,database,username,password</span></p>
+<p class="rvps2"><span class="rvts15"><br/></span></p>
+<p class="rvps2"><span class="rvts15">METHOD BackUp(&nbsp;[source],&nbsp;[dest],&nbsp;[bProgress],&nbsp;[nRecsInBatch],&nbsp;[nMaxBufperSQL]&nbsp;)</span></p>
+<p class="rvps2"><span class="rvts11"></span><br/><span class="rvts15">Parameters</span></p>
+<p class="rvps2"><span class="rvts6"><br/></span></p>
+<p class="rvps5"><span class="rvts15">Source&nbsp;</span></p>
+<p class="rvps6"><span class="rvts11">(a) Defaults to current database. Full database will be backedup</span><br/><span class="rvts11">(b) cDataBasename: If the parameter is a character value, it is considered as Database name and the full database is backedup.</span><br/><span class="rvts11">eg: oCn:BackUp( "fwh" )</span><br/><span class="rvts11">(c) aTables: If the parameter is an array, it is treated as list of tables in the current database and all the tables in the array are backedup.</span><br/><span class="rvts11"><br/></span></p>
+<p class="rvps5"><span class="rvts15">Destination</span></p>
+<p class="rvps6"><span class="rvts11">(a) Defaults to current folder</span><br/><span class="rvts11">(b) cFolderName: If the parameter is a character value without extension or terminated with '\', it is considered as folder name. The folder is created if it does not exist.</span><br/><span class="rvts11">(c) cFileName: If the parameter is a character value with extension, it is considered a file name. The file is created if does not exist and is overwritten if exists.</span></p>
+<p class="rvps6"><span class="rvts11"></span><br/><span class="rvts15">Notes:</span><br/><span class="rvts11">(a) &amp; (b): Saving to folder.</span><br/><span class="rvts11">The system is primarily designed for silent scheduled backups overnight. Depending on the date and time of backup, a sub-folder with the name of the weekday is created and the backup is saved with the name of the database and extention ".sql".</span></p>
+<p class="rvps6"><span class="rvts11"></span><br/><span class="rvts11">Example:</span><br/><span class="rvts11">oCn:Backup( "fwh", "c:\mybackups" ) --&gt; cBackupFilename</span><br/><span class="rvts11">Assuming that this command is executed silently every night, each day the backups are created as:</span></p>
+<p class="rvps9"><span class="rvts11"></span><br/><span class="rvts11">c:\mybackups\sunday\fwh.sql</span><br/><span class="rvts11">c:\mybackups\monday\fwh.sql, etc.</span></p>
+<p class="rvps9"><span class="rvts11"><br/></span></p>
+<p class="rvps6"><span class="rvts11">After one complete week, the previous week's file is overwritten. In other words, we always have one week's backup at any time. Since it is the general practice to run such a backup routine in the midnight around 00:00 hours or early small hours, the weekday name corresponds to the day before midnight.</span></p>
+<p class="rvps6"><span class="rvts11"></span><br/><span class="rvts11">Eg: Backup created at 5th August 2016 11:00 pm and also 6th August 2016 04:00 am are both saved to "friday" folder, indicating that the data is at the end of friday.</span></p>
+<p class="rvps6"><span class="rvts11"></span><br/><span class="rvts11">(c) Saving to a filename:</span><br/><span class="rvts11">This option is suited for adhoc backups of selected tables.</span><br/><span class="rvts11">Eg: oCn:Backup( { "states", "customer" }, "c:\mybackups\adhoc\stcust.bkp" )</span><br/><span class="rvts11"><br/></span></p>
+<p class="rvps5"><span class="rvts11"></span><br/><span class="rvts15">bProgress</span><span class="rvts11"> (optional)</span></p>
+<p class="rvps6"><span class="rvts11">If provided, this codeblck is evaluated for every table with table-name, serial-number, total-number-of-tables, time-in-seconds-from-start. It is generally not recommended to use this parameter since it only delays the process. On local host, even one million records table is saved within 5 seconds.</span></p>
+<p class="rvps5"><span class="rvts11"></span><br/><span class="rvts15">nRecsInBatch</span><span class="rvts11"> (optional)</span></p>
+<p class="rvps6"><span class="rvts11">Number of records per SQL. Default = 100 records.</span></p>
+<p class="rvps5"><span class="rvts11"></span><br/><span class="rvts15">nMaxBufperSQL</span><span class="rvts11"> (optional)</span></p>
+<p class="rvps6"><span class="rvts11">Maximum bytes in single SQL statement:&nbsp;Default = 4 MB.</span><br/><span class="rvts11"></span><br/><span class="rvts11">Notes: These two last parameters may be used keeping in view the max_packet_size permitted for the connection.</span><br/><span class="rvts11">In case the table contains a blob or text (large memo) field, the number of records per sql is internally reduced to only 1 and this can not be changed.</span></p>
+<p class="rvps6"><span class="rvts11"><br/></span></p>
+<p class="rvps5"><span class="rvts15">note: </span><span class="rvts11">BackUp() returns backup file name.</span></p>
+<p class="rvps6"><span class="rvts11"><br/></span></p>
+<p class="rvps6"><span class="rvts11"><br/></span></p>
+<p class="rvps2"><span class="rvts15">METHOD BackupIndex</span><span class="rvts11">( cBackupFile, [lView] )&nbsp;</span></p>
+<p class="rvps2"><span class="rvts11"><br/></span></p>
+<p class="rvps5"><span class="rvts11">Every backup file contains an index of the tables saved. The information can be obtained and viewed using this method. If the optional second parameter is .T., the information is displayed in a browse.</span></p>
+<p class="rvps5"><span class="rvts11"><br/></span></p>
+<p class="rvps5"><span class="rvts11">example:</span></p>
+<p class="rvps5"><img alt="Image" style="vertical-align: text-bottom;" src="lib/NewItem.png"></p>
+<p class="rvps5"><span class="rvts11"><br/></span></p>
+<p class="rvps2"><span class="rvts6"></span><span class="rvts6"></span></p>
+<p class="rvps4" style="clear: both;"><span class="rvts12">Created with the Personal Edition of HelpNDoc: </span><a class="rvts13" href="https://www.helpndoc.com">Free EPub and documentation generator</a></p>
+
+	</div>
+	
+	
+		<div id="topic_footer">
+
+			<div id="topic_footer_content">
+				Copyright &copy; &lt;Dates&gt; by &lt;Authors&gt;. All Rights Reserved.
+			</div>
+		</div>
+	
+
+	<div id="custom_footer"></div>
+
+	
+	
+
+	
+</body>
+	
+</html>
+

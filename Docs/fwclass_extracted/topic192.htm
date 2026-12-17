@@ -1,0 +1,202 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<html>
+<head>
+   <title>Activate</title>
+   <meta name="generator" content="Help & Manual">
+   <meta name="keywords" content="TWindow:Activate">
+</head>
+
+
+
+<body bgcolor="#FFFFE1">
+
+
+<table width="100%" border="0" cellspacing="0" cellpadding="2" bgcolor="#C0C0C0">
+  <tr>
+    <td align="left">
+      
+<span style="font-family:Courier New; font-size:12pt; color:#000000"><b>TWindow:Activate
+<br>
+</b></span>
+    </td>
+    <td align="right">
+     <font face="Arial" size="2">
+     <a href="twindow_methods.htm">Previous</a>&nbsp;
+     <a href="tacctable.htm">Top</a>&nbsp;
+     <a href="twindowaddcontrol.htm">Next</a>
+     </font>
+    </td>
+  </tr>
+</table>
+<br>
+
+
+<span style="font-family:Courier New; font-size:10pt; color:#000000">
+<br>
+Activates a Window
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax:
+<br>
+</b></span><span style="font-family:Courier New; font-size:10pt; color:#000000">
+<br>
+TWindow():Activate( cShow, bLClicked, bRClicked, bMoved, bResized, bPainted,; bKeyDown, bInit, bUp, bDown, bPgUp, bPgDown,; bLeft, bRight, bPgLeft, bPgRight, bValid, bDropFiles ) \\ Self  
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters:
+<br>
+
+<br>
+</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>&lt;cShow&gt; </b>This character string determines the 'visibility status'            of the window when it is displayed. It can be one of the following strings:
+<br>
+
+<br>
+"NORMAL" Show the window 'normal' ie with the size as defined by ::nTop, ::nLeft, ::nBottom, ::nRight. This is the default value.
+<br>
+
+<br>
+"ICONIZED" The window will be shown iconized on the desktop.
+<br>
+
+<br>
+"MAXIMIZED" Show the window in it largest possible size ie it will cover the entire screen.
+<br>
+
+<br>
+<b>&lt;bLClicked&gt; </b>This codeblock will be executed whenever there is a click of the left mouse button on the window. The codeblock will
+<br>
+be called with three parameters:
+<br>
+
+<br>
+&lt;nRow&gt; The pixel row where the mouse cursor was positioned when the mouse click occurred.
+<br>
+
+<br>
+&lt;nCol&gt; The pixel column where the mouse cursor was positioned when the mouse click  occurred.
+<br>
+
+<br>
+&lt;nKeyFlags&gt; Indicates which virtual keys are down and  if the right or the middle mouse button was pressed also.It can be a combination of the following values which have the following constant names in the MS-Windows API description::
+<br>
+
+<br>
+MK_RBUTTON&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2   The right mouse button was pressed also.
+<br>
+MK_SHIFT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4   The &lt;Shift&gt; key was pressed.
+<br>
+MK_CONTROL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8  the &lt;ctrl&gt; key was pressed.
+<br>
+MK_MBUTTON&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;16  The middle mouse button was pressed.
+<br>
+
+<br>
+<b>&lt;bRClicked&gt;</b> This codeblock will be executed whenever there is a click of the right mouse button on the window. The codeblock will be called with the same parameters as bLClicked
+<br>
+
+<br>
+<b>&lt;bMoved&gt;</b> Currently not used.
+<br>
+
+<br>
+<b>&lt;bResized&gt; </b>This code block will be called whenever a window is            resized. When &lt;bresized&gt; is called it will be passed two parameters:
+<br>
+
+<br>
+&lt;nWidth&gt; The new width of the window in pixels.
+<br>
+
+<br>
+&lt;nHeight&gt; The new height of the window in pixels.
+<br>
+
+<br>
+<b>&lt;bPainted&gt; </b>This code block will be called whenever the window is repainted (ie the window receives a WM_PAINT message from MS-Windows).  When &lt;bPainted&gt; is called it receives one parameter and that is a reference to the TWindow() object
+<br>
+
+<br>
+<b>&lt;bKeyDown&gt; </b>Whenever the window has focus and a NON-SYSTEM key is pressed (ie the &lt;Alt&gt; key was not pressed in conjunction with this key), this codeblock will be called. When &lt;bKeyDown&gt; is called it receives two parameters:
+<br>
+
+<br>
+&lt;nKey&gt; The virtual key code of the key.
+<br>
+
+<br>
+&lt;nFlags&gt; Specifies several internal values like repeat code and scan code. For more information about these values please read a MS-Windows APIdescription about the WM_KEYDOWN message.
+<br>
+
+<br>
+<b>&lt;bInit&gt;</b> This codeblock will be executed after the window is            displayed for the first time. It receives one parameter which is a reference to the tWindow object itself.
+<br>
+
+<br>
+<b>&lt;bUp&gt;</b>  Whenever the VSCROLL keyword is used when a TWindow() object is defined, this codeblock will be called when the 'up' arrow of the vertical scrollbar is clicked upon. It receives no parameters.
+<br>
+
+<br>
+<b>&lt;bDown&gt;</b> Whenever the VSCROLL keyword is used when a TWindow() object is defined, this codeblock will be called when the 'down' arrow of the vertical scrollbar is clicked upon. It receives no parameters.
+<br>
+
+<br>
+<b>&lt;bPgUp&gt;</b>  Whenever the VSCROLL keyword is used when a TWindow() object is defined, this codeblock will be called when the vertical scrollbar receives a 'pageup' message (ie the shaft of the scrollbar was clicked above the scrollbox).  It receives no parameters.
+<br>
+
+<br>
+<b>&lt;bPgDown&gt;</b> Whenever the VSCROLL keyword is used when a TWindow() object is defined, this codeblock will be called when the vertical scrollbar receives a 'pagedown' message (ie the shaft of the scrollbar was clicked above the scrollbox). It receives no parameters.
+<br>
+
+<br>
+<b>&lt;bLeft&gt;</b> Whenever the HSCROLL keyword is used when a TWindow() object is defined, this codeblock will be called when the 'left' arrow of the horizontal scrollbar is clicked upon. It receives no parameters.
+<br>
+
+<br>
+<b>&lt;bRight&gt;</b> Whenever the HSCROLL keyword is used when a TWindow() object is defined, this codeblock will be called when the 'right' arrow of the horizontal scrollbar is clicked upon. It receives no parameters.
+<br>
+
+<br>
+<b>&lt;bPgLeft&gt; </b>Whenever the HSCROLL keyword is used when a TWindow() object is defined, this codeblock will be called when the horizontal scrollbar receives a 'pageleft' message (ie the shaft of the scrollbar was clicked left of the scrollbox). It receives no parameters.
+<br>
+
+<br>
+
+<br>
+<b>&lt;bPgRight&gt; </b>Whenever the HSCROLL keyword is used when a TWindow() object is defined, this codeblock will be called when the vertical scrollbar receives a 'pageright' message (ie the shaft of the scrollbar was clicked to the right of the scrollbox).  It receives no parameters.
+<br>
+
+<br>
+<b>&lt;bValid&gt; </b>If this codeblock is passed it will be called whenever the window should be closed. &lt;bValid&gt; has to return a logical value to indicate whether or not the window is allowed to close.
+<br>
+
+<br>
+<b>&lt;bDropFiles&gt; </b>This codeblock is called whenever files are dropped on the window. When &lt;bDropFiles&gt; is called ir receives three parameters:
+<br>
+
+<br>
+&lt;nRow&gt; The row (in pixels) where the file(s)                               were dropped.
+<br>
+
+<br>
+&lt;nCol&gt; The column (in pixels) where the file(s) were dropped.
+<br>
+
+<br>
+&lt;aFileNames&gt;This array contains all the file names of the files that were dropped on the window.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Purpose:
+<br>
+</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">
+<br>
+Shows the window and start interacting with it. The Activate method starts the main application event loop if not already working.
+<br>
+
+<br>
+</span></span></span>
+
+</body>
+</html>
+

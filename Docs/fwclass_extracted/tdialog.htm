@@ -1,0 +1,328 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<html>
+<head>
+   <title>TDialog</title>
+   <meta name="generator" content="Help & Manual">
+   <meta name="keywords" content="TDialog">
+</head>
+
+
+
+<body bgcolor="#FFFFE1">
+
+
+<table width="100%" border="0" cellspacing="0" cellpadding="2" bgcolor="#C0C0C0">
+  <tr>
+    <td align="left">
+      
+<span style="font-family:Courier New; font-size:12pt; color:#000000"><b>TDialog
+<br>
+</b></span>
+    </td>
+    <td align="right">
+     <font face="Arial" size="2">
+     <a href="tddeserver.htm">Previous</a>&nbsp;
+     <a href="tacctable.htm">Top</a>&nbsp;
+     <a href="tdict.htm">Next</a>
+     </font>
+    </td>
+  </tr>
+</table>
+<br>
+
+
+<span style="font-family:Courier New; font-size:12pt; color:#000000"><b>
+<br>
+Dialog boxes
+<br>
+
+<br>
+</b><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>Inherits from TWindow</b></span><span style="font-family:Courier New; font-size:12pt; color:#000000"><span style="font-family:Courier New; font-size:12pt; color:#010100">
+<br>
+</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>
+<br>
+</b><span style="font-family:Courier New; font-size:10pt; color:#0000FF"><b>DATA
+<br>
+
+<br>
+</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>cResName&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Resource Name of the Dialog&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>cResData&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Resource Data of the Dialog&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>hResources&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Handle of the Resource where to find the Dialog&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lCentered&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Logical value if centering the Dialog when painting&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lModal&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Logical value if the Dialog Box is modal&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lHelpIcon&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Windows95 help icon pressed&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lResize16&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Resizes 32 bit resources to look like 16 bit ones&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>bStart&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Action to be performed automatically just once at start&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lModify&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Logical value to allow using the Controls -not implemented-&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#0000FF"><b>
+<br>
+METHODS
+<br>
+</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>New&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Generic constructor method
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">  </span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">TDialog():New( &lt;nTop&gt;, &lt;nLeft&gt;, &lt;nBottom&gt;, &lt;nRight&gt;,;&nbsp;&nbsp;&nbsp; &lt;cCaption, &lt;cResName&gt;, &lt;hResources&gt;, &lt;nStyle&gt;,;  &lt;ncClrText&gt;, &lt;nClrBack&gt;, &lt;oBrush&gt;, &lt;oWnd&gt;,;  &lt;lPixels&gt;, &lt;oIco&gt;, &lt;oFont&gt; ) </span><span style="font-family:Symbol; font-size:10pt; color:#000000">&#222;</span><span style="font-family:Courier New; font-size:10pt; color:#000000"> &lt;oDialog&gt;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>&lt;nTop&gt;, &lt;nLeft&gt;</b> These two determine the top left corner of the dialog box.  <b>&lt;nBottom&gt; </b>The right bottom corner of the dialog box. <b>&lt;nRight&gt; </b> <b>&lt;cCaption&gt; </b>The title of the dialog box.  <b>&lt;cResName&gt; </b>The name of the dialog box structure stored in a resource (either a .DLL or linked to the executable by RC.EXE).  <b>&lt;hResources&gt; </b>The handle, which points to the resources that are linked to this application.  If this parameter is not passed when &lt;cResName&gt; is passed it is assumed that the dialog box structure is stored in either the .EXE file or in the default .DLL.  <b>&lt;nStyle&gt; </b>Determines the characteristics of the dialog box. These characteristics are defined by the same values that are used for the &lt;nStyle&gt; parameter of the New() method for the TWindow() class (defined in WINAPI.CH) or one of the following constants which can only be used for a Dialog box:  <b>&lt;ncClrText&gt; </b>The foreground color (the color that is used to draw on the dialog box).  This can either be a MS-Windows COLOR number or a CA-Clipper color string (ie "R/G") in which case the nClrBack parameter will be ignored.  <b>&lt;nClrBack&gt;</b> The background color of the dialog box. This has to be a MS-Windows COLOR number.  <b>&lt;oBrush&gt;</b> The brush used to paint the client area of the dialog box. It is stored in the instance variable ::oBrush.  If none is passed, it will be created by the method SetColor().  <b>&lt;oWnd&gt; </b>The TWindow object of which this dialog box is the child window.  If this parameter is not passed it means that this dialog will be linked to the main window of the application.  <b>&lt;lPixels&gt; </b>Logical which determines whether the coordinates passed,  will either be in pixels (a la Windows) or on a character base (a la CA-Clipper)  <b>&lt;oIcon&gt;</b> The icon that will be used whenever this dialog box is minimized.  If none is passed the icon is USER.EXE (which means you get a small MS-Windows logo as the icon).  <b>&lt;oFont&gt;</b> The font that will be used when something is written onto the dialog box or when a control is placed on the dialog box that has no font defined for it
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">  &lt;oDialog&gt; The TDialog object that was created by the New() method.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">This constructor has a lot of parameters, so it quite easy to make a mistake. It is easier, both for you and for someone who is reading your code, to use the DEFINE DIALOG statement.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Define&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Alternative constructor
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">  TDialog():Define( &lt;nTop&gt;, &lt;nLeft&gt;, &lt;nBottom&gt;, &lt;nRight&gt;,;&lt;cCaption&gt;, &lt;nStyle&gt;, &lt;lVbx&gt;, &lt;nClrText&gt;,;&lt;nClrBack&gt;, &lt;oBrus&gt;h ) </span><span style="font-family:Symbol; font-size:10pt; color:#000000">&#222;</span><span style="font-family:Courier New; font-size:10pt; color:#000000"> &nbsp;&nbsp;&nbsp;&lt;oDialog&gt;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The parameters mentioned for this method have exactly the same purpose and definition as the ones that are defined for the New() method.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">  &lt;oDialog&gt; The TDialog object that was created by the New() method
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The Define() method is another constructor for TDialog() objects. It will also return a TDialog() object however without all the settings that the New() method will handle for you.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Activate&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Starts interaction with the Dialog Box
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">  TDialog():Activate( &lt;bClicked&gt;, &lt;bMoved&gt;, &lt;bPainted&gt;, &lt;lCentered&gt;, &lt;bValid&gt;, &lt;lModal&gt;, &lt;bInit&gt;, &lt;bRClicked&gt;, &lt;bWhen&gt; ) </span><span style="font-family:Symbol; font-size:10pt; color:#000000">&#222;</span><span style="font-family:Courier New; font-size:10pt; color:#000000"> NIL
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">  </span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"> <b>&lt;bClicked&gt;</b> This codeblock will be executed whenever there is a    click of the left mouse button on the dialog box. The codeblock will be called with three parameters: <b>&lt;nRow&gt;</b> The pixel row where the mouse cursor was positioned when the mouse click occurred. <b>&lt;nCol&gt;</b> The pixel column where the mouse cursor was positioned when the mouse click occurred. <b>&lt;nKeyFlags&gt;</b> Indicates which virtual keys are down and if the right or the middle mouse button was pressed also. It can be a combination of the following values which have the following constant names in the MS-Windows API description:  MK_RBUTTON 2 The right mouse button was pressed also. MK_SHIFT 4 The &lt;Shift&gt; key was  pressed. MK_CONTROL 8 The &lt;Ctrl&gt; key was pressed. MK_MBUTTON 16 The middle mouse button was pressed.  <b>&lt;bMoved&gt;</b> Currently not used.  <b>&lt;bPainted&gt;</b> This code block will be called whenever the dialog box is repainted (ie the dialog box receives a WM_PAINT message from MS-Windows).  When &lt;bPainted&gt; is called it receives one parameter and that is a reference to the TDialog() object  <b>&lt;lCentered&gt;</b> Determine whether or not the dialog box should be centered on the screen when it is displayed.  If &lt;lCentered&gt; is .T.  the dialog will be centered regardless of the coordinates that are stored in ::nTop, ::nLeft.  The width and height of the dialog box however are NOT changed.  If &lt;lCentered&gt; is .F.however the dialog box will be placed on the screen as the coordinates ::nTop, ::nLeft dictate this.  <b>&lt;bValid&gt; </b>If this codeblock is passed it will be called whenever the dialog box should be closed.  &lt;bValid&gt; has to return a logical value to indicate whether or  not the dialog box is allowed to close.  <b>&lt;lModal&gt;</b> This parameter determines whether or not this dialog box will be a MODAL or a NON MODAL dialog box.  The default value is .T.  which means that the current dialog box will be a modal dialog box,ie the program will continue only after the dialog box is closed.  <b>&lt;bInit&gt;</b> This codeblock will be executed after the dialog box is  displayed for the first time.  It receives one parameter which is a reference to the TDialog() object itself. <b>&lt;bRClicked&gt;</b> This codeblock will be executed whenever there is a click of the right mouse button on the dialog box.  The codeblock will be called with three parameters: <b>&lt;bWhen&gt;</b> This codeblock will be executed just before the dialog     box is shown. The codeblock will be evaluated and called with three parameters: However if the result is .F.then the dialog box will NOT be shown.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"> NIL
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The Activate() method will actually show the dialog box on the screen. Before a call to this method is made the dialog box is not yet visible. Through the parameters Activate() receives, several aspects of the  dialog box are controlled, like whether or not the dialog box is MODAL or NON-MODAL (&lt;lModal&gt;).
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>AdjTop&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Adjust the dialog to the top of its container window&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>ChangeFocus&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Changes the focus&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Close&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Close dialog box
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">  Tdialog():Close( &lt;nResult&gt; ) \\ NIL
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">  </span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>&lt;nResult&gt;</b> The value the instance variable ::nResult receives when the dialog box is closed.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">NIL
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">  The Close() method is almost identical to the End() method, with regards to its purpose.  This purpose is to close the dialog box and remove it from the screen.  There is however one difference,  unlike the End() method the Close() method has no default value for nResult. This means that if &lt;nResult&gt; is not passed that ::nResult will become NIL.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Command&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Handle commands sent to dialog box
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">  TDialog():Command( &lt;nWParam&gt;, &lt;nLParam&gt; ) \\ Nil
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>&lt;nWParam&gt;</b> This parameter actually holds two pieces of information which have the following meaning:   &lt;nCode&gt; = nHiWord(nWParam). This value specifies the notification code if the message is from a control. If the message is from an accelerator, this parameter is 1.  If the message is from a menu, this parameter is 0. nID = nLoWord(wParam); This part represents the identifier of either an item, a control or an accelerator.  <b>&lt;nLParam&gt;</b> This value contains the handle of the control sending the  message if the message is from a control. Otherwise, this parameter is NULL.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">  Nil
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">  The Command() method is automatically called (by the eventhandler) when processing a WM_COMMAND WinApi message.  If a message is processed it  should return 0.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>CtlColor&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Ctlcolor event handler&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>cToChar&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Translate handle to structure item
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">  TDialog():cToChar( &lt;hActiveWnd&gt; ) \\ &lt;cDialogStructure&gt;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>&lt;hActiveWnd&gt;</b> The handle that should be included in the structure built by  cToChar().
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000">  </span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;cDialogStructure&gt; The dialog structure created by ::cToChar(). This structure is stored in a character string because CA-Clipper has no provisions for making and using structures.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The cToChar() method will translate all the necessary information needed to create a dialog box into one big string.  This string has exactly the structure needed by the MS-Windows API functions that create a dialog box.  The information is stored in to a character string because CA-Clipper has no knowledge of structure's since this is not part of the CA-Clipper language.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>DefControl&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Connect control to dialog box
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">TDialog():DefControl( &lt;oControl&gt; ) \\ Nil
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>&lt;oControl&gt;</b> The control that has to be connected to the current dialog box.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Nil
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">This method is used when a control is added to a dialog box that gets it's structural information from a resource (either linked to the .EXE by RC.EXE or stored in a .DLL file).  Before the control is added a check is made to see whether or not the ::nID instance variable of &lt;oControl&gt; is unique for this dialog box.  If the value of &lt;oControl&gt;:nID is already in use a warning will be shown and the control will NOT be added to the ::aControls instance variable.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Destroy&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Destroy dialog box
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">TDialog():Destroy() \\ &lt;lxResult&gt;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;lxResult&gt; The return value depends upon the fact if the dialog was MODAL. If the dialog box was modal Destroy() will return .T.,  otherwise Destroy() will return NIL.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The Destroy() method handles the actual removal of the dialog box.  It should NOT be called directly.  If you want to end a Dialog box you should either call the End() method or the Close() method.  <span style="font-family:Courier New; font-size:10pt; color:#008000">!seealso</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"> wincls.eho:"Destroy" tdialog.eho:"End" tdialog.eho:"Close"
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Display&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Displays dialog box
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Tdialog():Display() \\ .F.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The Display() method paints the dialog onto the screen.  After the dialog box is painted, Display() will see if the ::bSTartinstance variable &lt;&gt; NIL. If this is the case Display() will evaluate ::bStart.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>End&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">End dialog box
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Tdialog():End( &lt;nResult&gt; )   \\ .T.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>&lt;nResult&gt;</b> The numerical value that will be passed on to the ::nResult instance variable, when the dialog box is closed.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">With the End() method the programmer can lose the dialog box and remove it from the screen.  However if the ::bValid instance variable contains a code block, then the code block will be evaluated first.  If the result of the evaluation is .T.  the dialog box will be closed.  If the evaluation of ::bValid returns .F., then the dialog box will NOT be ended.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>EraseBkGnd&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Erase background of dialog box
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">TDialog():EraseBkGnd( &lt;hDC&gt; ) \\ .T.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>&lt;hDC&gt;</b> The DEVICE CONTEXT handle of this dialog box.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">This method can be used to repaint the background of the dialog box. It  is also used by the eventhandler.  However the background will be repainted only if the ::oBrush instance variable contains a brush object.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>GetHotPos&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Return the handle of the control with the specified hotkey&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>GetItem&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Get the handle of a certain control
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">TDialog():GetItem( &lt;nId&gt; )  \\ &lt;nHWnd&gt;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>&lt;nId&gt;</b> The ID of the control for which the 'window handle' should be returned.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">  &lt;nHWnd&gt; The handle of the control that is identified by &lt;nId&gt;.  If a  control can be found on the current dialog box, &lt;nHWnd&gt; will be the handle to that control.  If no control can be found with id &lt;nId&gt; the return  value will be 0.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The purpose of this method is to retrieve a WINDOW HANDLE of a specific control, so you can use an API function to do a certain task.  However  use this with care, because using the wrong API function with a handle can cause serious problems for your application.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>GotFocus&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Called when dialog receives focus
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">TDialog():GotFocus() \\ &lt;xValue&gt;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;xValue&gt; If the ::bGotFocus contains a codeblock the return value will be the value that was the result of the evaluation of ::bGotFocus. Otherwise &lt;xValue&gt; will be NIL.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">This method is called just after the dialog box has received focus. This allows you to have some work done whenever the dialog receives focus.  Whenever a dialog box receives focus the eventhandler will call the GotFocus() method, which in turn evaluates the ::bGotFocs instance variable.  <span style="font-family:Courier New; font-size:10pt; color:#008000">!seealso</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"> tdialog.eho:"Lostfocus"
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>HandleEvent&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Event handler for dialog boxes
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">TDialog():HandleEvent(&lt;nMsg&gt;, &lt;nWParam&gt;, &lt;nLParam&gt;) </span><span style="font-family:Symbol; font-size:10pt; color:#000000">&#222;
+<br>
+</span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">This method handles all the events for a particular TDialog object.  It  directly calls a C-function ( WndHandleEvent() ). This is done to increase speed.  For complete documentation on each and every value of &lt;nMsg&gt; and its associated values of &lt;nWMparam&gt; and &lt;nLParam&gt; please  check out a book (or help file) on MS-Windows messages and how they are handled.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Help&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Help event handler&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Initiate&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Handle initialization of dialog box
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">TDialog():Initiate() \\ .T.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">This method handles the initialization of the dialog box.  If the dialog box contains one or more VBX controls the necessary initialization is performed.  Also for all controls that are connected to the dialog box their individual Initiate() method is called. Just before the Initiate() method of the dialog ends it evaluates the ::bInit instance variable.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>KeyChar&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Keychar event handler&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>LostFocus&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Handles losing focus by dialog box
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">TDialog():LostFocus() \\ &lt;xValue&gt;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;xValue&gt; If the ::bLostFocus contains a codeblock the return value will be the value that was the result of the evaluation of ::bLostFocus.  Otherwise &lt;xValue&gt; will be NIL.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The LostFocus() method is called by the eventhandler of the dialog box whenever the dialog box loses focus.  When LostFocus() is called it in turn evaluates the ::bLostFocus codeblock.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>MouseMove&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Mouse move event handler&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Paint&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Paints the dialog&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>QueryEndSession&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Check if application can be closed
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">TDialog():QueryEndSession() \\ &lt;lNoEnd&gt;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;lNoEnd&gt; is a logical which represents whether or not the Windows session may be ended.  If &lt;lNoEdn&gt; is .T.  the Windows session my NOT be ended.  If &lt;lNoEnd&gt; is .T.  the Windows session may be ended.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The QueryEndSession() method is called by the eventhandler whenever Windows sends a WM_QUEYENDSESSION to a dialog box.  This message is sent to a dialog box if the user wants to end the MS-Windows session. The QueryEndSession() will return .T.  if the windows session is NOT allowed to end.  Otherwise QueryEndSession() returns .F..
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SetControl&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Sets the control to be resized to fill the client area of the dialog&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SetFont&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Sets a font for the dialog&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SysCommand&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">System command event handler&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>VbxFireEvent&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Handling of VBX events by dialog box
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">TDialog():VbxFireEvent( &lt;pEventInfo&gt; ) \\
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>&lt;pEventInfo&gt;</b> The &lt;pEventInfo&gt; is a 'pointer' to an event structure used for VBX controls in Borland's BIVBX10.DLL.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">This method is called by the eventhandler whenever a VBX control generates a WM_VBXFIREEVENT message. The method receives the required information via a pointer to a VBX structure ( &lt;pEventInfo&gt; ).
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Help95&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Activate the context help button&nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+</span></span></span>
+
+</body>
+</html>
+

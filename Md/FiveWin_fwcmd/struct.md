@@ -1,0 +1,6 @@
+[](introduction.htm)[](statusbars.htm)[](tabs.htm)
+| Struct | TopPreviousNext |
+| --- | --- |
+
+| C like structures (#include Struc.ch)STRUCT<oStruct>MEMBER<cName>AS<type>[ LEN<nLen>];[ INIT<uValue>];ENDSTRUCT<oStruct>The variable to hold this object.<type>The struct member type.<nLen>The struct member length.<cName>The struct member name.<uValue>The struct member initial value.Fivewin Structures (#include Exstruc.ch)STRUC<oStruct>MEMBER<xData, ...>;[ AS LOGICAL, NUMERIC, NUMBER, CHARACTER, DATE, BLOCK, ARRAY, OBJECT ] ;[ DEFAULT, INIT<default>] ;[ SIZE<nSize>]MEMBER<oSt>AS STRUCEND STRUC<oStruct>The variable to hold this object.<xData>, ...The struct member names separated by commas (only the first 9 characters are relevant)<default>Default value for the structure member/s<nSize>The struct member size<oSt>The struct member as another strucureCLAUSESAS LOGICAL, NUMERIC, NUMBER, CHARACTER, DATE, BLOCK, ARRAY, OBJECT, STRUCThe structure member typeNote:The two type of structures can not be used in the same PRG file since they use the same syntax. |
+| --- |

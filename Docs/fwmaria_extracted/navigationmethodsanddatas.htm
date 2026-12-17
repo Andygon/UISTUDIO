@@ -1,0 +1,98 @@
+﻿<!DOCTYPE html>
+
+<html>
+	
+<head>
+	<title>Navigation methods and datas</title>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="description" content="" />
+    <meta name="generator" content="HelpNDoc Personal Edition 8.3.1.337" />
+	
+	
+	
+	<link type="text/css" rel="stylesheet" media="all" href="css/reset.css" />
+	<link type="text/css" rel="stylesheet" media="all" href="css/base.css" />
+	<link type="text/css" rel="stylesheet" media="all" href="css/hnd.css" />
+	<!--[if lte IE 8]>
+		<link type="text/css" rel="stylesheet" media="all" href="css/ielte8.css" />
+	<![endif]-->
+
+	<style type="text/css">
+		#topic_header
+		{
+			background-color: #EFEFEF;
+		}
+	</style>
+
+	
+
+	<script type="text/javascript" src="js/chmRelative.js"></script>
+	
+	
+</head>
+
+<body>
+
+
+
+	
+		<div id="topic_header">
+			<div id="topic_header_content">
+				<h1>Navigation methods and datas</h1>
+				
+				
+				<div id="topic_breadcrumb">
+					<a href="RowsetObject.htm">Rowset Object</a> &rsaquo;&rsaquo; 
+				</div>
+				
+			</div>
+			
+			<div id="topic_header_nav">
+				
+				
+				<a href="RowsetObject.htm"><img src="img/arrow_up.png" alt="Parent"/></a>
+				
+				
+				
+				<a href="CreatingaRowSet.htm"><img src="img/arrow_left.png" alt="Previous"/></a>
+				
+				
+				
+				<a href="SortingandSearching.htm"><img src="img/arrow_right.png" alt="Next"/></a>
+				
+				
+			</div>
+			
+			<div class="clear"></div>
+		</div>
+	
+	
+	<div id="topic_content">
+		
+<p class="rvps2"><span class="rvts11">Navigation behaves similar to DBF and RecordSet than oQuery of other libs.</span></p>
+<p class="rvps5"><span class="rvts11"></span><br/><span class="rvts15">LastRec()</span><span class="rvts11">&nbsp;- Total number of records at the time of reading the rowset</span><br/><span class="rvts11">This number remains constant even after deletion of some records. Behavior similar to DBF. Adding records increases the number.</span><br/><span class="rvts11"></span><br/><span class="rvts15">RecCount()/RecordCount() -</span><span class="rvts11">&nbsp;Actual number of records. This is equal to LastRe() less number of deleted records. In the present version deleted records are totally removed.&nbsp;(Future plans: To retain the deleted records with facility to restore like in DBF)</span><br/><span class="rvts11"></span><br/><span class="rvts15">RecNo() (or) BookMark</span><span class="rvts11"> - Serial number of the Record at the time of reading the rowset.</span><br/><span class="rvts11">This number uniquely identifies a record and does not change through out the life of the rowset, even if the rowset is sorted and/or filtered. The highest RecNo is the same as LastRec() but may be greater than RecordCount() / RecCount() if some records are deleted.</span><br/><span class="rvts11"></span><br/><span class="rvts17">GoTo( n )</span><span class="rvts15"> - new RecNo (or) BookMark := n</span><br/><span class="rvts11">If successful, this method returns the new record number, otherwise remains on the current record.</span><br/><span class="rvts11"></span><br/><span class="rvts11">nSaveRec := oRs:RecNo() and later calling oRs:GoTo( nSaveRec ) takes back to the same record even after sorting and / or filtering, if the record is not deleted.</span><br/><span class="rvts11"></span><br/><span class="rvts15">GoTop(), GoBottom(), Skip( n )</span><br/><span class="rvts15">MoveFirst(), MoveLast(), MoveNext(), MovePrevious(), Move( n )</span><br/><span class="rvts11">Work similar to DBF and RecordSet, navigating in the sorted order, respecting filters.</span><br/><span class="rvts11"></span><br/><span class="rvts15">OrdKeyCount(), OrdKeyNo(), OrdKeyGoTo( nKeyNo )</span><br/><span class="rvts15">KeyCount(), KeyNo(), KeyGoTo( nKeyNo )</span><br/><span class="rvts15">RecordCount(), AbsoutePosition, AbsolutePosition := n</span><br/><span class="rvts11">All these methods work exactly the same way as DBF / RecordSet</span><br/><span class="rvts11"></span><br/><span class="rvts11">After sorting it is only KeyNo() that appears serially but not RecNo(). In other libs RecNo() works like KeyNo()</span></p>
+<p class="rvps2"><span class="rvts11"></span><span class="rvts6"></span></p>
+<p class="rvps4" style="clear: both;"><span class="rvts12">Created with the Personal Edition of HelpNDoc: </span><a class="rvts13" href="https://www.helpndoc.com/feature-tour">Easily create HTML Help documents</a></p>
+
+	</div>
+	
+	
+		<div id="topic_footer">
+
+			<div id="topic_footer_content">
+				Copyright &copy; &lt;Dates&gt; by &lt;Authors&gt;. All Rights Reserved.
+			</div>
+		</div>
+	
+
+	<div id="custom_footer"></div>
+
+	
+	
+
+	
+</body>
+	
+</html>
+

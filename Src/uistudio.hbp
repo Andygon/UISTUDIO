@@ -1,0 +1,133 @@
+# UIStudio IDE - hbmk2 Project File
+# Compilar: hbmk2 uistudio.hbp -comp=msvc -cpu=x86_64
+
+# Configuración general
+-inc
+-gui
+-mt
+-winuni
+-oUIStudio
+-target=win
+-comp=msvc
+-cpu=x86_64
+
+# Includes
+-iC:\PRG\FWH\fwh2605\fwh64\include
+-iC:\PRG\HB\HB_64_MSVC22\include
+
+# Library paths
+-LC:\PRG\FWH\fwh2605\fwh64\lib
+-LC:\PRG\HB\HB_64_MSVC22\lib\win\msvc64
+
+# Librerías FiveWin 64-bit
+-lFiveH64
+-lFiveHC64
+-lhbhpdf64
+-llibhpdf64
+-llibmariadb64
+
+# Librerías Harbour core (orden CRÍTICO: dependencias PRIMERO)
+# Base runtime y VM (sin dependencias)
+-lhbrtl
+-lhbvm
+
+# Capa base de Harbour (dependen de hbrtl/hbvm)
+-lhbct
+-lhbxpp
+-lhbzlib
+-lhbziparc
+-lhbmzip
+-lhbfoxpro
+-lhbnetio
+-lhbhpdf64
+
+# Capa GUI (dependen de hbct, hbxpp, hbvm)
+-lhbwin
+-lgtgui
+-lgtwin
+
+# Capa de componentes avanzados (dependen de hbwin, hbct)
+-lhblang
+-lhbmacro
+-lhbrdd
+-lrddntx
+-lrddcdx
+-lrddfpt
+-lhbsix
+-lhbdebug
+-lhbcommon
+-lhbpp
+-lhbcpage
+-lhbziparc
+-lhbmzip
+-lhbzlib
+-lhbpcre
+-lminizip
+-lxhb
+-lhbcplr
+-lpng
+-lhbtip
+-lhbzebra
+-lhbcurl
+-llibcurl
+-lhbhpdf64
+-lhbnetio
+-lhbfoxpro
+
+# Librerías FiveWin 64-bit
+-lFiveH64
+-lFiveHC64
+-lhbhpdf64
+-llibhpdf64
+-llibmariadb64
+
+# Librerías Sistema Windows
+-lkernel32
+-luser32
+-lgdi32
+-lwinspool
+-lcomctl32
+-lcomdlg32
+-ladvapi32
+-lshell32
+-lole32
+-loleaut32
+-luuid
+-lodbc32
+-lodbccp32
+-liphlpapi
+-lmpr
+-lversion
+-lwsock32
+-lmsimg32
+-loledlg
+-lpsapi
+-lgdiplus
+-lwinmm
+-lvfw32
+-lws2_32
+-lstrmiids
+-lucrt
+-lUxTheme
+
+# Fuentes principales (cada .prg se compila como módulo separado)
+uistudio.prg
+AppState.prg
+MainWindow.prg
+EditorControl.prg
+EditorTabs.prg
+ProjectTree.prg
+OutputPanel.prg
+BuildEngine.prg
+Project.prg
+ProjectLoader.prg
+FiveWinStatics.prg
+HarbourCompatImpl.prg
+
+# Recursos
+UIStudio.rc
+
+# Configuración de linker flags para evitar conflictos CRT
+-ldflag=/NODEFAULTLIB:libucrt
+-ldflag=/NODEFAULTLIB=msvcrt
+-ldflag=ucrt.lib

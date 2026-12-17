@@ -1,0 +1,296 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<html>
+<head>
+   <title>TXBrowse</title>
+   <meta name="generator" content="Help & Manual">
+   <meta name="keywords" content="TXBrowse">
+</head>
+
+
+
+<body bgcolor="#FFFFE1">
+
+
+<table width="100%" border="0" cellspacing="0" cellpadding="2" bgcolor="#C0C0C0">
+  <tr>
+    <td align="left">
+      
+<span style="font-family:Courier New; font-size:12pt; color:#000000"><b>TXBrowse (only for FWH)
+<br>
+</b></span>
+    </td>
+    <td align="right">
+     <font face="Arial" size="2">
+     <a href="topic191.htm">Previous</a>&nbsp;
+     <a href="tacctable.htm">Top</a>&nbsp;
+     <a href="txbrwcolumn.htm">Next</a>
+     </font>
+    </td>
+  </tr>
+</table>
+<br>
+
+
+<span style="font-family:Courier New; font-size:10pt; color:#000000">
+<br>
+<b>Class TXBrowse</b>
+<br>
+
+<br>
+<b>Inherits from </b><b><a href=tcontrol.htm>TControl</a></b>
+<br>
+
+<br>
+This control intends to substitute completely all the previous Browse control developed by FiveTech. Due his complexity there are no commands available to use, but in his counterpart there are not functions or methods that receive an enormous quantity of parameters. 
+<br>
+
+<br>
+The first thing you should be aware is that the construction of the control is done in two phases:
+<br>
+ 
+<br>
+<font face="Symbol" size="2" color="#000000">&#183;</font>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Creation of the TXBrowse control 
+<br>
+<font face="Symbol" size="2" color="#000000">&#183;</font>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Creation of the Windows API control based on the TXBrowse control data
+<br>
+
+<br>
+This modification has been done in order to let the programmer the assignment of any object property before the window is truly created. For example, you may disable a scrollbar easily just changing the data lVScroll or lHScroll before the window is created. 
+<br>
+
+<br>
+As usual on all Fivewin controls the creation of the object is done with constructor 'New' which now only receives one parameter which its container window:
+<br>
+
+<br>
+oMyBrw := TXBrowse():New( oWnd )
+<br>
+
+<br>
+Afterwards you can change any property of the control, adding columns to it, etcetera. When the entire configuration has been made then you call the window creation method which can be:
+<br>
+ 
+<br>
+<font face="Symbol" size="2" color="#000000">&#183;</font>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;CreateFromCode
+<br>
+<font face="Symbol" size="2" color="#000000">&#183;</font>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;CreateFromResource( nId )
+<br>
+
+<br>
+The methods name are self explanatory, the first one creates a TXBrowse window as you would done with the typical '@ nRow, nCol' and the second one is used when creating the control from resources and you give as parameter just the ID of the control.
+<br>
+
+<br>
+The TXBrowse class also uses another class for his columns with the name TXBrwColumn, to add a new column to the TXBrowse object you only need to call the method 'AddCol'
+<br>
+
+<br>
+oCol := oBrw:AddCol()
+<br>
+
+<br>
+The TXBrowse control internally calls the method 'Adjust' when is completely created. This method is the responsible of calculating the dimension of every column data, header and footer and adjusts the browse adequately. The method 'Adjust' is also present on every column object and is also called within TXBrowse 'Adjust' method. The method 'Adjust' only modifies the properties of the object if they were 'nil' before the method is called. So if you call the method 'Adjust' manually you should be aware that you also will need to assign to 'nil' all the properties that you want to be recalculated like for example the header height. 
+<br>
+
+<br>
+We highly recommend looking at the sample Testxbrw.prg to gain a better understanding of the TXBrowse control.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#0000FF"><b>DATA:
+<br>
+</b></span><span style="font-family:Courier New; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>oSeek&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Optional TSay control to display the value of current ::cSeek value&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>aSelected&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Currently records selected (only use with marquee style MARQSTYLE_HIGHLROWMS&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>aArrayData&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Array data filled by SetArray() method&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>bGoTop&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Codeblock for going to first row&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>bGoBottom&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Codeblock for going to last row&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>bSkip&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Codeblock for skiping rows, it receives the number of rows to skip. IT SHOULD RETURN THE NUMBER OF ROWS SKIPPED&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>bBof&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Codeblock to check if we are at the first row&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>bEof&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Codeblock to check if we are at the bottom row&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>bKeyNo&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">SETGET codeblock to be used for positioning the vertical scrollbar. When no parameter is passed it should return the actual position, when a parameter is passed should perform a jump to that position . The codeblock also receives a second parameter with a reference to Self  For example: {|n| iif( n == nil,  OrdKeyNo(), OrdKeyGoto(n) }&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>bKeyCount&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Codeblock that returns the total number of rows. &nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>bBookMark&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">SETGET codeblock to be used for bookmarking a specific row. When no parameter is passed it should return a bookamark value, when a parameter is passed should return to that bookmark position.  For example: {|n| iif( n == nil,  Recno(), DbGoto(n) }&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>bSeek&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Block expresion for autoincremental search. It should return .T. when found. It receives the proposed seek string.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>bPastEof&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Block to evaluate if trying to go down after the last row&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>bClrHeader&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Default color pair for header. This code-block should return an two dimension array with {nFore, nBack} colors&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>bClrFooter&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Default color pair for footer. This code-block should return an two dimension array with {nFore, nBack} colors&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>bClrStd&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Default color pair for normal rows. This code-block should return an two dimension array with {nFore, nBack} colors&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>bClrSel&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Default color pair for selected row. This code-block should return an two dimension array with {nFore, nBack} colors&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>bClrSelFocus&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Default color pair for selected row when control has focus. This code-block should return an two dimension array with {nFore, nBack} colors&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>cAlias&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Alias when accesing via RDD&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>cSeek&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">String that hold the current string searched (for autoincremental seek)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nRowSel&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Current row selected based on current display&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nColSel&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Current columns based on current display&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nFreeze&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Number of columns to freeze&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nColOffset&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Actual first column to be shown after freeze&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nHeaderLines&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Number of lines of the header&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nFooterLines&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Number of lines of the footer&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nDataLines&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Number of lines of the data rows&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nDataType&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Data type to be used: 0-&gt;rdd, 1-&gt;array, ... (more to come) If navigation codeblocks are not specified then get automatically initialized when adjusting the browse depending on this DATA value&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nHeaderHeight&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Header height. If this value is NIL, the is calculated on the Adjust method&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nFooterHeight&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Footer height. If this value is NIL, the is calculated on the Adjust method&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nRowHeight&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Data row height. If this value is NIL, the is calculated on the Adjust method&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nRecSelColor&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Background color for the record selector column, by default uses the backgrounf footer&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nRowDividerStyle&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Row divider style: 0 No lines 1 Black line 2 Dark gray line 3 Raised 4 Inset 5 Fore Color 6 Light gray&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nColDividerStyle&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Column divider style: 0 No lines 1 Black line 2 Dark gray line 3 Raised 4 Inset 5 Fore Color 6 Light gray&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nMarqueeStyle&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Marquee style (row selected)  0 No Marquee 1 Dotted cell 2 Solid cell 3 Highlight cell 4 Highlight row &amp; Raise Cell 5 Highlight row 6 Highlight row &amp; multiselect
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nLastEditCol&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Last edited column (display based)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lRecordSelector&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">If true a record selector column is displayed&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lHScroll&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Horizontal Scrollbar, it should be assigned before the createfrom..() method&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lVScroll&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Vertical Scrollbar, it should be assigned before the createfrom..() method&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lAllowRowSizing&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">If true horizontal row sizing is allowed&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lAllowColSwapping&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">If true column swapping is allowed&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lAllowColHiding&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">If true column hiding is allowed&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lColDividerComplete&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">If true the vertical lines are displayed to the bottom of the browse even there are not enough data rows&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lFastEdit&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">If true, editable columns go to edit mode just pushing an alpha or digit character. This feature is incompatible with Incremental seek and is only available when the marquee style is cell based.
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>l2007&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">If true the 2007 look is activated
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lHeader&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Browse has header, if this value is nil then is initialized automatically on the Adjust method&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lFooter&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Browse has footer&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>oRS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The ADO recordset object if SetADO() method was used
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#0000FF"><b>METHODS:
+<br>
+</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>New&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Constructor. Receives the parent window or dialog control&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>End&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Destructor&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nAt&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Returns the currently selected column&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SetRDD&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Sets the navigation code blocks to RDD database navigation&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SetArray&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Sets the navigation code blocks to array navigation. Receives the array to use and a second optional parameter to indicate if auto sort and incremental seek should be available, By default is false
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>AddCol&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Adds a TXBrwColumn object &nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>InsCol&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Inserts TXBrwColumn object at nPos position&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>DelCol&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Deletes TXBrwColumn object at nPos position&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SwapCols&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Swaps to column. The columns to swap can be referenced by his position in the array property aCols or directly indicating the objects&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>CreateFromCode&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Creates the TXBrowse from code&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>CreateFromResource&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Creates the TXBrowse from resource. It receives the control identifier as first and only parameter&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SelectCol&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Moves the browse to nCol (based on displayed cols)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>GoLeft&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Moves the browse one column to the left&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>GoRight&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Moves the browse one column to the right&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>GoLeftMost&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Moves the browse to this first column&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>GoRightMost&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Moves the browse to this last column&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>GoUp&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Moves the browse one row up&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>GoDown&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Moves the browse one row down&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>PageUp&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Moves the browse a page up&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>PageDown&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Moves the browse a page down&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>GoTop&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Moves the browse to the beginning of data&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>GoBottom&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Moves the browse to the end of data&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>KeyCount&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Counts the number of available rows and updates that information internally.  It should be used after any scope, filter, append or delete operation. &nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Skip&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Skips 'nSkip' rows and returns the exactly skipped rows&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Bof&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">True if at the beginning of data&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Eof&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">True if at the end of data&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SaveState&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Saves the actual browse state to a string&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>RestoreState&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Restores the browse state saved with SaveState method&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Seek&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Seeks the string cSeek, if found updates the data row&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Select&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Select operation when Multiselect marquee is used: 0 -&gt; Delete all keys 1 -&gt; Add current key 2 -&gt; Swap current key (Ctrl+lClick) 3 -&gt; Typical Shift with mouse 4 -
+<br>
+&gt; Select all
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SelectAll&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The same as Select(4)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SelectNone&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The same as Select(0)&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Adjust&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Adjust all the browse dimensions. Used internally from the Create method, but you can call it manually afterwards, but you should assign to 'nil' the properties that 
+<br>
+you wan to be recalculated.
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Report&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Prints an automatic customizable report from the current browse
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Refresh&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Refresh the control. It completely redraws the Xbrowse control&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SetAdo&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Sets the browse to display data from an ADO recordset
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SelFont&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Shows the font selection dialog allowing the user to choose a font for the browse and then apply it to all the column of the browse itself&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>VUpdatePos&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Updates the vertical scrollbar position. It should be used after a change of current Tag.&nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Courier New; font-size:1pt; color:#000000">  </span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>VUpdateAll&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Updates the vertical scrollbar range and position. It calls first the method KeyCount() and then adjust the scrollbar values. &nbsp;&nbsp;&nbsp;
+<br>
+</span><span style="font-family:Times New Roman; font-size:10pt; color:#000000">
+<br>
+See also </span><span style="font-family:Times New Roman; font-size:12pt; color:#000000"><a href=txbrwcolumn.htm>TXBrwColumn</a><b> control
+<br>
+</b></span></span></span>
+
+</body>
+</html>
+

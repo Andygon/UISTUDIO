@@ -1,0 +1,314 @@
+
+
+
+
+
+
+
+
+
+
+STATIC oMainWindow
+STATIC cAppVersion
+STATIC cAppName
+#line 4 "FiveWinPatched.ch"
+static aFwStack      := {}
+static _fwhtmp_      := nil
+#line 133 "FiveWinPatched.ch"
+EXTERNAL FW_GT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+extern errorsys
+#line 12 "HarbourCompat.prg"
+FUNCTION IniRead( cSection, cKey, cDefault, cIniFile )
+   LOCAL oIni := TIni():New( cIniFile )
+   LOCAL cValue := oIni:Get( cSection, cKey, cDefault )
+RETURN cValue
+
+FUNCTION IniWrite( cSection, cKey, cValue, cIniFile )
+   LOCAL oIni := TIni():New( cIniFile )
+   oIni:Set( cSection, cKey, cValue )
+RETURN .T.
+
+
+
+
+
+
+
+
+
+
+
+FUNCTION InputBox( cPrompt, cTitle, cDefault )
+   LOCAL cResult := Space( 255 )
+
+
+
+   LOCAL oDialog := TDialog():New( 0, 0, 400, 150, , cTitle, , , .T. )
+   LOCAL oEdit := TEdit():New( 20, 20, 360, 24, oDialog )
+   LOCAL oBtnOK := TButton():New( 240, 60, 70, 30, "OK", oDialog, {|| oDialog:End( 1 ) } )
+   LOCAL oBtnCancel := TButton():New( 320, 60, 70, 30, "Cancel", oDialog, {|| oDialog:End( 0 ) } )
+   LOCAL oSay := TSay():New( 20, 0, cPrompt, oDialog )
+
+   oEdit:VALUE := cDefault
+   oBtnOK:DEFAULT := .T.
+   oBtnCancel:CANCEL := .T.
+
+   IF oDialog:Activate() == 1
+      RETURN oEdit:VALUE
+   ENDIF
+RETURN cDefault
+
+
+
+
+
+FUNCTION GetFileExt( cFileName )
+   LOCAL cExt := ""
+   LOCAL nPos := RAt( ".", cFileName )
+   IF nPos > 0
+      cExt := SubStr( cFileName, nPos + 1 )
+   ENDIF
+RETURN Lower( cExt )
+
+FUNCTION GetFileName( cFilePath )
+   LOCAL nPos := RAt( "\", cFilePath )
+   LOCAL nPos2 := RAt( "/", cFilePath )
+   nPos := Max( nPos, nPos2 )
+   IF nPos > 0
+      RETURN SubStr( cFilePath, nPos + 1 )
+   ENDIF
+RETURN cFilePath
+
+FUNCTION GetFilePath( cFilePath )
+   LOCAL nPos := RAt( "\", cFilePath )
+   LOCAL nPos2 := RAt( "/", cFilePath )
+   nPos := Max( nPos, nPos2 )
+   IF nPos > 0
+      RETURN Left( cFilePath, nPos )
+   ENDIF
+RETURN ""
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+FUNCTION RunShell( cCommand )
+RETURN hb_Run( cCommand )
+#line 26 "uistudio.prg"
+FUNCTION GetAppState()
+   STATIC oInstance
+   IF oInstance == NIL
+      oInstance := CUIAppState():New()
+   ENDIF
+   RETURN oInstance
+
+
+
+
+
+#pragma BEGINDUMP
+#include <windows.h>
+HB_FUNC( SETPROCESSDPIAWARE )
+{
+   SetProcessDPIAware();
+}
+#pragma ENDDUMP
+
+
+
+
+
+#pragma BEGINDUMP
+#include <hbapi.h>
+HB_FUNC( HB_GETARGS )
+{
+   PHB_ITEM pArray;
+   int i, argc = hb_cmdargARGC();
+
+   // hb_cmdargARGC() incluye el nombre del programa en argv[0]
+   // Devolvemos solo los argumentos reales (excluyendo argv[0])
+   pArray = hb_itemArrayNew( argc > 1 ? argc - 1 : 0 );
+
+   for( i = 1; i < argc; i++ )
+   {
+      const char * pszArg = hb_cmdargARGVN( i );
+      if( pszArg )
+         hb_arraySetCPtr( pArray, i, pszArg );
+   }
+
+   hb_itemReturnRelease( pArray );
+}
+#pragma ENDDUMP
+
+
+
+
+
+FUNCTION CheckMSVC()
+   LOCAL cVSWhere := GetEnv( "ProgramFiles(x86)" ) + "\Microsoft Visual Studio\Installer\vswhere.exe"
+   LOCAL cOutput := ""
+   LOCAL cQuotedVSWhere
+
+
+   cQuotedVSWhere := '"' + cVSWhere + '"'
+
+
+   IF File( cVSWhere )
+      cOutput := GetCmdOutput( cQuotedVSWhere + " -latest -products * -requires Microsoft.VisualStudio.Component.VC.Tools.x86.x64 -property installationPath" )
+      IF !Empty( cOutput )
+         RETURN .T.
+      ENDIF
+   ENDIF
+
+
+   cOutput := GetCmdOutput( "where cl.exe" )
+   IF !Empty( cOutput )
+      RETURN .T.
+   ENDIF
+
+RETURN .F.
+
+
+
+
+
+FUNCTION Main()
+   LOCAL lSuccess := .T.
+   LOCAL cErrorMsg := ""
+
+
+   cAppVersion := "0.1.0-alpha"
+   cAppName := "UIStudio"
+
+
+   SETPROCESSDPIAWARE()
+
+
+   GetAppState():LoadConfig()
+
+
+   IF !CheckDependencies( @cErrorMsg )
+      MsgStop( cErrorMsg, cAppName + " - Error de dependencias" )
+      RETURN 1
+   ENDIF
+
+
+   oMainWindow := UIStudioMainWindow():New()
+
+
+   IF !oMainWindow:Initialize()
+      MsgStop( "Error inicializando ventana principal", cAppName )
+      RETURN 1
+   ENDIF
+
+
+   oMainWindow:Activate( Upper("MAXIMIZED"), oMainWindow:bLClicked, oMainWindow:bRClicked, oMainWindow:bMoved, oMainWindow:bResized, oMainWindow:bPainted, oMainWindow:bKeyDown, oMainWindow:bInit,,,,,,,,,,, oMainWindow:bLButtonUp, .F., )
+
+
+   GetAppState():RestoreLayout( oMainWindow )
+
+
+   ProcessCommandLine()
+
+
+   GetAppState():SaveConfig()
+   GetAppState():SaveLayout( oMainWindow )
+
+RETURN 0
+
+
+
+
+
+FUNCTION CheckDependencies( cErrorMsg )
+   LOCAL lOk := .T.
+   LOCAL cMsg := ""
+   LOCAL cHBRoot := GetAppState():GetHBRoot()
+   LOCAL cFWRoot := GetAppState():GetFWRoot()
+   LOCAL cScintillaDLL
+
+
+   IF Empty( cHBRoot ) .OR. !File( cHBRoot + "\bin\win\msvc64\harbour.exe" )
+      cMsg += "Harbour 64-bit MSVC no encontrado en: " + cHBRoot + Chr(13)+Chr(10)
+      lOk := .F.
+   ENDIF
+
+   IF Empty( cHBRoot ) .OR. !File( cHBRoot + "\bin\win\msvc64\hbmk2.exe" )
+      cMsg += "hbmk2 no encontrado en: " + cHBRoot + "\bin\win\msvc64\" + Chr(13)+Chr(10)
+      lOk := .F.
+   ENDIF
+
+
+   IF Empty( cFWRoot ) .OR. !File( cFWRoot + "\include\fivewin.ch" )
+      cMsg += "FiveWin 64-bit no encontrado en: " + cFWRoot + Chr(13)+Chr(10)
+      lOk := .F.
+   ENDIF
+
+   IF Empty( cFWRoot ) .OR. !File( cFWRoot + "\lib\FiveH64.lib" )
+      cMsg += "FiveWin libs (FiveH64.lib) no encontradas en: " + cFWRoot + "\lib\" + Chr(13)+Chr(10)
+      lOk := .F.
+   ENDIF
+
+
+   cScintillaDLL := cFWRoot + "\dll\SciLexer64.dll"
+   IF !File( cScintillaDLL )
+
+      cScintillaDLL := HB_DirBase() + "..\resources\x64\SciLexer64.dll"
+      IF !File( cScintillaDLL )
+
+         cMsg += "ADVERTENCIA: SciLexer64.dll no encontrada. " +  "El editor usará RichEdit como fallback." + Chr(13)+Chr(10)
+
+      ENDIF
+   ENDIF
+   GetAppState():SetScintillaDLL( cScintillaDLL )
+
+
+   IF !CheckMSVC()
+
+      cMsg += "ADVERTENCIA: MSVC22 (cl.exe, link.exe) no detectado. " +  "La compilación requerirá configuración manual." + Chr(13)+Chr(10)
+
+   ENDIF
+
+   cErrorMsg := cMsg
+RETURN lOk
+
+
+
+
+
+FUNCTION ProcessCommandLine()
+   LOCAL aArgs := HB_GETARGS()
+   LOCAL i, cFile
+
+   FOR i := 1 TO Len( aArgs )
+      cFile := aArgs[ i ]
+      IF File( cFile )
+         oMainWindow:OpenFile( cFile )
+      ENDIF
+   NEXT
+RETURN NIL

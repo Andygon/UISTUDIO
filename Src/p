@@ -1,0 +1,18 @@
+
+
+
+
+
+
+
+
+
+MEMVAR oApp
+MEMVAR oMainWindow
+MEMVAR oAS
+MEMVAR cAppVersion
+MEMVAR cAppName
+#line 4 "FiveWinPatched.ch"
+static aFwStack      := {}
+static _fwhtmp_      := nil
+

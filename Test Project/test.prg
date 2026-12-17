@@ -1,0 +1,1 @@
+﻿FUNCTION Main() RETURN 0

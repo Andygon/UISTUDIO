@@ -1,0 +1,24 @@
+# Build outputs
+Src/*.exe
+Src/*.obj
+Src/*.res
+Src/*.manifest
+Src/.hbmk/
+
+# Logs y archivos temporales
+Src/*.log
+Src/test_*.txt
+Src/hb_out.log
+Src/error.log
+Src/comp.log
+Src/warnings.log
+
+# IDE/Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+Desktop.ini

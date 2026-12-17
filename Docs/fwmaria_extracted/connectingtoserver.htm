@@ -1,0 +1,127 @@
+﻿<!DOCTYPE html>
+
+<html>
+	
+<head>
+	<title>Connecting to Server</title>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="description" content="" />
+    <meta name="generator" content="HelpNDoc Personal Edition 8.3.1.337" />
+	
+	
+	
+	<link type="text/css" rel="stylesheet" media="all" href="css/reset.css" />
+	<link type="text/css" rel="stylesheet" media="all" href="css/base.css" />
+	<link type="text/css" rel="stylesheet" media="all" href="css/hnd.css" />
+	<!--[if lte IE 8]>
+		<link type="text/css" rel="stylesheet" media="all" href="css/ielte8.css" />
+	<![endif]-->
+
+	<style type="text/css">
+		#topic_header
+		{
+			background-color: #EFEFEF;
+		}
+	</style>
+
+	
+
+	<script type="text/javascript" src="js/chmRelative.js"></script>
+	
+	
+</head>
+
+<body>
+
+
+
+	
+		<div id="topic_header">
+			<div id="topic_header_content">
+				<h1>Connecting to Server</h1>
+				
+				
+				<div id="topic_breadcrumb">
+					<a href="ConnectionObject.htm">Connection Object</a> &rsaquo;&rsaquo; 
+				</div>
+				
+			</div>
+			
+			<div id="topic_header_nav">
+				
+				
+				<a href="ConnectionObject.htm"><img src="img/arrow_up.png" alt="Parent"/></a>
+				
+				
+				
+				<a href="ConnectionObject.htm"><img src="img/arrow_left.png" alt="Previous"/></a>
+				
+				
+				
+				<a href="ConnectingtoanEmbeddedServer.htm"><img src="img/arrow_right.png" alt="Next"/></a>
+				
+				
+			</div>
+			
+			<div class="clear"></div>
+		</div>
+	
+	
+	<div id="topic_content">
+		
+<p class="rvps2"><span class="rvts6"><br/></span></p>
+<p class="rvps2"><span class="rvts11">Instantiation of the connection object may be done only with the bellow command or function:</span></p>
+<p class="rvps2"><span class="rvts6"><br/></span></p>
+<p class="rvps5"><span class="rvts6">FWCONNECT oCn HOST cHost USER cUser PASSWORD cPwd&nbsp;[DB cdb]&nbsp;[PORT nPort]&nbsp;[FLAGS nFlags]</span><br/><span class="rvts6">or oCn := maria_Connect(&nbsp;cHost,&nbsp;[cDB], cUser, cPwd,&nbsp;[nPort],&nbsp;[nFlags]&nbsp;)</span><br/><span class="rvts6">or oCn := maria_Connect(&nbsp;{&nbsp;server, database, user, password, port, flags&nbsp;}&nbsp;)&nbsp;// database,port,flags are optional</span><br/><span class="rvts6">or oCn := maria_Connect(&nbsp;"server,database,user,password"&nbsp;)</span></p>
+<p class="rvps5"><span class="rvts6"><br/></span></p>
+<p class="rvps2"><span class="rvts11">Where:&nbsp;</span></p>
+<p class="rvps2"><span class="rvts11"><br/></span></p>
+<p class="rvps5"><span class="rvts15">cServer </span><span class="rvts11">- Address of the Server(e.g. localhost)</span></p>
+<p class="rvps5"><span class="rvts15">cUser </span><span class="rvts11">- Name of the User</span></p>
+<p class="rvps5"><span class="rvts15">cPwd</span><span class="rvts11"> - User password</span></p>
+<p class="rvps5"><span class="rvts15">cDB</span><span class="rvts11"> - Name of the MySql Schema</span></p>
+<p class="rvps5"><span class="rvts15">nPort</span><span class="rvts11"> - Port Number, default value is 3306</span></p>
+<p class="rvps5"><span class="rvts15">nFlags</span><span class="rvts11"> -&nbsp;</span></p>
+<p class="rvps2"><span class="rvts11"><br/></span></p>
+<p class="rvps2"><span class="rvts11">Example:</span></p>
+<p class="rvps2"><span class="rvts11"><br/></span></p>
+<p class="rvps5"><span class="rvts14">FWCONNECT oCn HOST&nbsp;"localhost"&nbsp;USER&nbsp;"root"&nbsp;PASSWORD&nbsp;"secret"&nbsp;DB&nbsp;"fwh"</span><br/><span class="rvts14">if&nbsp;oCn ==&nbsp;nil</span><br/><span class="rvts14">&nbsp; &nbsp;?&nbsp;"Connect Fail"</span><br/><span class="rvts14">&nbsp; &nbsp;return&nbsp;nil</span><br/><span class="rvts14">else</span><br/><span class="rvts14">&nbsp; &nbsp;oRs := oCn:RowSet(&nbsp;"customer"&nbsp;)</span><br/><span class="rvts14">&nbsp; &nbsp;XBROWSER oRs FASTEDIT</span><br/><span class="rvts14">&nbsp; &nbsp;oCn:Close()</span><br/><span class="rvts14">endif</span></p>
+<p class="rvps5"><span class="rvts6"><br/></span></p>
+<p class="rvps2"><span class="rvts11">Other Example</span></p>
+<p class="rvps2"><span class="rvts11"><br/></span></p>
+<p class="rvps2"><span class="rvts14">&nbsp; &nbsp;oCn := maria_Connect( </span><span class="rvts6">"server,database,user,password"</span><span class="rvts14">, &nbsp;.T. )</span></p>
+<p class="rvps2"><span class="rvts11"><br/></span></p>
+<p class="rvps2"><span class="rvts11">Last parameter .T. means ShowError. In that case(.T.) the library shows the error as MySql shows.</span></p>
+<p class="rvps2"><span class="rvts11">You can suppress display of error by this way:</span></p>
+<p class="rvps2"><span class="rvts11"><br/></span></p>
+<p class="rvps5"><span class="rvts14">oCn := maria_Connect( </span><span class="rvts6">"server,database,user,password"</span><span class="rvts14">, &nbsp;.F. )</span></p>
+<p class="rvps5"><span class="rvts14">if oCn == nil</span></p>
+<p class="rvps5"><span class="rvts14">&nbsp; &nbsp;? "connection failed"</span></p>
+<p class="rvps5"><span class="rvts14">&nbsp; &nbsp;// display your own error</span></p>
+<p class="rvps5"><span class="rvts14">&nbsp; &nbsp;return nil</span></p>
+<p class="rvps5"><span class="rvts14">endif</span></p>
+<p class="rvps5"><span class="rvts14"></span><span class="rvts6"></span></p>
+<p class="rvps4" style="clear: both;"><span class="rvts12">Created with the Personal Edition of HelpNDoc: </span><a class="rvts13" href="https://www.helpndoc.com/feature-tour/iphone-website-generation">iPhone web sites made easy</a></p>
+
+	</div>
+	
+	
+		<div id="topic_footer">
+
+			<div id="topic_footer_content">
+				Copyright &copy; &lt;Dates&gt; by &lt;Authors&gt;. All Rights Reserved.
+			</div>
+		</div>
+	
+
+	<div id="custom_footer"></div>
+
+	
+	
+
+	
+</body>
+	
+</html>
+

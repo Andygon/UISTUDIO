@@ -1,0 +1,179 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<script type="text/javascript" src="helpman_topicinit.js"></script>
+
+   <title>TcBrowse</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="TcBrowse" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+</head>
+<body style="margin:0px 0px 0px 0px; background:#FFFFE1;">
+
+
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%; background:#D4D0C8;">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <p class="p_Heading1"><span class="f_Heading1">TcBrowse</span></p>
+
+    </td>
+    <td style="text-align:right">
+     <span style="font-size:9pt">
+     <a href="introduction.htm">Top</a>&nbsp;
+     <a href="tabs.htm">Previous</a>&nbsp;
+     <a href="timers.htm">Next</a>
+     </span>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p style="margin: 0px 0px 0px 57px;"><span class="f_Heading1">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 47px;">@ <span style="font-weight: bold;">&lt;nRow&gt;, &lt;nCol&gt;</span> [ COLUMN ] <span style="color: #0000ff;">BROWSE </span>&lt;oBrw&gt;</p>
+<p style="margin: 0px 0px 0px 142px;">[ [ FIELDS] <span style="font-weight: bold;">&lt;Flds,...&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 142px;">[ ALIAS <span style="font-weight: bold;">&lt;cAlias&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 142px;">[ FIELDSIZES | SIZES | COLSIZES <span style="font-weight: bold;">&lt;aColSizes, ...&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 142px;">[ HEAD | HEADER | HEADERS <span style="font-weight: bold;">&lt;aHeaders, ....&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 142px;">[ SIZE <span style="font-weight: bold;">&lt;nHeigth&gt; &lt;nWidth&gt; </span>];</p>
+<p style="margin: 0px 0px 0px 142px;">[ DIALOG <span style="font-weight: bold;">&lt;oDlg&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 142px;">[ SELECT <span style="font-weight: bold;">&lt;cField&gt;</span> FOR <span style="font-weight: bold;">&lt;uValue1&gt;</span> [ TO <span style="font-weight: bold;">&lt;uValue2&gt;</span> ] ];</p>
+<p style="margin: 0px 0px 0px 142px;">[ ON CHANGE | ON CLICK <span style="font-weight: bold;">&lt;uChange&gt; </span>];</p>
+<p style="margin: 0px 0px 0px 142px;">[ ON [ LEFT ] DBLCLICK <span style="font-weight: bold;">&lt;uLDblClick&gt; </span>];</p>
+<p style="margin: 0px 0px 0px 142px;">[ ON RIGHT CLICK <span style="font-weight: bold;">&lt;uRClick&gt; </span>];</p>
+<p style="margin: 0px 0px 0px 142px;">[ FONT <span style="font-weight: bold;">&lt;oFont&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 142px;">[ CURSOR <span style="font-weight: bold;">&lt;oCursor&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 142px;">[ COLOR | COLORS&nbsp; <span style="font-weight: bold;">&lt;uClrFlore&gt; </span>[ <span style="font-weight: bold;">&lt;nClrBack&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 142px;">[ MESSAGE <span style="font-weight: bold;">&lt;cMsg&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 142px;">[ UPDATE ];</p>
+<p style="margin: 0px 0px 0px 142px;">[ PIXEL ];</p>
+<p style="margin: 0px 0px 0px 142px;">[ WHEN <span style="font-weight: bold;">&lt;uWhen&gt; </span>];</p>
+<p style="margin: 0px 0px 0px 142px;">[ DESIGN ];</p>
+<p style="margin: 0px 0px 0px 142px;">[ VALID <span style="font-weight: bold;">&lt;uValid&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 151px;">&nbsp;</p>
+<p style="margin: 0px 0px 0px 47px;"><span style="color: #0000ff;">DEFINE COLUMN</span> <span style="font-weight: bold;">&lt;oCol&gt;</span></p>
+<p style="margin: 0px 0px 0px 95px;">[ DATA | SHOWBLOCK <span style="font-weight: bold;">&lt;uData&gt;</span> ]; </p>
+<p style="margin: 0px 0px 0px 95px;">[ TITLE | HEADER <span style="font-weight: bold;">&lt;cHead&gt; </span> [ OEM | ANSI | CONVERT ] ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ COLORS | COLOURS&nbsp; <span style="font-weight: bold;">&lt;uClrFlore&gt;</span> [ <span style="font-weight: bold;">&lt;nClrBack&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ ALIGN ] [ LEFT | CENTERED | RIGHT ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ WIDTH | SIZE <span style="font-weight: bold;">&lt;nWidth&gt;</span> [ PIXELS ] ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ PICTURE <span style="font-weight: bold;">&lt;cPicture&gt; </span>];</p>
+<p style="margin: 0px 0px 0px 95px;">[ BITMAP ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ EDITABLE ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ MESSAGE <span style="font-weight: bold;">&lt;cMsg&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ VALID <span style="font-weight: bold;">&lt;uValid&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ ERROR [MSG]&nbsp; [MESSAGE ] <span style="font-weight: bold;">&lt;cErr&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ NOBAR | NOHILITE ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ ORDER | INDEX | TAG <span style="font-weight: bold;">&lt;cOrder&gt; </span>];</p>
+<p style="margin: 0px 0px 0px 57px;">&nbsp;</p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">REDEFINE </span>[ COLUMN ] <span style="color: #0000ff;">BROWSE</span> <span style="font-weight: bold;">&lt;oBrw&gt;</span></p>
+<p style="margin: 0px 0px 0px 95px;">[ <span style="font-weight: bold;">&lt;Flds,...&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ ALIAS <span style="font-weight: bold;">&lt;cAlias&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ ID <span style="font-weight: bold;">&lt;nId&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ OF | DIALOG <span style="font-weight: bold;">&lt;oDlg&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ FIELDSIZES | SIZES | COLSIZES <span style="font-weight: bold;">&lt;aColsizes,...&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ HEAD | HEADER | HEADERS <span style="font-weight: bold;">&lt;aHeaders, ....&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ SELECT <span style="font-weight: bold;">&lt;cField&gt;</span> FOR <span style="font-weight: bold;">&lt;uValue1&gt;</span> [ TO <span style="font-weight: bold;">&lt;uValue2&gt; </span>] ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ ON CHANGE | ON CLICK <span style="font-weight: bold;">&lt;uChange&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ ON [ LEFT ] DBLCLICK <span style="font-weight: bold;">&lt;uLDblClick&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ ON RIGHT CLICK <span style="font-weight: bold;">&lt;uRClick&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ FONT <span style="font-weight: bold;">&lt;oFont&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ CURSOR <span style="font-weight: bold;">&lt;oCursor&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ COLOR | COLORS&nbsp; <span style="font-weight: bold;">&lt;uClrFlore&gt;</span> [ <span style="font-weight: bold;">&lt;nClrBack&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ MESSAGE <span style="font-weight: bold;">&lt;cMsg&gt; </span>];</p>
+<p style="margin: 0px 0px 0px 95px;">[ UPDATE ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ WHEN <span style="font-weight: bold;">&lt;uWhen&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ VALID <span style="font-weight: bold;">&lt;uValid&gt;</span> ];</p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p><span style="font-weight: bold;">General data columns</span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">ADD&nbsp; </span>[ COLUMN ] <span style="color: #0000ff;">TO</span> [ BROWSE ] <span style="font-weight: bold;">&lt;oBrw&gt;</span></p>
+<p style="margin: 0px 0px 0px 95px;">[ DATA | SHOWBLOCK <span style="font-weight: bold;">&lt;uData&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ TITLE | HEADER <span style="font-weight: bold;">&lt;cHead&gt;</span> [ OEM | ANSI | CONVERT ] ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ COLORS | COLOURS&nbsp; <span style="font-weight: bold;">&lt;uClrFore&gt; </span>[ <span style="font-weight: bold;">&lt;uClrBack&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ ALIGN ] [ LEFT | CENTERED | RIGHT ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ WIDTH | SIZE <span style="font-weight: bold;">&lt;nWidth&gt;</span> [ PIXELS ] ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ PICTURE <span style="font-weight: bold;">&lt;cPicture&gt; </span>];</p>
+<p style="margin: 0px 0px 0px 95px;">[ BITMAP ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ EDITABLE ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ MESSAGE <span style="font-weight: bold;">&lt;cMsg&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ VALID <span style="font-weight: bold;">&lt;uValid&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ ERROR [MSG]&nbsp; [MESSAGE ] <span style="font-weight: bold;">&lt;cErr&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ NOBAR | NOHILITE ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ ORDER | INDEX | TAG <span style="font-weight: bold;">&lt;cOrder&gt; </span>]</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold;">Array columns</span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">ADD&nbsp; </span>[ COLUMN ] <span style="color: #0000ff;">TO</span> [ BROWSE ] <span style="font-weight: bold;">&lt;oBrw&gt;</span> [ DATA ] <span style="color: #0000ff;">ARRAY</span>;</p>
+<p style="margin: 0px 0px 0px 95px;">[ ELM | ELEM | ELEMENT <span style="font-weight: bold;">&lt;elm&gt; </span>];</p>
+<p style="margin: 0px 0px 0px 95px;">[ TITLE | HEADER <span style="font-weight: bold;">&lt;cHead&gt;</span> [ OEM | ANSI | CONVERT ] ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ COLORS | COLOURS&nbsp; <span style="font-weight: bold;">&lt;uClrFore&gt; </span>[ <span style="font-weight: bold;">&lt;uClrBack&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ ALIGN ] [ LEFT | CENTERED | RIGHT ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ WIDTH | SIZE <span style="font-weight: bold;">&lt;nWidth&gt;</span> [ PIXELS ] ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ PICTURE <span style="font-weight: bold;">&lt;cPicture&gt; </span>];</p>
+<p style="margin: 0px 0px 0px 95px;">[ BITMAP ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ EDITABLE ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ MESSAGE <span style="font-weight: bold;">&lt;cMsg&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ VALID <span style="font-weight: bold;">&lt;uValid&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ ERROR [MSG]&nbsp; [MESSAGE ] <span style="font-weight: bold;">&lt;cErr&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ NOBAR | NOHILITE ]</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold;">Database object columns</span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 95px;"><span style="color: #0000ff;">ADD&nbsp; </span>[ COLUMN ] <span style="color: #0000ff;">TO</span> [ BROWSE ] <span style="font-weight: bold;">&lt;oBrw&gt;</span> [ DATA ];</p>
+<p style="margin: 0px 0px 0px 95px;"><span style="color: #0000ff;">ODBF</span> | <span style="color: #0000ff;">FIELD</span> [ FIELD ] <span style="font-weight: bold;">&lt;cField&gt; </span>];</p>
+<p style="margin: 0px 0px 0px 95px;">[ ALIAS <span style="font-weight: bold;">&lt;cAlias&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ TITLE | HEADER <span style="font-weight: bold;">&lt;cHead&gt;</span> [ OEM | ANSI | CONVERT ] ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ COLORS | COLOURS&nbsp; <span style="font-weight: bold;">&lt;uClrFore&gt; </span>[ <span style="font-weight: bold;">&lt;uClrBack&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ ALIGN ] [ LEFT | CENTERED | RIGHT ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ WIDTH | SIZE <span style="font-weight: bold;">&lt;nWidth&gt;</span> [ PIXELS ] ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ PICTURE <span style="font-weight: bold;">&lt;cPicture&gt; </span>];</p>
+<p style="margin: 0px 0px 0px 95px;">[ BITMAP ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ EDITABLE ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ MESSAGE <span style="font-weight: bold;">&lt;cMsg&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ VALID <span style="font-weight: bold;">&lt;uValid&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ ERROR [MSG]&nbsp; [MESSAGE ] <span style="font-weight: bold;">&lt;cErr&gt;</span> ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ NOBAR | NOHILITE ];</p>
+<p style="margin: 0px 0px 0px 95px;">[ ORDER | INDEX | TAG <span style="font-weight: bold;">&lt;cOrder&gt; </span>]</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;Flds,...&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The list of fields or expressions to display on the browse. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cAlias&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The workarea alias where the browse was created. &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;aHeaders, ....&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Array of texts for the Header of each column. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;aColSizes, ...&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Array of sizes for each column. &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oDlg&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The window or dialog container of this control. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uLDblClick&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An optional action to perform when doble clicking on the browse. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uValue1&gt;&lt;uValue2&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>FOR clause expression in SELECT ... FOR ... TO ... &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oFont&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An optinal font object to use. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nHeigth&gt; &lt;nWidth&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The height and width dimensions. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nId&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The resource identifier for this control. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cField&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The name of the field to use for a column object. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uClrFore&gt; &lt;uClrBack&gt; &nbsp; &nbsp; &nbsp; &nbsp;</span>The fore and background colors to use. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uChange&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An optional action to perform everytime a row is selected. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uRClick&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An optional action to peform when the mouse is right clicked. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oCursor&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An optional cursor object to use. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uWhen&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A WHEN clause to evaluate &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cMsg&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A related msg text to display on its container message bar. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uData&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A codeblock to evaluate to get the column containts. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uValid&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A VALID clause to evaluate. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cOrder&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The name of the index order to activate. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cHead&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The column header text. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cPicture&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An optional picture clause to use for the column containts. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cErr&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An optional error message to show when editing the column containts. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;elm&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>To include this column on a certain column position. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold; color: #000080;">CLAUSES</span></p>
+<p><span style="font-weight: bold; color: #000080;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #800000;">PIXEL &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>To specify pixel coordinates. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">UPDATE &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>To update this control when its container is updated. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">OEM, ANSI, CONVERT &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>To automatically convert the column data from Oem To Ansi and viceversa. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">LEFT, CENTERED, RIGHT &nbsp; &nbsp; &nbsp; &nbsp;</span>To set the column data alignment. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">EDITABLE &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>To enable the automatic editing of the column cell. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p>&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

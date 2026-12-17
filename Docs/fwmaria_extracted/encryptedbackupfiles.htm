@@ -1,0 +1,102 @@
+﻿<!DOCTYPE html>
+
+<html>
+	
+<head>
+	<title>Encrypted Backup files</title>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="description" content="" />
+    <meta name="generator" content="HelpNDoc Personal Edition 8.3.1.337" />
+	
+	
+	
+	<link type="text/css" rel="stylesheet" media="all" href="css/reset.css" />
+	<link type="text/css" rel="stylesheet" media="all" href="css/base.css" />
+	<link type="text/css" rel="stylesheet" media="all" href="css/hnd.css" />
+	<!--[if lte IE 8]>
+		<link type="text/css" rel="stylesheet" media="all" href="css/ielte8.css" />
+	<![endif]-->
+
+	<style type="text/css">
+		#topic_header
+		{
+			background-color: #EFEFEF;
+		}
+	</style>
+
+	
+
+	<script type="text/javascript" src="js/chmRelative.js"></script>
+	
+	
+</head>
+
+<body>
+
+
+
+	
+		<div id="topic_header">
+			<div id="topic_header_content">
+				<h1>Encrypted Backup files</h1>
+				
+				
+				<div id="topic_breadcrumb">
+					<a href="BackupandRestore.htm">Backup and Restore</a> &rsaquo;&rsaquo; 
+				</div>
+				
+			</div>
+			
+			<div id="topic_header_nav">
+				
+				
+				<a href="BackupandRestore.htm"><img src="img/arrow_up.png" alt="Parent"/></a>
+				
+				
+				
+				<a href="SilentAutomaticDailyBackups.htm"><img src="img/arrow_left.png" alt="Previous"/></a>
+				
+				
+			</div>
+			
+			<div class="clear"></div>
+		</div>
+	
+	
+	<div id="topic_content">
+		
+<p class="rvps2"><span class="rvts11">It´s possible to encrypt the backup files, with a key specified by the user. When encrypted, the backed up data is not in human readable form thereby protecting sensitive data from being accessed by unauthorized persons. It may be noted that the backup data is not encrypted after creation of the file, but encrypted data is written to the file. So even if the backup process is interrupted half way, the already created file is not human readable. The difference in performance is not perceptible.</span><br/><span class="rvts11"></span><br/><span class="rvts11">For this purpose, the user has to first set an encryption key and then run the usual backup functions and finally clear the encryption key.</span><br/><span class="rvts11"></span><br/><span class="rvts11">Again for restoring, the same key should be set and then call the restore function.</span><br/><span class="rvts11"></span><br/><span class="rvts11">Setting and clearing the encryption key:</span><br/><span class="rvts11">function </span><span class="rvts15">MYSQL_CRYPTKEY( [cKey] )</span><span class="rvts11"> --&gt; cOldKey</span><br/><span class="rvts11"></span><br/><span class="rvts11">This function always returns the key already set. "" indicates no key is set.</span><br/><span class="rvts11"></span><br/><span class="rvts11">Calling the function with string of 6 or more bytes as parameter, sets the string as encryption key. (Note: The key has 32 bytes limit and any excess bytes are ignored)</span><br/><span class="rvts11"></span><br/><span class="rvts11">Calling the function with any other parameter ( eg. nil, "", or any non character type ) clears the key.</span></p>
+<p class="rvps2"><span class="rvts11"><br/></span></p>
+<p class="rvps5"><span class="rvts15">Backuping:</span><br/><span class="rvts11">MYSQL_CRYPTKEY(&nbsp;"My Encryption Key"&nbsp;)</span><br/><span class="rvts11">oCn:Backup(&nbsp;{&nbsp;&lt;aTables&gt;&nbsp;}, &lt;cFile&gt;&nbsp;)</span><br/><span class="rvts11">MYSQL_CRYPTKEY(&nbsp;nil&nbsp;)&nbsp;// clear the key</span></p>
+<p class="rvps5"><span class="rvts11"><br/></span></p>
+<p class="rvps5"><span class="rvts11"><br/></span></p>
+<p class="rvps5"><span class="rvts15">Restoring:</span></p>
+<p class="rvps5"><span class="rvts11">MYSQL_CRYPTKEY(&nbsp;"My Encryption Key"&nbsp;)</span><br/><span class="rvts11">oCn:Restore(&nbsp;&lt;cFile&gt;&nbsp;)</span><br/><span class="rvts11">MYSQL_CRYPTKEY(&nbsp;nil&nbsp;)&nbsp;// clear the key</span><br/><span class="rvts6">&nbsp;</span></p>
+<p class="rvps2"><span class="rvts11">Attempt to restore without the same key fails.</span></p>
+<p class="rvps2"><span class="rvts6"><br/></span></p>
+<p class="rvps5"><span class="rvts11"><br/></span></p>
+<p class="rvps2"><span class="rvts11"></span><span class="rvts6"></span></p>
+<p class="rvps4" style="clear: both;"><span class="rvts12">Created with the Personal Edition of HelpNDoc: </span><a class="rvts13" href="https://www.helpauthoringsoftware.com">News and information about help authoring tools and software</a></p>
+
+	</div>
+	
+	
+		<div id="topic_footer">
+
+			<div id="topic_footer_content">
+				Copyright &copy; &lt;Dates&gt; by &lt;Authors&gt;. All Rights Reserved.
+			</div>
+		</div>
+	
+
+	<div id="custom_footer"></div>
+
+	
+	
+
+	
+</body>
+	
+</html>
+

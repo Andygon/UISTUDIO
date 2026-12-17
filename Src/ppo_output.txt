@@ -1,0 +1,5 @@
+Harbour 3.2.0dev (r2404101339)
+Copyright (c) 1999-2021, https://harbour.github.io/
+Compiling 'uistudio.prg' and generating preprocessed output to 'p'...
+FiveWinPatched.ch(91) Error F0029  Can't open #include file 'Dialog.ch'
+100

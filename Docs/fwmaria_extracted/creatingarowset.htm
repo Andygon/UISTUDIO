@@ -1,0 +1,126 @@
+﻿<!DOCTYPE html>
+
+<html>
+	
+<head>
+	<title>Creating a RowSet</title>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="description" content="" />
+    <meta name="generator" content="HelpNDoc Personal Edition 8.3.1.337" />
+	
+	
+	
+	<link type="text/css" rel="stylesheet" media="all" href="css/reset.css" />
+	<link type="text/css" rel="stylesheet" media="all" href="css/base.css" />
+	<link type="text/css" rel="stylesheet" media="all" href="css/hnd.css" />
+	<!--[if lte IE 8]>
+		<link type="text/css" rel="stylesheet" media="all" href="css/ielte8.css" />
+	<![endif]-->
+
+	<style type="text/css">
+		#topic_header
+		{
+			background-color: #EFEFEF;
+		}
+	</style>
+
+	
+
+	<script type="text/javascript" src="js/chmRelative.js"></script>
+	
+	
+</head>
+
+<body>
+
+
+
+	
+		<div id="topic_header">
+			<div id="topic_header_content">
+				<h1>Creating a RowSet</h1>
+				
+				
+				<div id="topic_breadcrumb">
+					<a href="RowsetObject.htm">Rowset Object</a> &rsaquo;&rsaquo; 
+				</div>
+				
+			</div>
+			
+			<div id="topic_header_nav">
+				
+				
+				<a href="RowsetObject.htm"><img src="img/arrow_up.png" alt="Parent"/></a>
+				
+				
+				
+				<a href="RowsetObject.htm"><img src="img/arrow_left.png" alt="Previous"/></a>
+				
+				
+				
+				<a href="Navigationmethodsanddatas.htm"><img src="img/arrow_right.png" alt="Next"/></a>
+				
+				
+			</div>
+			
+			<div class="clear"></div>
+		</div>
+	
+	
+	<div id="topic_content">
+		
+<p class="rvps2"><span class="rvts11">Rowset object is similar to RecordSet of ADO, TDatabase for DBF and oQuery of TMySql and TDolphin. RowSet works more like DBF and RecordSet and differences from oQuery of TMySql and Dolphin are discussed here.</span></p>
+<p class="rvps2"><span class="rvts11"><br/></span></p>
+<p class="rvps2"><span class="rvts11">We must use rowset method to create a rowset object, and there are many ways to create a rowset. Let's see some of &nbsp;them:&nbsp;</span></p>
+<p class="rvps2"><span class="rvts11"><br/></span></p>
+<p class="rvps2"><span class="rvts11"><br/></span></p>
+<p class="rvps2"><span class="rvts15">Option (1):</span></p>
+<p class="rvps2"><span class="rvts11"><br/></span></p>
+<p class="rvps5"><span class="rvts15">oRs := oCn:RowSet( cTable(or)cSql, [lShowError] )</span><br/><span class="rvts11">This is similar to other libs. The parameter can also be a table name without prefixing "select * from". If the last optional parameter is .T., error message is displayed in case of failure.</span><br/><span class="rvts11"><br/></span></p>
+<p class="rvps2"><span class="rvts11"></span><br/><span class="rvts15">Option (2):</span></p>
+<p class="rvps2"><span class="rvts15"><br/></span></p>
+<p class="rvps5"><span class="rvts15">oRs := oCn:RowSet( cSql/table, NumRows, [lShowError] )</span><br/><span class="rvts11">This method works only for either (a) simple table name or (b) if the sql statements ends with "ORDER BY &lt;x&gt;". This method internally uses LIMIT/OFFSET clauses to retrieve the first NumRows records.</span></p>
+<p class="rvps5"><span class="rvts11"></span><br/><span class="rvts11">Later we can use&nbsp;</span><br/><span class="rvts15">oRs:ReadNext( n )</span><span class="rvts11">&nbsp;--&gt; lMoreRecsRemaining</span><br/><span class="rvts11">to read next n records or</span><br/><span class="rvts15">oRs:ReadNext()</span><span class="rvts11">&nbsp;to read all remaining records.</span></p>
+<p class="rvps5"><span class="rvts11">DATA&nbsp;</span><span class="rvts15">oRs:lMore</span><span class="rvts11">&nbsp;indicates if there are some more records to be read. When this data is false it indicates that all records are read.</span><br/><span class="rvts11"></span><br/><span class="rvts11">Note: It is expected that the users are well acquinted with the issues, side-effects and possible inaccuracies while using LIMIT clause. Desirable to be thorough with MySql documentation. By far using Limit/Offset is safer when ordered by primary key.</span></p>
+<p class="rvps2"><span class="rvts11"><br/></span></p>
+<p class="rvps2"><span class="rvts11"><br/></span></p>
+<p class="rvps2"><span class="rvts15">Option (3):</span></p>
+<p class="rvps5"><span class="rvts11"></span><br/><span class="rvts15">oRs := oCn:RowSet( cSql, aParams, [lShowError] )</span><br/><span class="rvts15">cSql</span><span class="rvts11"> should be a parameterised statement</span><br/><span class="rvts15">aParams</span><span class="rvts11"> is array of values to be used in the place of parameters.</span></p>
+<p class="rvps5"><span class="rvts11"><br/></span></p>
+<p class="rvps5"><span class="rvts11">Example:</span></p>
+<p class="rvps6"><span class="rvts14">cState :=&nbsp;"NY"</span><br/><span class="rvts14">nMinAge :=&nbsp;41</span><br/><span class="rvts14">nMaxAge :=&nbsp;50</span><br/><span class="rvts14">oRs := oCn:RowSet(&nbsp;"select * from `customer` where `state` = ? and 'age' between ? and ?",&nbsp;{&nbsp;cState, nMinAge, nMaxAge&nbsp;}&nbsp;)</span></p>
+<p class="rvps6"><span class="rvts14"><br/></span></p>
+<p class="rvps6"><span class="rvts11">These values are substituted for the 3 place holders before executing the sql. Later we can use :</span><br/><span class="rvts15">oRs:Requery</span><span class="rvts11">( aNewParams ), In the above example we can use</span></p>
+<p class="rvps6"><span class="rvts11"></span><br/><span class="rvts14">cState&nbsp; :=&nbsp;"WA"</span><br/><span class="rvts14">nMinAge :=&nbsp;51</span><br/><span class="rvts14">nMaxAge :=&nbsp;60</span><br/><span class="rvts14">oRs:Requery(&nbsp;{&nbsp;cState, nMinAge, nMaxAge&nbsp;}&nbsp;)</span></p>
+<p class="rvps5"><span class="rvts6"></span><br/><span class="rvts6"></span><br/><span class="rvts11">The data in the same rowset is replaced with the results of the new query.</span><br/><span class="rvts11"></span><br/><span class="rvts15">Parameters:</span><br/><span class="rvts11">Place-holders for the parameters can be specified in any manner like:</span><br/><span class="rvts11">? ? ? : like in sql</span><br/><span class="rvts11">&amp;1, &amp;2, ... : compatible with other libs</span><br/><span class="rvts11"></span><br/><span class="rvts11">Or named parameters:</span><br/><span class="rvts11">:param1, :param2, ... : standard sql</span><br/><span class="rvts11">&amp;param1, &amp;param2, .. : compatible with other libs</span><br/><span class="rvts11"></span><br/><span class="rvts11">In the case of named parameters the array needs to be a multi-dim { { value1, value2, ..} ... }</span></p>
+<p class="rvps2"><span class="rvts16"><br/></span></p>
+<p class="rvps2"><span class="rvts6"></span><br/><span class="rvts15">Option (4):</span></p>
+<p class="rvps5"><span class="rvts11">:</span><br/><span class="rvts15">oRs := oCn:Call( cStoredProc, params, ... )</span><br/><span class="rvts11"></span><br/><span class="rvts11">A RowSet can also be created by calling a Stored Procedure returning a result set. In case the stored procedure is called with parameters, subsequenlty oRs:Requery( params ) can be called with same parameters with different values.</span><br/><span class="rvts11">Though in such cases, the real SQL statement executed by the stored procedure is not visible, the rowset object makesw its best efforts to identify the base table and prepares appropriately to Requery, Refresh and Resync.</span><br/><span class="rvts6"><br/></span></p>
+<p class="rvps2"><span class="rvts6"></span><br/><span class="rvts15">Option(5):</span></p>
+<p class="rvps5"><span class="rvts11"></span><br/><span class="rvts15">oRs2 := oRs:Clone()</span><br/><span class="rvts11"></span><br/><span class="rvts11">This works similar to the ADO method Clone().</span><br/><span class="rvts11">All the Clones work on the same data but can be sorted / filtered independently.</span><br/><span class="rvts11">All changes in one RowSet are automatically seen in all the Clones.</span><br/><span class="rvts11">The internal linkage of the Clones does not work / broken in the following cases.</span><br/><span class="rvts11">a) Deletions and Inserts are not seen by other clones. (differs from ADO)</span><br/><span class="rvts11">b) ReQuery() of a Clone totally de-links it from other clones. (like ADO)</span></p>
+<p class="rvps5"><span class="rvts11"><br/></span></p>
+<p class="rvps2"><span class="rvts11">In all the options, </span><span class="rvts15">oCN</span><span class="rvts11"> is a connection object &nbsp;you should create previously. You also can use </span><span class="rvts15">Query Method</span><span class="rvts11">. Actually Query/Rowset are the same.</span><span class="rvts6"></span></p>
+<p class="rvps4" style="clear: both;"><span class="rvts12">Created with the Personal Edition of HelpNDoc: </span><a class="rvts13" href="https://www.helpndoc.com/feature-tour">Easily create Web Help sites</a></p>
+
+	</div>
+	
+	
+		<div id="topic_footer">
+
+			<div id="topic_footer_content">
+				Copyright &copy; &lt;Dates&gt; by &lt;Authors&gt;. All Rights Reserved.
+			</div>
+		</div>
+	
+
+	<div id="custom_footer"></div>
+
+	
+	
+
+	
+</body>
+	
+</html>
+

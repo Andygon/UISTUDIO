@@ -1,0 +1,1 @@
+SetTimer result=      9999 hWnd=  14095902 at 06:01:56

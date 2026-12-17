@@ -1,0 +1,127 @@
+/*
+
+This file gets the content and settings for IPMs from ipm-settings.js
+
+*/
+
+//--------------------------------------
+// Execution
+//--------------------------------------
+
+window.onload = function() {
+
+  var product  = getParam('p') ? getParam('p') : 'ue';
+  var lang     = getParam('l');
+
+
+  /* ----------------------------------
+      1) Localize strings
+  ------------------------------------- */
+  if (!lang || loc_supportedLangs.indexOf(lang) == -1) {
+    lang = "en";
+  }
+
+  for (var str in loc_langs) {
+    var uid = 'l_' + str;
+    var els = document.querySelectorAll('.' + uid);
+    for (var i = 0; i < els.length; i++) {
+      els[i].innerHTML = loc_langs[str][lang];
+    }
+  }
+
+  /* ----------------------------------
+      2) Set aplication name
+  ------------------------------------- */
+  var productName = document.getElementById('productName');
+  productName.innerHTML = conf_apps[product].appname;
+
+  /* ----------------------------------
+      Done
+  ------------------------------------- */
+  window.location.href = "#ONLOADCOMPLETE";
+}
+
+
+// Object with app names and properties
+conf_apps = {
+
+  ue: {
+    appname: 'UltraEdit'
+  },
+
+  ues: {
+    appname: 'UEStudio'
+  },
+
+  uep: {
+    appname: 'UE Mobile'
+  },
+
+  uc: {
+    appname: 'UltraCompare'
+  },
+
+  uf: {
+    appname: 'UltraFinder'
+  },
+
+  us: {
+    appname: 'UltraSentry'
+  },
+
+  ucp: {
+    appname: 'UC Mobile'
+  }
+};
+
+
+/* -----------------------------
+Internally used functions
+----------------------------- */
+
+
+/* IE9 doesn't support indexOf so we have to create it ourselves */
+if (!Array.prototype.indexOf) {
+  Array.prototype.indexOf = function (searchElement /*, fromIndex */ ) {
+    'use strict';
+    if (this == null) {
+      throw new TypeError();
+    }
+    var n, k, t = Object(this),
+        len = t.length >>> 0;
+
+    if (len === 0) {
+      return -1;
+    }
+    n = 0;
+    if (arguments.length > 1) {
+      n = Number(arguments[1]);
+      if (n != n) { // shortcut for verifying if it's NaN
+        n = 0;
+      } else if (n != 0 && n != Infinity && n != -Infinity) {
+        n = (n > 0 || -1) * Math.floor(Math.abs(n));
+      }
+    }
+    if (n >= len) {
+      return -1;
+    }
+    for (k = n >= 0 ? n : Math.max(len - Math.abs(n), 0); k < len; k++) {
+      if (k in t && t[k] === searchElement) {
+        return k;
+      }
+    }
+    return -1;
+  };
+}
+
+// Gets URL parameters
+function getParam(name) {
+  return decodeURIComponent((new RegExp('[?|&]' + name + '=' + '([^&;]+?)(&|#|;|$)').exec(location.search)||[,""])[1].replace(/\+/g, '%20'))||null
+}
+
+
+// replace the innerHTML of an element (targeted by ID)
+function replaceInnerHTML(replaceID, replaceWith) {
+  var e = document.getElementById(replaceID);
+  if (e) e.innerHTML = replaceWith;
+}

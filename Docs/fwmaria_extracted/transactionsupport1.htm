@@ -1,0 +1,109 @@
+﻿<!DOCTYPE html>
+
+<html>
+	
+<head>
+	<title>Transaction support</title>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="description" content="" />
+    <meta name="generator" content="HelpNDoc Personal Edition 8.3.1.337" />
+	
+	
+	
+	<link type="text/css" rel="stylesheet" media="all" href="css/reset.css" />
+	<link type="text/css" rel="stylesheet" media="all" href="css/base.css" />
+	<link type="text/css" rel="stylesheet" media="all" href="css/hnd.css" />
+	<!--[if lte IE 8]>
+		<link type="text/css" rel="stylesheet" media="all" href="css/ielte8.css" />
+	<![endif]-->
+
+	<style type="text/css">
+		#topic_header
+		{
+			background-color: #EFEFEF;
+		}
+	</style>
+
+	
+
+	<script type="text/javascript" src="js/chmRelative.js"></script>
+	
+	
+</head>
+
+<body>
+
+
+
+	
+		<div id="topic_header">
+			<div id="topic_header_content">
+				<h1>Transaction support</h1>
+				
+				
+				<div id="topic_breadcrumb">
+					<a href="RowsetObject.htm">Rowset Object</a> &rsaquo;&rsaquo; 
+				</div>
+				
+			</div>
+			
+			<div id="topic_header_nav">
+				
+				
+				<a href="RowsetObject.htm"><img src="img/arrow_up.png" alt="Parent"/></a>
+				
+				
+				
+				<a href="ReQueryRefreshandReSync.htm"><img src="img/arrow_left.png" alt="Previous"/></a>
+				
+				
+				
+				<a href="RowSetinBatchmode.htm"><img src="img/arrow_right.png" alt="Next"/></a>
+				
+				
+			</div>
+			
+			<div class="clear"></div>
+		</div>
+	
+	
+	<div id="topic_content">
+		
+<p class="rvps2"><span class="rvts11">Transactions&nbsp;must be used when you have a group of actions that must be atomic&nbsp;(either all succeed or none succeed) Wrapping these actions in a transaction allows you to rollback actions that have already succeeded when you encounter an error.</span></p>
+<p class="rvps2"><span class="rvts11"><br/></span></p>
+<p class="rvps2"><span class="rvts11">There are three methods that can be used to implement Mysql Transactions:</span></p>
+<p class="rvps2"><span class="rvts11"><br/></span></p>
+<p class="rvps5"><span class="rvts15">&nbsp;BeginTransaction()</span><span class="rvts6"> - T</span><span class="rvts11">riggers the start of a transaction.</span></p>
+<p class="rvps5"><span class="rvts11"></span><br/><span class="rvts15">&nbsp;CommitTransaction()</span><span class="rvts6"> - &nbsp;</span><span class="rvts11">Allows the changes made to the database to become permanent.&nbsp;</span></p>
+<p class="rvps5"><span class="rvts11"></span><br/><span class="rvts15">&nbsp;RollBack()</span><span class="rvts6"> - A</span><span class="rvts11">llows you to undo the changes you have made to the database, therefore returning the database to its previous (last commit) state.</span></p>
+<p class="rvps5"><span class="rvts6"><br/></span></p>
+<p class="rvps2"><span class="rvts11">Bellow you have a sample code, to implement Mysql transaction.</span></p>
+<p class="rvps2"><span class="rvts11"><br/></span></p>
+<p class="rvps5"><span class="rvts11">lError := .F.</span><br/><span class="rvts11">oCn:BeginTransaction()</span><br/><span class="rvts11">oCn:lThrowError := .T.</span></p>
+<p class="rvps5"><span class="rvts11"></span><br/><span class="rvts11">TRY</span><br/><span class="rvts11">&nbsp; &nbsp;oCn:Insert(....)</span><br/><span class="rvts11">&nbsp; &nbsp;oCn:Update(...)</span><br/><span class="rvts11">&nbsp; &nbsp;oCn:Execute( "INSERT ... " )</span><br/><span class="rvts11">&nbsp; &nbsp;...</span><br/><span class="rvts11">CATCH</span><br/><span class="rvts11">&nbsp; &nbsp;lError := .T.</span><br/><span class="rvts11">END</span></p>
+<p class="rvps5"><span class="rvts11"></span><br/><span class="rvts11">oCn:lThrowError := .F.</span><br/><span class="rvts11">IF lError</span><br/><span class="rvts11">&nbsp; &nbsp;oCn:RollBack()</span><br/><span class="rvts11">ELSE</span><br/><span class="rvts11">&nbsp; &nbsp;oCn:CommitTransaction()</span></p>
+<p class="rvps5"><span class="rvts11">ENDIF</span><span class="rvts6"></span></p>
+<p class="rvps4" style="clear: both;"><span class="rvts12">Created with the Personal Edition of HelpNDoc: </span><a class="rvts13" href="https://www.helpndoc.com">Full-featured Documentation generator</a></p>
+
+	</div>
+	
+	
+		<div id="topic_footer">
+
+			<div id="topic_footer_content">
+				Copyright &copy; &lt;Dates&gt; by &lt;Authors&gt;. All Rights Reserved.
+			</div>
+		</div>
+	
+
+	<div id="custom_footer"></div>
+
+	
+	
+
+	
+</body>
+	
+</html>
+

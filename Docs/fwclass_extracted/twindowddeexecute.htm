@@ -1,0 +1,72 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<html>
+<head>
+   <title>DDEExecute</title>
+   <meta name="generator" content="Help & Manual">
+   <meta name="keywords" content="TWindow:DDEExecute">
+</head>
+
+
+
+<body bgcolor="#FFFFE1">
+
+
+<table width="100%" border="0" cellspacing="0" cellpadding="2" bgcolor="#C0C0C0">
+  <tr>
+    <td align="left">
+      
+<span style="font-family:Courier New; font-size:12pt; color:#000000"><b>TWindow:DDEExecute
+<br>
+</b></span>
+    </td>
+    <td align="right">
+     <font face="Arial" size="2">
+     <a href="twindowddeack.htm">Previous</a>&nbsp;
+     <a href="tacctable.htm">Top</a>&nbsp;
+     <a href="twindowddeinitiate.htm">Next</a>
+     </font>
+    </td>
+  </tr>
+</table>
+<br>
+
+
+<span style="font-family:Courier New; font-size:10pt; color:#000000">
+<br>
+Execute DDE command  
+<br>
+  
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax:
+<br>
+</b></span><span style="font-family:Courier New; font-size:10pt; color:#000000">   
+<br>
+TWindow:DdeExecute( &lt;hWndSender&gt;, &lt;nCommand&gt; )  \\
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters:
+<br>
+</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">
+<br>
+<b>&lt;hWndSender&gt; </b>The handle off the DDE client window who initiated the command.
+<br>
+
+<br>
+<b>&lt;nCommand&gt; </b>The command sent by the DDE client window. It is actually a handle to  a GLOBAL ATOM.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Purpose:
+<br>
+</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">
+<br>
+Whenever the DDE server window receives a DDE command from a client the eventhandler calls this method with information about the application that requested the command an the actual command.
+<br>
+
+<br>
+</span></span></span>
+
+</body>
+</html>
+

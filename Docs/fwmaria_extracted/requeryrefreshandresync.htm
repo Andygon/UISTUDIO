@@ -1,0 +1,118 @@
+﻿<!DOCTYPE html>
+
+<html>
+	
+<head>
+	<title>ReQuery(), Refresh() and ReSync()</title>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="description" content="" />
+    <meta name="generator" content="HelpNDoc Personal Edition 8.3.1.337" />
+	
+	
+	
+	<link type="text/css" rel="stylesheet" media="all" href="css/reset.css" />
+	<link type="text/css" rel="stylesheet" media="all" href="css/base.css" />
+	<link type="text/css" rel="stylesheet" media="all" href="css/hnd.css" />
+	<!--[if lte IE 8]>
+		<link type="text/css" rel="stylesheet" media="all" href="css/ielte8.css" />
+	<![endif]-->
+
+	<style type="text/css">
+		#topic_header
+		{
+			background-color: #EFEFEF;
+		}
+	</style>
+
+	
+
+	<script type="text/javascript" src="js/chmRelative.js"></script>
+	
+	
+</head>
+
+<body>
+
+
+
+	
+		<div id="topic_header">
+			<div id="topic_header_content">
+				<h1>ReQuery(), Refresh() and ReSync()</h1>
+				
+				
+				<div id="topic_breadcrumb">
+					<a href="RowsetObject.htm">Rowset Object</a> &rsaquo;&rsaquo; 
+				</div>
+				
+			</div>
+			
+			<div id="topic_header_nav">
+				
+				
+				<a href="RowsetObject.htm"><img src="img/arrow_up.png" alt="Parent"/></a>
+				
+				
+				
+				<a href="FilteringRowSet.htm"><img src="img/arrow_left.png" alt="Previous"/></a>
+				
+				
+				
+				<a href="Transactionsupport1.htm"><img src="img/arrow_right.png" alt="Next"/></a>
+				
+				
+			</div>
+			
+			<div class="clear"></div>
+		</div>
+	
+	
+	<div id="topic_content">
+		
+<p class="rvps2"><span class="rvts11"><br/></span></p>
+<p class="rvps2"><span class="rvts11">Requery( params ), Refresh() and Resync() are unique to RowSet.</span></p>
+<p class="rvps2"><span class="rvts11"><br/></span></p>
+<p class="rvps2"><span class="rvts15">ReQuery()</span></p>
+<p class="rvps5"><span class="rvts11">Reads the entire rowset again from the Server using the original SQL and replaces the previous data with new data. This method works exactly like ADO's Requery.</span><br/><span class="rvts11"><br/></span></p>
+<p class="rvps2"><span class="rvts11"></span><br/><span class="rvts15">ReQuery( params )</span></p>
+<p class="rvps5"><span class="rvts11">In case the RowSet was originally created using parameterised query as explained above, we can use different parameters and read different results. New results replace the present data.</span></p>
+<p class="rvps2"><span class="rvts11"></span><br/><span class="rvts15">Refresh()</span></p>
+<p class="rvps5"><span class="rvts11">This method reads from the server only the modifications and insertions made after first read or previous Refresh() and updates the RowSet. Even on very large data this is very fast and definitely far better than ReQuery() to update the RowSet to sync with other net work users' changes.</span><br/><span class="rvts11"></span><br/><span class="rvts15">Conditions for usage</span><span class="rvts11">: (a) The rowset should have a primary key or unique key and (b) also a timestamp field that is updated with every modificaton.</span><br/><span class="rvts11"></span><br/><span class="rvts11">This field can be created at the time of creation of table by using "=" as field type. Example:</span><br/><span class="rvts11"><br/></span></p>
+<p class="rvps6"><span class="rvts14">oCn:CreateTable(&nbsp;"tablename",&nbsp;{{&nbsp;"createdat",&nbsp;"@",&nbsp;8,&nbsp;0&nbsp;}, ;</span><br/><span class="rvts14"> &nbsp; &nbsp; &nbsp; &nbsp;</span><span class="rvts14"> &nbsp; &nbsp; &nbsp; &nbsp;</span><span class="rvts14"> &nbsp; &nbsp; &nbsp; &nbsp;</span><span class="rvts14"> &nbsp; &nbsp; &nbsp; &nbsp;</span><span class="rvts14"> &nbsp; &nbsp; &nbsp; &nbsp;</span><span class="rvts14"> &nbsp; &nbsp; &nbsp; &nbsp;</span><span class="rvts14"> &nbsp;{&nbsp;"changedat",&nbsp;"=",&nbsp;8,&nbsp;0&nbsp;}&nbsp;}, .T.&nbsp;)</span><br/><span class="rvts11">&nbsp;</span></p>
+<p class="rvps5"><span class="rvts11"></span><br/><span class="rvts15">Limitations: </span><span class="rvts11">Refresh() can not get data about records deleted by other users. We need different approach for that.</span><br/><span class="rvts11"><br/></span></p>
+<p class="rvps2"><span class="rvts11"></span><br/><span class="rvts15">ReSync()</span></p>
+<p class="rvps5"><span class="rvts11">Reads from the server data of the current record only and refreshes data of current record. Works if the rowset contains primary/unique key or all other values together can uniquely identify a record on the server.</span><br/><span class="rvts11"></span><br/><span class="rvts11">In case of simple to complex sql statements with multiple tables also, as long as the rowset object is able to detect the main table, Refresh() and Resync() work.</span><br/><span class="rvts11"></span><br/><span class="rvts11">Resync() is the most used function internally. After every save, the saved record is Resynced.</span></p>
+<p class="rvps5"><span class="rvts11"><br/></span></p>
+<p class="rvps2"><span class="rvts11">When we are </span><span class="rvts15">navigating the browse</span><span class="rvts11">, this will update the row from the server. Not all visible rows but the current row.</span></p>
+<p class="rvps2"><span class="rvts11"><br/></span></p>
+<p class="rvps5"><span class="rvts11">oRs:NetChanged(&nbsp;[RecNo],&nbsp;[@lDeleted]&nbsp;)&nbsp;// --&gt;lChanged</span></p>
+<p class="rvps5"><span class="rvts11">oBrw:bChange&nbsp;:=&nbsp;{&nbsp;||&nbsp;If(&nbsp;oRs:NetChanged(), oBrw:RefreshCurrent(),&nbsp;nil&nbsp;)&nbsp;}</span></p>
+<p class="rvps5"><span class="rvts11"><br/></span></p>
+<p class="rvps5"><span class="rvts11"></span><br/><span class="rvts11"><br/></span></p>
+<p class="rvps7"><span class="rvts19"><br/></span></p>
+<p class="rvps2"><span class="rvts6"><br/></span></p>
+<p class="rvps2"><span class="rvts6"></span><span class="rvts6"></span></p>
+<p class="rvps4" style="clear: both;"><span class="rvts12">Created with the Personal Edition of HelpNDoc: </span><a class="rvts13" href="https://www.helpndoc.com/feature-tour/create-ebooks-for-amazon-kindle">Free Kindle producer</a></p>
+
+	</div>
+	
+	
+		<div id="topic_footer">
+
+			<div id="topic_footer_content">
+				Copyright &copy; &lt;Dates&gt; by &lt;Authors&gt;. All Rights Reserved.
+			</div>
+		</div>
+	
+
+	<div id="custom_footer"></div>
+
+	
+	
+
+	
+</body>
+	
+</html>
+

@@ -1,0 +1,1 @@
+SetupScintilla after SCI_SETCODEPAGE at 11:23:57

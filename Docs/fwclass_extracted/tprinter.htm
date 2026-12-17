@@ -1,0 +1,866 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<html>
+<head>
+   <title>TPrinter</title>
+   <meta name="generator" content="Help & Manual">
+   <meta name="keywords" content="TPrinter">
+</head>
+
+
+
+<body bgcolor="#FFFFE1">
+
+
+<table width="100%" border="0" cellspacing="0" cellpadding="2" bgcolor="#C0C0C0">
+  <tr>
+    <td align="left">
+      
+<span style="font-family:Courier New; font-size:12pt; color:#000000"><b>TPrinter
+<br>
+</b></span>
+    </td>
+    <td align="right">
+     <font face="Arial" size="2">
+     <a href="tpreview.htm">Previous</a>&nbsp;
+     <a href="tacctable.htm">Top</a>&nbsp;
+     <a href="tprogress.htm">Next</a>
+     </font>
+    </td>
+  </tr>
+</table>
+<br>
+
+
+<span style="font-family:Courier New; font-size:12pt; color:#000000"><b>
+<br>
+</b><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>Printer management as objects</b></span><span style="font-family:Courier New; font-size:12pt; color:#000000"><b>
+<br>
+
+<br>
+</b></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#0000FF"><b>DATA
+<br>
+
+<br>
+</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>hDC&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Handle of the Device Context of the Printer&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>hDCOut&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Handle of the current metafile in use if file output specified&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>aMeta&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Arrays of metafiles names generated in disk&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>cDevice&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The name of the output device&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>cDocument&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The name of the spooler document&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>cDriver&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The name of the printer driver in use&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>cModel&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Alternative printer to use&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>cPort&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The name of the port used&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>cDir&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The path for the metafiles storage. By default TEMP&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nPage&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The page currently printed&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nXOffset&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Coordinates of the virtual page origin&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nYOffset&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Coordinates of the virtual page origin&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nPad&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Default pad for all the Say instructions:
+<br>
+
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#define PAD_LEFT&nbsp;&nbsp;&nbsp;0
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#define PAD_RIGHT&nbsp;&nbsp;&nbsp;1
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#define PAD_CENTER&nbsp;&nbsp;&nbsp;2
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nOrient&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Default orientation for the printed page:
+<br>
+
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#define DMORIENT_PORTRAIT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;0
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#define DMORIENT_LANDSCAPE&nbsp;&nbsp;&nbsp;1
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lModified&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">If the printer device handle should be initialized again&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lMeta&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">If the output has to go to metafiles in disk&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lStarted&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">If the printing already started&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>lPrvModal&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">If the preview window should be executed in modal mode&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>oFont&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Default font to use for printing&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#0000FF"><b>
+<br>
+METHODS
+<br>
+</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"> 
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>New&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Constructor from source code
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">TPrinter():New( &lt;cDocument&gt;, &lt;lUser&gt;, &lt;lMeta&gt;, &lt;cModel&gt;, &lt;lModal&gt; )
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>&lt;cDocument&gt;</b> The name to assign to cDocument DATA, which it is the name of the spooler document to generate  <b>&lt;lUser&gt; </b>To let the user interactively select the printer to use.  <b>&lt;lMeta&gt;</b>  To PREVIEW the printout work.  <b>&lt;cModel&gt; </b>To select a different printer from the default one. It is the name of any printer installed in the system, (FiveWin PrintBegin() function generates this name from a partial name or from an index name). See Printer xBase Commands for a sample.  <b>&lt;lModal&gt; </b>If the preview window should be executed in modal mode
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>
+<br>
+End&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Destroys the current printer object
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:End()  This method should be used to release the current printer object and all its associated handles. It is the latest operation to perform with a printer object.  <span style="font-family:Courier New; font-size:10pt; color:#FF0000">Warning:</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"> The printer object does not destroy any related font you may have created. You must destroy the fonts you create for the printer: <span style="font-family:Courier New; font-size:10pt; color:#008000"> </span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">DEFINE FONT oFont NAME ... SIZE ... OF oPrn oFont:End()         // Destroy the font  &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>EndPage&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Ends the actual printed page.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:EndPage() This method completes the current page. Once you do it, there is no way to perform any further printing on this same page. 
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>FillRect&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Fills a rectangle with a specified brush object.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:FillRect( &lt;aRect&gt;, &lt;oBrush&gt; )
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>&lt;aRect&gt;</b> It is an array with the rectangle dimensions: { nTop, nLeft, nBottom, nRight }  <b>&lt;oBrush&gt;</b> It is the brush object to use for filling the rectangle area. To create the brush use:  DEFINE BRUSH oBrush ... &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Arc&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Draws an elliptical arc.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:Arc( &lt;nTop&gt;, &lt;nLeft&gt;, &lt;nBottom&gt;, &lt;nRight&gt;, &lt;nXB&gt;, &lt;nYB&gt;, &lt;nXE&gt;, &lt;nYE&gt;, &lt;oPen&gt; )
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>&lt;nTop&gt; </b>The coordinates of the bounding rectangle. By default they  <b>&lt;nBottom&gt; </b>are expressed in pixels, unless a different  <b>&lt;nLeft&gt;</b> SetMapMode() mode is selected. <b>&lt;nRight&gt; &lt;nXB&gt;</b> The X coordinate of the ending point of the radial line defining the starting point of the arc. <b>&lt;nYB&gt;</b> The Y coordinate of the ending point of the radial line defining the starting point of the arc. <b>&lt;nXE&gt;</b> The X coordinate of the ending point of the radial line defining the ending point of the arc. <b>&lt;nYE&gt;</b> The Y coordinate of the ending point of the radial line defining the ending point of the arc.<b> &lt;oPen&gt;</b> It is an optional pen object to use for painting the arc.  To create it use:  DEFINE PEN oPen STYLE ... COLOR ... WIDTH ...
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">A logical value indicating if the operation was successfully performed. &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Box&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Draws a box.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:Box( &lt;nTop&gt;, &lt;nLeft&gt;, &lt;nBottom&gt;, &lt;nRight&gt;, &lt;oPen&gt; )
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>&lt;nTop&gt; </b>The coordinates of the box to draw. By default they  <b>&lt;nBottom&gt; </b>are expressed in pixels, unless a different  <b>&lt;nLeft&gt;</b> SetMapMode() mode is selected. <b>&lt;nRight&gt; &lt;oPen&gt;</b> It is an optional pen object to use for painting the box.  To create it use:  DEFINE PEN oPen STYLE ... COLOR ... WIDTH ...
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">A logical value indicating if the operation was successfully performed. &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Chord&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Draws a chord.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:Chord( &lt;nTop&gt;, &lt;nLeft&gt;, &lt;nBottom&gt;, &lt;nRight&gt;, &lt;nXB&gt;, &lt;nYB&gt;, &lt;nXE&gt;, &lt;nYE&gt;, &lt;oPen&gt; )
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>&lt;nTop&gt; </b>The coordinates of the bounding rectangle. By default they  <b>&lt;nBottom&gt; </b>are expressed in pixels, unless a different  <b>&lt;nLeft&gt;</b> SetMapMode() mode is selected. <b>&lt;nRight&gt; &lt;nXB&gt;</b> The X coordinate of the ending point of the radial line defining the beginning of the chord. <b>&lt;nYB&gt;</b> The Y coordinate of the ending point of the radial line defining the beginning of the chord. <b>&lt;nXE&gt;</b> The X coordinate of the ending point of the radial line defining the end of the chord. <b>&lt;nYE&gt;</b> The Y coordinate of the ending point of the radial line defining the end of the chord.<b> &lt;oPen&gt;</b> It is an optional pen object to use for painting the chord.  To create it use:  DEFINE PEN oPen STYLE ... COLOR ... WIDTH ...
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns:          </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">A logical value indicating if the operation was successfully performed. &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>CmRect2Pix&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Converts a rect from centimeters coordinates into pixels coordinates
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:CmRect2Pix( &lt;aRect&gt; )  \\ &lt;aPoint&gt;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>&lt;aRect&gt;</b> The rect in centimeters coordinates.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;aPoint&gt; The new rect in pixel coordinates &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Cmtr2Pix&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Converts a centimeters coordinates into pixels coordinates
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:Cmtr2Pix( &lt;@nRow&gt;, &lt;@nCol&gt; )  \\ &lt;aPoint&gt;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>&lt;nRow&gt;</b> The centimeters coordinates as numeric values. <b>&lt;nCol&gt;
+<br>
+</b><span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;aPoint&gt; An array with the new point in pixel coordinates:  { nTop, nLeft }  &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>DraftMode&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Select the draft mode for speed up the printing
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"> &lt;oPrn&gt;:DraftMode( &lt;lOnOff&gt; )  \\  &lt;nRetCode&gt;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>&lt;lOnOff&gt; </b>A logical value to turn on or off the draft mode.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">A numeric value indicating if the operation was successfully performed:  Positive&nbsp;&nbsp;&nbsp;The operation was successful Negative&nbsp;&nbsp;&nbsp;It was not performed  &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Ellipse&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Draws an ellipse.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:Ellipse( &lt;nTop&gt;, &lt;nLeft&gt;, &lt;nBottom&gt;, &lt;nRight&gt;, &lt;oPen&gt; )
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>&lt;nTop&gt; </b>The coordinates of the bounding rectangle. By default they  <b>&lt;nBottom&gt; </b>are expressed in pixels, unless a different  <b>&lt;nLeft&gt;</b> SetMapMode() mode is selected. <b>&lt;nRight&gt; &lt;oPen&gt;</b> It is an optional pen object to use for painting the ellipse.  To create it use:  DEFINE PEN oPen STYLE ... COLOR ... WIDTH ...
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns:          </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">A logical value indicating if the operation was successfully performed. &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>GetCopies&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Retrieves the number of copies for page selected on the printer dialog
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:GetCopies()  \\ &lt;nCopies&gt;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">None
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">A numeric value indicating the number of copies
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>GetDriver&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Retrieves the driver name of the printer object
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:GetDriver()
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">None
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Name of driver &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>GetOrientation&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Retrieves the printer orientation.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:GetOrientation()  \\ &lt;nOrientation&gt;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">None
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">A numeric value indicating the orientation type:  1&nbsp;&nbsp;&nbsp;Portrait 2&nbsp;&nbsp;&nbsp;LandScape &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>GetPages&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Retrieves the From &amp; To pages selected on the printer dialog
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:GetPages([@nFrom], [@nTo])  \\ &lt;{nFrom, nTo}&gt;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">nFrom and nTo passed by reference (Optional)
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">A two dimensions array with the nFrom and nTo values &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>GetPhySize&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Retrieves the paper physical dimensions
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:GetPhySize()  \\ &lt;aSize&gt;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">None
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">An array with the dimensions of the paper: {nHeight ,Widt} &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>GetPixel&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Gets and optionally sets the color of a given pixel
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:GetPixel( &lt;nRow&gt;, &lt;nCol&gt;, &lt;nRGBColor&gt; )
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>&lt;nRow&gt;</b> The coordinates of the pixel.  <b>&lt;nCol&gt;</b> <b>&lt;nRGBColor&gt;</b> The optional new color for the pixel.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The current color of the pixel  &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>GetPort&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Retrieves the port of the printer object
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:GetPort()
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">None
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Name of port &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>GetTextHeight&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Retrieves text Height for a specific font object
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:GetTextHeight( &lt;cText&gt;, &lt;oFont&gt; ) \\ &lt;nHeight&gt;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>&lt;cText&gt; </b>The text to retrieve its height.  <b>&lt;oFont&gt; </b>A font object. By default it uses the default font oFont of the printer object.   To create it use:  DEFINE FONT oFont NAME ... SIZE ...
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The height for that specified font. In fact, this height it is not depending on the text, but just on the font object. &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>GetTextWidth&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Retrieves text Width for a specific font object
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:GetTextWidth( &lt;cText&gt;, &lt;oFont&gt; ) \\ &lt;nWidth&gt;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>&lt;cText&gt; </b>The text to retrieve its width.  <b>&lt;oFont&gt;</b> A font object. By default it uses the default font oFont of the printer object.   To create it use:  DEFINE FONT oFont NAME ... SIZE ...
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The width for that specified font. &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>ImportWMF&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Imports a Windows metafile to be used as template
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:ImportWMF( &lt;cFile&gt;, &lt;lPlaceable&gt; ) \\ nil
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b> &lt;cFile&gt; </b>The name of the Windows metafile WMF file to use as a template for printing.  <b>&lt;lPlaceable&gt; </b>If it is a placeable metafile. By default is .t..
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">This new powerful FiveWin feature lets you use i.e.: Corel Draw to design a form, later you save it as a Windows metafile WMF file and use it from the FiveWin printer object. See SAMPLES\Corel.prg All the printed pages will show the metafile as their background, letting you place on it certain information. It is a very quick and easy way to design forms. &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>ImportRaw&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Imports a RAW file
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:ImportRAW( &lt;cFile&gt; )
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b> &lt;cFile&gt; </b>The name of the RAW file to import &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Inch2Pix&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Converts a inches coordinates into pixels coordinates
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"> &lt;oPrn&gt;:Inch2Pix( &lt;nRow&gt;, &lt;nCol&gt; )  \\ &lt;aPoint&gt;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>&lt;nRow&gt; </b>The inches coordinates as numeric values. <b>&lt;nCol&gt;
+<br>
+</b><span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;aPoint&gt; An array with the new point in pixel coordinates: { nTop, nLeft } &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Line&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Draws a line.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:Line( &lt;nTop&gt;, &lt;nLeft&gt;, &lt;nBottom&gt;, &lt;nRight&gt;, &lt;oPen&gt; ) \\  &lt;lSuccess&gt;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>&lt;nTop&gt; </b>The coordinates of the line to draw. By default they <b> &lt;nLeft&gt;</b> are expressed in pixels, unless a different <b>&lt;nBottom&gt;</b> SetMapMode() mode is selected<b> &lt;nRight&gt;</b>.  <b>&lt;oPen&gt;</b> It is an optional pen object to use for painting the box   To create it use:  DEFINE PEN oPen STYLE ... COLOR ... WIDTH ...
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">A logical value indicating if the operation was successfully performed. &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nHorzRes&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Retrieves the horizontal resolution.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:nHorzRes()  \\  &lt;nHorzRes&gt;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">None
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">A numeric value indicating the horizontal resolution of the printer expressed in pixels. &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nHorzSize&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Retrieves the width of the physical dimensions
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:nHorzSize()  \\  &lt;nHorzSize&gt;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">None
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">A numeric value indicating the physical dimensions of the printer page expressed in millimeters. &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nLogPixelX&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Retrieves the number of pixels per logical inch
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:nLogPixelX()  \\ &lt;nPixels&gt;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">None
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">A numeric value indicating the number of pixels per logical inch along the display width. &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nLogPixelY&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Retrieves the number of pixels per logical inch
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:nLogPixelY()  \\  &lt;nPixels&gt;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">None
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">A numeric value indicating the number of pixels per logical inch along the display height. &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nVertRes&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Retrieves the height of the printer page in raster lines
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"> &lt;oPrn&gt;:nVertRes()  \\  &lt;nVertRes&gt;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">None
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">A numeric value indicating the vertical resolution of the printer in raster lines. &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>nVertSize&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Retrieves the vertical dimensions in millimeters
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:nVertSize()  \\  &lt;nVertSize&gt;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">None
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">A numeric value indicating the vertical dimensions of the printer page in millimeters. &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Pie&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Draws a pie-shaped wedge bounded by the intersection of an ellipse and two radials.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:Pie( &lt;nTop&gt;, &lt;nLeft&gt;, &lt;nBottom&gt;, &lt;nRight&gt;, &lt;nXStartArc&gt;, &lt; nYStartArc &gt;, &lt;nXEndArc&gt;, &lt;nYEndArc&gt;, &lt;oPen&gt; )
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>&lt;nTop&gt; </b>The coordinates of the bounding rectangle. By default they  <b>&lt;nBottom&gt; </b>are expressed in pixels, unless a different  <b>&lt;nLeft&gt;</b> SetMapMode() mode is selected. <b>&lt;nRight&gt; &lt;nXB&gt;</b> The X coordinate of the ending point of the first radial. <b>&lt;nYB&gt;</b> The Y coordinate of the ending point of the first radial. <b>&lt;nXE&gt;</b> The X coordinate of the ending point of the second radial. <b>&lt;nYE&gt;</b> The Y coordinate of the ending point of the second radial.<b> &lt;oPen&gt;</b> It is an optional pen object to use for painting the pie.  To create it use:  DEFINE PEN oPen STYLE ... COLOR ... WIDTH ...
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">A logical value indicating if the operation was successfully performed. 
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Pix2Inch&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Converts pixels coordinates into inches coordinates
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:Pix2Inch( &lt;nRow&gt;, &lt;nCol&gt; ) \\  &lt;aPoint&gt;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>&lt;nRow&gt;</b> The pixels coordinates as numeric values. <b>&lt;nCol&gt;
+<br>
+</b><span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;aPoint&gt; An array with the new point in inches coordinates: { nTop, nLeft } &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Pix2Mmtr&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Change from pixels to millimeters coordinates
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:Pix2Mmtr( &lt;nRow&gt;, &lt;nCol&gt; )  \\ &lt;aPoint&gt;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>&lt;nRow&gt; </b>The pixels coordinates as numeric values. <b>&lt;nCol&gt;
+<br>
+</b><span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;aPoint&gt; An array with the new point in millimeters coordinates: { nTop, nLeft } &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Preview&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Make a preview of the print work
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"> &lt;oPrn&gt;:Preview()
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">None
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">nil
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">This method invokes the preview mode, which displays a window with a buttonbar, a visual page/s, to interactively let the user preview the print work and optionally to select what pages to finally send to the printer. &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Rebuild&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Rebuilds all the associated handles and files of the printer
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"> &lt;oPrn&gt;:Rebuild()  \\ nil
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">None
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Nothing
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Some printer methods require to rebuild the printer object to properly generate new handle values and also to reset the associated preview metafiles files array. FiveWin Printer object automatically invokes this method when it is required. &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>ResetDC&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Updates the associated device handle of the printer object
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:ResetDC()  \\ &lt;hNewDC&gt;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">None
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The handle of the original device context with updated values.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">FiveWin Printer object automatically uses this method when an update of its device handle is required. &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>RoundBox&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Draws a box with rounded corners.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:RoundBox( &lt;nTop&gt;, &lt;nLeft&gt;, &lt;nBottom&gt;, &lt;nRight&gt;, &lt;nWidth&gt;, &lt;nHeight&gt;, &lt;oPen&gt;, &lt;nBGColor&gt; )
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>&lt;nTop&gt; </b>The coordinates of the box to draw. By default they  <b>&lt;nBottom&gt; </b>are expressed in pixels, unless a different  <b>&lt;nLeft&gt;</b> SetMapMode() mode is selected. <b>&lt;nRight&gt; &lt;nWidth&gt;</b> The width of the ellipse used to draw the rounded corners. <b>&lt;nHeight&gt;</b> The height of the ellipse used to draw the rounded corners.<b> &lt;oPen&gt;</b> It is an optional pen object to use for painting the box. <b>&lt;nBGColor&gt;</b> It is an optional color to be used for the box background.  To create it use:  DEFINE PEN oPen STYLE ... COLOR ... WIDTH ...
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Nil. &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Say&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Prints a text at a certain coordinates.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:Say( &lt;nRow&gt;, &lt;nCol&gt;, &lt;cText&gt;, &lt;oFont&gt;, &lt;nWidth&gt;, &lt;nClrText&gt;, &lt;nBkMode&gt;, &lt;nPad&gt; )
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>&lt;nRow&gt; &lt;nCol&gt; </b>The coordinates where to display a text. They aregraphical coordinates, and may be pixels, inches, millimeters, twips, etc... accordingly to the current SetMapMode() active on the device. Pixels are used by default.  <b>&lt;cText&gt; </b>The text to display.  <b>&lt;oFont&gt; </b>An optional font object to use for printing.  <b>&lt;nWidth&gt; </b>The total width of the text. By default it is the width of the text.  <b>&lt;nClrText&gt; </b>An optional color to use for printing the text. <b> &lt;nBkMode&gt; </b>A numeric value indicating how to mix the text with the background: 1 Transparent 2 Opaque  <b>&lt;nPad&gt; </b>A numeric value indicating how align the text to print:  ( PAD_LEFT is used by default)  #define PAD_LEFT 0, #define PAD_RIGHT 1, #define PAD_CENTER 2
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>CmSay&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Exactly as Say method but the coordinates are in centimeters&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>InchSay&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Exactly as Say method but the coordinates are in inches&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SayBitmap&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Prints a Bitmap.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:SayBitmap( &lt;nRow&gt;, &lt;nCol&gt;, &lt;xBitmap&gt;, &lt;nWidth&gt;,&lt;nHeight&gt;, &lt;nRaster&gt; ) \\ nil
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>&lt;nRow&gt;</b> <b>&lt;nCol&gt;</b>The start coordinates for the bitmap. By default they are expressed in pixels, unless a different SetMapMode() is used.  <b>&lt;xBitmap&gt;</b> A string with the name of the BMP file to print, if it exits, or the name of the bitmap resource or a numeric value with the resource identifier if the bitmap should be loaded from resources.  <b>&lt;nHeight&gt; &lt;nWidth&gt; </b>The dimensions of the image to print original dimensions of the bitmap are used.. By default the operation to perform. Some of the possible values are:  #define MERGEPAINT&nbsp;&nbsp;&nbsp;12255782    // 0xBB0226 #define SRCAND&nbsp;&nbsp;&nbsp;8913094  <b>&lt;nRaster&gt;</b> An optional numeric value indicating the kind of raster(to review all possible operations with bitmaps we strongly recommend a Graphics management Windows book) &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SayImage&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Prints any kind of Image.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:SayImage( &lt;nRow&gt;, &lt;nCol&gt;, &lt;oImage&gt;, &lt;nWidth&gt;,&lt;nHeight&gt;, &lt;nRaster&gt; ) \\ nil
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>&lt;nRow&gt;</b> <b>&lt;nCol&gt;</b>The start coordinates for the bitmap. By default they are expressed in pixels, unless a different SetMapMode() is used.  <b>&lt;xBitmap&gt;</b> A string with the name of the BMP file to print, if it exits, or the name of the bitmap resource or a numeric value with the resource identifier if the bitmap should be loaded from resources.  <b>&lt;nHeight&gt; &lt;nWidth&gt; </b>The dimensions of the image to print original dimensions of the bitmap are used.. By default the operation to perform. Some of the possible values are:  #define MERGEPAINT&nbsp;&nbsp;&nbsp;12255782    // 0xBB0226 #define SRCAND&nbsp;&nbsp;&nbsp;8913094  <b>&lt;nRaster&gt;</b> An optional numeric value indicating the kind of raster(to review all possible operations with bitmaps we strongly recommend a Graphics management Windows book) &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SetAnisotropicMode&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Set the anisotropic mode.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:SetAnisotropicMode()  \\ &lt;nPrevMapMode&gt;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">None
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">A numeric value indicating the previous map mode if this operation was successful.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Logical units are converted to arbitrary units with arbitrarily scaled axes. Setting the mapping mode to MM_ANISOTROPIC does not change the current window or viewport settings. To change the units, orientation, and scaling, an application should use the SetWindowExt and SetViewportExt functions. &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SetCopies&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Set the number of copies to print.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:SetCopies()
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">None
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">: Nothing &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SetHiInchMode&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Set the high inch mode.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:SetHiInchMode()  \\ &lt;nPrevMapMode&gt;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">None
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">A numeric value indicating the previous map mode if this operation was successful.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Each logical unit is converted to 0.001 inch. Positive x is to the right; positive y is up. &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SetHiMetricMode&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Set the high metric mode.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:SetHiMetricMode()  \\ &lt;nPrevMapMode&gt;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">None
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">A numeric value indicating the previous map mode if this operation was successful.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Each logical unit is converted to 0.01 millimeter. Positive x is to the right; positive y is up. &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SetIsotropicMode&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Set the Isotropic mode.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:SetIsotropicMode()  \\ &lt;nPrevMapMode&gt;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">None
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">A numeric value indicating the previous map mode if this operation was successful.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Logical units are converted to arbitrary units with equally scaled axes; that is, one unit along the x-axis is equal to one unit along the y-axis. The SetWindowExt and SetViewportExt functions must be used to specify the desired units and the orientation of the axes. GDI makes adjustments as necessary to ensure that the x and y units remain the same size. 
+<br>
+&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SetLandscape&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Set the printer orientation to Landscape
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:SetLandscape()
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">None
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Nothing &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SetLoInchMode&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Set the low inch mode.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:SetLoInchMode()  \\ &lt;nPrevMapMode&gt;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">None
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">A numeric value indicating the previous map mode if this operation was successful.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Each logical unit is converted to 0.01 inch. Positive x is to the right; positive y is up. &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SetLoMetricMode&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Set the low Metric mode.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:SetLoMetricMode()  \\ &lt;nPrevMapMode&gt;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">: None
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">A numeric value indicating the previous map mode if this operation was successful.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Each logical unit is converted to 0.1 millimeter. Positive x is to the right; positive y is up. &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SetPage&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Specifies the size of the paper to print on.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:SetPage( &lt;nPageType&gt; ) \\ nil
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>&lt;nPageType&gt;</b> Specifies the size of the paper to print on. 1 Letter 8 1/2 x 11 in, 2 Letter Small 8 1/2 x 11 in, 3 Tabloid 11 x 17 in, 4 Ledger 17 x 11 in, 5 Legal 8 1/2 x 14 in, 6 Statement 5 1/2 x 8 1/2 in, 7 Executive 7 1/4 x 10 1/2 in, 8 A3 297 x 420 mm, 9 A4 210 x 297 mm, 10 A4 Small 210 x 297 mm, 11 A5 148 x 210 mm, 12 B4 250 x 354, 13 B5 182 x 257 mm, 14 Folio 8 1/2 x 13 in, 15 Quarto 215 x 275, 16 10x14 in, 17 11x17 in, 18 Note 8 1/2 x 11 in, 19 Envelope #9 3 7/8 x 8 7/8, 20 Envelope #10 4 1/8 x 9 1/2, 21 Envelope #11 4 1/2 x 10 3/8, 22 Envelope #12 4 \276 por 11, 23 Envelope #14 5 x 11 1/2, 24 C size sheet, 25 D size sheet, 26 E size sheet, 27 Envelope DL 110 x 220mm, 28 Envelope C5 162 x 229 mm, 29 Envelope C3  324 x 458 mm, 30 Envelope C4  229 x 324 mm, 31 Envelope C6  114 x 162 mm, 32 Envelope C65 114 x 229 mm, 33 Envelope B4  250 x 353 mm, 34 Envelope B5  176 x 250 mm, 35 Envelope B6  176 x 125 mm, 36 Envelope 110 x 230 mm, 37 Envelope Monarch 3.875 x 7.5 in, 38 6 3/4 Envelope 3 5/8 por 6 1/2 in, 39 US Std Fanfold 14 7/8 x 11 in, 40 German Std Fanfold 8 1/2 x 12 in, 41 German Legal Fanfold 8 1/2 x 13 in, #define DMPAPER_LAST DMPAPER_FANFOLD_LGL_GERMAN, #define DMPAPER_USER 256
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns:  </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">nil. &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SetPixel&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Draws a black pixel
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:SetPixel( &lt;nRow&gt;, &lt;nCol&gt; )
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>&lt;nRow&gt;</b> The coordinates of the pixel.  <b>&lt;nCol&gt;
+<br>
+</b><span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The previous color of the pixel  &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SetPixelMode&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Set the Pixel mode.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:SetPixelMode()  \\ &lt;nPrevMapMode&gt;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">None
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">A numeric value indicating the previous map mode if this operation was successful
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Each logical unit is converted to one device pixel. Positive x is to the right; positive y is down. &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SetPortrait&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Set the printer orientation to Portrait
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:SetPortrait()
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">None
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Nothing&nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SetPos&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Set a new position on the page for next printing
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:SetPos( &lt;nRow&gt;, &lt;nCol&gt; ) \\  &lt;nLPrevPos&gt;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>&lt;nRow&gt; &lt;nCol&gt; </b>The coordinates of the new position. By default they are expressed in pixels, unless another mode (SetMapMode())is being used.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">A numeric long value containing the previous device selected position:  &lt;nPrevRow&gt;  = nLoWord( &lt;nLPrevPos&gt; ) &lt;nPrevCol&gt;  = nHiWord( &lt;nLPrevPos&gt; ) &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SetSize&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Selects a different page dimensions
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:SetSize( &lt;nWidth&gt;, &lt;nHeight&gt; )  \\ nil
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>&lt;nWidth&gt; &lt;nHeight&gt; </b>The new dimensions for the printer page in tenths of millimeters.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">nothing  &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SetTwipsMode&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Each logical unit is converted to 1/20 of a point
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:SetTwipsMode() \\ &lt;nPrevMapMode&gt;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">None
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">A numeric value indicating the previous map mode if this operation was successful
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Comments: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Each logical unit is converted to 1/20 of a point. (Because a point is 1/72 inch, a twip is 1/1440 inch). Positive x is to the right; positive y is up. &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SetFont&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Sets and retrieves the default printer font object
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:SetFont( &lt;oNewFont&gt; )  \\ &lt;oFont&gt;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>&lt;oNewFont&gt;</b> Is the new font object to set as the printer default one.   To create it use:  DEFINE FONT oFont NAME ... SIZE ...
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oFont&gt; The default font object associated to the printer.  &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>Setup&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Standard Setup DialogBox for printing
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:Setup()  \\ nil
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">None
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Nothing  &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SetViewPortExt&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Sets the X and Y dimensions of the viewport
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:SetViewPortExt( &lt;nXExtent&gt;, &lt;nYExtent&gt; ) \\--&gt; &lt;nPrevViewPortExt&gt;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>&lt;nXExtent&gt;</b> <b>&lt;nYExtent&gt; </b>Specifies the new X-extent and Y-extent, in device units of the viewport.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The return value is the previous viewport extents, in device units, if the function is successful. The low-order word contains the previous x-extent; the high-order word contains the previous y-extent. Otherwise, the return value is zero:  &lt;nPrevXExtent&gt; =  nLoWord( &lt;nPrevViewPortExt&gt; )  &lt;nPrevYExtent&gt; =  nHiWord( &lt;nPrevViewPortExt&gt; ) &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SetWindowExt&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Sets the X and Y extents of the printer device
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:SetWindowExt( &lt;nWidth&gt;, &lt;nHeight&gt; ) \\--&gt; &lt;nPrevWindowExt&gt;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Specifies the new X-extent and Y-extent, in logical units, of the device context of the printer.
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">The return value is the previous device extension, in logical units, if the function is successful. The low-order word contains the previous x-extent; the high-order word contains the previous y-extent. Otherwise, the return value is zero:  &lt;nPrevXExtent&gt; =  nLoWord( &lt;nPrevWindowExt&gt; )  &lt;nPrevYExtent&gt; =  nHiWord( &lt;nPrevWindowExt&gt; )  &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>StartPage&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Begins a new page
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:StartPage()  StartPage starts a new page. From that moment on you may perform any printing action on the printer object, like :Say(), :Box(), :Line(), etc... You may print at any coordinate of the page. Once you have completed the page, an :EndPage() should be done. &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SetBin&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Changes default bin printer
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:SetBin(nBin)  #define DMBIN_FIRST DMBIN_UPPER, #define DMBIN_UPPER 1, #define DMBIN_ONLYONE 1, #define DMBIN_LOWER 2, #define DMBIN_MIDDLE 3, #define DMBIN_MANUAL 4, #define DMBIN_ENVELOPE 5, #define DMBIN_ENVMANUAL 6, #define DMBIN_AUTO 7, #define DMBIN_TRACTOR 8, #define DMBIN_SMALLFMT 9, #define DMBIN_LARGEFMT 10, #define DMBIN_LARGECAPACITY 11, #define DMBIN_CASSETTE 14, #define DMBIN_LAST DMBIN_CASSETTE&nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SizeInch2Pix&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Converts a inches sizes into pixels sizes
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax:</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"> &lt;oPrn&gt;:SizeInch2Pix( &lt;nHeight&gt;, &lt;nWidth&gt; )  \\ &lt;aSize&gt;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Parameters: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>&lt;nHeight&gt; </b>The inches sizes as numeric values. <b>&lt;nWidth&gt;
+<br>
+</b><span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Returns: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;aSize&gt; An array with the new sizes in pixel coordinates: { nWidth, nHeight } &nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>GetModel&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Retrieves the printers model name&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>CharSay&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Simulates MSDOS printing
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#008000"><b>Syntax: </b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">&lt;oPrn&gt;:CharSay(nRow, nCol, cText)&nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>CharWidth&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Retrieves MSDOS printing char width&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>CharHeight&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Retrieves MSDOS printing char height&nbsp;&nbsp;&nbsp;
+<br>
+
+<br>
+</span></span></span>
+
+</body>
+</html>
+

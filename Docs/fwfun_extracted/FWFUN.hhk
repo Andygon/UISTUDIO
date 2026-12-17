@@ -1,0 +1,4286 @@
+<!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML//EN">
+<HTML>
+<HEAD>
+</HEAD><BODY>
+<OBJECT type="text/site properties">
+	<param name="FrameName" value="content">
+</OBJECT>
+<UL>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="AAt()">
+	<param name="Local" value="aat().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="AbortDoc()">
+	<param name="Local" value="abortdoc().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="aBrwPosRect()">
+	<param name="Local" value="abrwposrect.htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Accept()">
+	<param name="Local" value="accept().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="AddFontResource()">
+	<param name="Local" value="addfontresource().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="aDrives()">
+	<param name="Local" value="adrives().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="aFindFile()">
+	<param name="Local" value="afindfile().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="AGetPrinters()">
+	<param name="Local" value="agetprinters().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="aGetWorkAreas()">
+	<param name="Local" value="agetworkareas().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Alert()">
+	<param name="Local" value="alert().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="AllTrim()">
+	<param name="Local" value="topic9.htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="aMidiDevices()">
+	<param name="Local" value="amididevices().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="AnimOpen()">
+	<param name="Local" value="animopen().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="AnimOpenEx()">
+	<param name="Local" value="animopenex().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="AnimPlay()">
+	<param name="Local" value="animplay().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="AnsiLower()">
+	<param name="Local" value="ansilower().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="AnsiToOem()">
+	<param name="Local" value="ansitooem().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="AnsiToWide()">
+	<param name="Local" value="ansitowide().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="AnsiUpper()">
+	<param name="Local" value="ansiupper().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="aOData()">
+	<param name="Local" value="aodata().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="AppendMenu()">
+	<param name="Local" value="appendmenu().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Arc()">
+	<param name="Local" value="arc().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ARead()">
+	<param name="Local" value="aread().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Arg()">
+	<param name="Local" value="arg().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ASave()">
+	<param name="Local" value="asave().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ASend()">
+	<param name="Local" value="asend().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ATang()">
+	<param name="Local" value="atang().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="aTcBrwPosRec()">
+	<param name="Local" value="atcbrwposrec().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="aTreeBmps()">
+	<param name="Local" value="atreebmps().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="AuxGetCaps()">
+	<param name="Local" value="auxgetcaps().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="AuxGetDev()">
+	<param name="Local" value="auxgetdev().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="AuxGetVol()">
+	<param name="Local" value="auxgetvol().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="AuxSetVol()">
+	<param name="Local" value="auxsetvol().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="aWBrwRowDim()">
+	<param name="Local" value="awbrwrowdim().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="B2Bin()">
+	<param name="Local" value="b2bin().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="BarAdjust()">
+	<param name="Local" value="baradjust().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="BarInvert()">
+	<param name="Local" value="barinvert().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="BarPaint()">
+	<param name="Local" value="barpaint().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="BeginPaint()">
+	<param name="Local" value="beginpaint().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Bin2D()">
+	<param name="Local" value="bin2d().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="BindToPort()">
+	<param name="Local" value="bindtoport().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="BinToC()">
+	<param name="Local" value="bintoc().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="BinToN()">
+	<param name="Local" value="binton().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="BitBlt()">
+	<param name="Local" value="bitblt().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="BringWindowToTop()">
+	<param name="Local" value="bringwindowtotop().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Browse()">
+	<param name="Local" value="browse().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="BtnDisable()">
+	<param name="Local" value="btndisable().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="BtnPaint()">
+	<param name="Local" value="btnpaint().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="BuildCommDCB()">
+	<param name="Local" value="buildcommdcb().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="C2Hex()">
+	<param name="Local" value="c2hex().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="CallDll()">
+	<param name="Local" value="calldll().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Calldll32()">
+	<param name="Local" value="calldll32().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="CallWindowProc()">
+	<param name="Local" value="callwindowproc().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="CaretFLine()">
+	<param name="Local" value="caretfline().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="cArgV()">
+	<param name="Local" value="cargv().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="cChr2Data()">
+	<param name="Local" value="cchr2data().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="cCtrl2Chr()">
+	<param name="Local" value="cctrl2chr().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="cDlg2Chr()">
+	<param name="Local" value="cdlg2chr().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="cFileDisk()">
+	<param name="Local" value="cfiledisk().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="cFileExt()">
+	<param name="Local" value="cfileext().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="cFileMask()">
+	<param name="Local" value="cfilemask().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="cFileName()">
+	<param name="Local" value="cfilename().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="cFileNoExt()">
+	<param name="Local" value="cfilenoext().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="cFileNoPath()">
+	<param name="Local" value="cfilenopath().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="cFilePath()">
+	<param name="Local" value="cfilepath().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="cFileSubDir()">
+	<param name="Local" value="cfilesubdir().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="cFreadLine()">
+	<param name="Local" value="cfreadline().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="cGetDir()">
+	<param name="Local" value="cgetdir().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="cGetDir32()">
+	<param name="Local" value="cgetdir32().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="cGetExpression()">
+	<param name="Local" value="cgetexpression().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="cGetFile()">
+	<param name="Local" value="cgetfile().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="cGetFile32()">
+	<param name="Local" value="cgetfile32().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="cGetNewAlias()">
+	<param name="Local" value="cgetnewalias().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ChageProc()">
+	<param name="Local" value="chageproc().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="CheckmenuItem()">
+	<param name="Local" value="checkmenuitem().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ChildLevel()">
+	<param name="Local" value="childlevel().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ChildWindowFromPoint()">
+	<param name="Local" value="childwindowfrompoint().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ChooseColor()">
+	<param name="Local" value="choosecolor().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ChooseFont()">
+	<param name="Local" value="choosefont().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Chord()">
+	<param name="Local" value="chord().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ClassCreate()">
+	<param name="Local" value="classcreate().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ClientIp()">
+	<param name="Local" value="clientip().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ClientToScreen()">
+	<param name="Local" value="clienttoscreen().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="CloseClipboard()">
+	<param name="Local" value="closeclipboard().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="CloseComm()">
+	<param name="Local" value="closecomm().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="CloseEnhMetaFile()">
+	<param name="Local" value="closeenhmetafile().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="CloseMetafile()">
+	<param name="Local" value="closemetafile().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="CloseSocket()">
+	<param name="Local" value="closesocket().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="CloseWindow()">
+	<param name="Local" value="closewindow().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="CloseZipFile()">
+	<param name="Local" value="closezipfile().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="cMDIStruct()">
+	<param name="Local" value="cmdistruct().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="cMidiMapper()">
+	<param name="Local" value="cmidimapper().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="cMimeDec()">
+	<param name="Local" value="cmimedec().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="cMimeEnc()">
+	<param name="Local" value="cmimeenc().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="cNewFileName()">
+	<param name="Local" value="cnewfilename().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="cNtxKey()">
+	<param name="Local" value="cntxkey().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="CodeText()">
+	<param name="Local" value="codetext().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ColorsQty()">
+	<param name="Local" value="colorsqty().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ComDlgXErr()">
+	<param name="Local" value="comdlgxerr().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ConnectTo()">
+	<param name="Local" value="connectto().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Cos()">
+	<param name="Local" value="cos().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="CPUType()">
+	<param name="Local" value="cputype().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="CreateBmpCursor()">
+	<param name="Local" value="createbmpcursor().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="CreateCaret()">
+	<param name="Local" value="createcaret().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="CreateCDC()">
+	<param name="Local" value="createcdc().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="CreateCompatibleDC()">
+	<param name="Local" value="createcompatibledc().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="CreateDC()">
+	<param name="Local" value="createdc().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="CreateDlgIndirect()">
+	<param name="Local" value="createdlgindirect().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="CreateEnhMetaFile()">
+	<param name="Local" value="createenhmetafile().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="CreateFont()">
+	<param name="Local" value="createfont().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="CreateHatchBrush()">
+	<param name="Local" value="createhatchbrush().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="CreateMenu()">
+	<param name="Local" value="createmenu().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="CreateMetaFile()">
+	<param name="Local" value="createmetafile().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="CreateOLEObject()">
+	<param name="Local" value="createoleobject().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="CreatePatternBrush()">
+	<param name="Local" value="createpatternbrush().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="CreatePen()">
+	<param name="Local" value="createpen().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="CreatePopUpMenu()">
+	<param name="Local" value="createpopupmenu().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="CreateSolidBrush()">
+	<param name="Local" value="createsolidbrush().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="CreateWindow()">
+	<param name="Local" value="createwindow().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="cResToStr()">
+	<param name="Local" value="crestostr().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="cStrWord()">
+	<param name="Local" value="cstrword().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="cTempFile()">
+	<param name="Local" value="ctempfile().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Ctl3DLook()">
+	<param name="Local" value="ctl3dlook().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="CtrlDrawFocus()">
+	<param name="Local" value="ctrldrawfocus().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="CurDrive()">
+	<param name="Local" value="curdrive().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Cursor()">
+	<param name="Local" value="cursor().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="CursorArrow()">
+	<param name="Local" value="cursorarrow().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="CursorCatch()">
+	<param name="Local" value="cursorcatch().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="CursorDrag()">
+	<param name="Local" value="cursordrag().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="CursorHand()">
+	<param name="Local" value="cursorhand().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="CursorIbeam()">
+	<param name="Local" value="cursoribeam().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="CursorNS()">
+	<param name="Local" value="cursorns().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="CursorSize()">
+	<param name="Local" value="cursorsize().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="CursorStop()">
+	<param name="Local" value="cursorstop().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="CursorWait()">
+	<param name="Local" value="cursorwait().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="CursorWE()">
+	<param name="Local" value="cursorwe().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="cValToChar()">
+	<param name="Local" value="cvaltochar().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="cWinVersion()">
+	<param name="Local" value="cwinversion().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="D2Bin()">
+	<param name="Local" value="d2bin().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DbClearInd()">
+	<param name="Local" value="dbclearind().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DbClearRel()">
+	<param name="Local" value="dbclearrel().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DbCloseAre()">
+	<param name="Local" value="dbcloseare().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DbCommitAl()">
+	<param name="Local" value="dbcommital().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DbCopyStru()">
+	<param name="Local" value="dbcopystru().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DbCreateIn()">
+	<param name="Local" value="dbcreatein().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DbfCdx()">
+	<param name="Local" value="dbfcdx().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DbfCdxAx()">
+	<param name="Local" value="dbfcdxax().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DbfNtx()">
+	<param name="Local" value="dbfntx().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DbPack()">
+	<param name="Local" value="dbpack().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DbPx()">
+	<param name="Local" value="dbpx().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DbrLockLis()">
+	<param name="Local" value="dbrlocklis().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DbSelectAr()">
+	<param name="Local" value="dbselectar().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DbSetDefa()">
+	<param name="Local" value="dbsetdefa().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DbSetDrive()">
+	<param name="Local" value="dbsetdrive().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DbSetFilte()">
+	<param name="Local" value="dbsetfilte().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DbSetRelat()">
+	<param name="Local" value="dbsetrelat().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DbUnlockAl()">
+	<param name="Local" value="dbunlockal().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DbZap()">
+	<param name="Local" value="dbzap().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DDEAccessData()">
+	<param name="Local" value="ddeaccessdata().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DDEAck()">
+	<param name="Local" value="ddeack().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DDEClientTransaction()">
+	<param name="Local" value="ddeclienttransaction().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DDECmpStringHandles()">
+	<param name="Local" value="ddecmpstringhandles().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DDECommand()">
+	<param name="Local" value="ddecommand().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DDEConnect()">
+	<param name="Local" value="ddeconnect().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DDECreateDataHandle()">
+	<param name="Local" value="ddecreatedatahandle().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DDECreateStringHandle()">
+	<param name="Local" value="ddecreatestringhandle().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DDEDisconnect()">
+	<param name="Local" value="ddedisconnect().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DDEFreeDataHandle()">
+	<param name="Local" value="ddefreedatahandle().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DDEFreeStringHandle()">
+	<param name="Local" value="ddefreestringhandle().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DDEGetCommand()">
+	<param name="Local" value="ddegetcommand().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DDEGetData()">
+	<param name="Local" value="ddegetdata().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DDEGetLastError()">
+	<param name="Local" value="ddegetlasterror().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DDEInitialize()">
+	<param name="Local" value="ddeinitialize().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DDENameService()">
+	<param name="Local" value="ddenameservice().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DDEQueryString()">
+	<param name="Local" value="ddequerystring().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DDEServer()">
+	<param name="Local" value="ddeserver().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DDETerminate()">
+	<param name="Local" value="ddeterminate().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DDEUninitialize()">
+	<param name="Local" value="ddeuninitialize().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DecodeText()">
+	<param name="Local" value="decodetext().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Decrypt()">
+	<param name="Local" value="decrypt().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DecToHex()">
+	<param name="Local" value="dectohex().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DefWindowProc()">
+	<param name="Local" value="defwindowproc().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DelDbfMdx()">
+	<param name="Local" value="deldbfmdx().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DeleteDC()">
+	<param name="Local" value="deletedc().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DeleteEnhMetaFile()">
+	<param name="Local" value="deleteenhmetafile().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DeleteMetafile()">
+	<param name="Local" value="deletemetafile().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DeleteObject()">
+	<param name="Local" value="deleteobject().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DelIniEntry()">
+	<param name="Local" value="delinientry().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DelIniSection()">
+	<param name="Local" value="delinisection().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DelResource()">
+	<param name="Local" value="delresource().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DelWndBrus()">
+	<param name="Local" value="delwndbrus().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DestroyCaret()">
+	<param name="Local" value="destroycaret().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DestroyCursor()">
+	<param name="Local" value="destroycursor().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DestroyIcon()">
+	<param name="Local" value="destroyicon().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DestroyMenu()">
+	<param name="Local" value="destroymenu().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DestroyWindow()">
+	<param name="Local" value="destroywindow().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DeviceCapabilities()">
+	<param name="Local" value="devicecapabilities().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DevMode()">
+	<param name="Local" value="devmode().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DialogBoxIndirect()">
+	<param name="Local" value="dialogboxindirect().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DibDraw()">
+	<param name="Local" value="dibdraw().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DibFromBitmap()">
+	<param name="Local" value="dibfrombitmap().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DibHeight()">
+	<param name="Local" value="dibheight().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DibPalette()">
+	<param name="Local" value="dibpalette().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DibRead()">
+	<param name="Local" value="dibread().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DibWidth()">
+	<param name="Local" value="dibwidth().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DibWrite()">
+	<param name="Local" value="dibwrite().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DiskChange()">
+	<param name="Local" value="diskchange().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DispFontPerSize()">
+	<param name="Local" value="dispfontpersize().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DitBackGrd()">
+	<param name="Local" value="ditbackgrd().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DlgFindText()">
+	<param name="Local" value="dlgfindtext().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DotsAdjust()">
+	<param name="Local" value="dotsadjust().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DPToLP()">
+	<param name="Local" value="dptolp().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DraftMode()">
+	<param name="Local" value="draftmode().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DragAcceptFiles()">
+	<param name="Local" value="dragacceptfiles().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DragFinish()">
+	<param name="Local" value="dragfinish().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DragQueryFiles()">
+	<param name="Local" value="dragqueryfiles().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DragQueryPoint()">
+	<param name="Local" value="dragquerypoint().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DrawBitmap()">
+	<param name="Local" value="drawbitmap().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DrawFGetLine()">
+	<param name="Local" value="drawfgetline().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DrawFocusRect()">
+	<param name="Local" value="drawfocusrect().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DrawGrayed()">
+	<param name="Local" value="drawgrayed().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DrawGrid()">
+	<param name="Local" value="drawgrid().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DrawIcon()">
+	<param name="Local" value="drawicon().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DrawIconFocus()">
+	<param name="Local" value="drawiconfocus().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DrawMasked()">
+	<param name="Local" value="drawmasked().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DrawMenuBar()">
+	<param name="Local" value="drawmenubar().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DrawMsgItem()">
+	<param name="Local" value="drawmsgitem().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DrawSelector()">
+	<param name="Local" value="drawselector().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DrawSlider()">
+	<param name="Local" value="drawslider().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DrawState()">
+	<param name="Local" value="drawstate().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DrawText()">
+	<param name="Local" value="drawtext().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DrawTextEx()">
+	<param name="Local" value="drawtextex().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="DupRecord()">
+	<param name="Local" value="duprecord().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="EditCell()">
+	<param name="Local" value="editcell().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Ellipse()">
+	<param name="Local" value="ellipse().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="EmptyClipboard()">
+	<param name="Local" value="emptyclipboard().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="EnableCommNotification()">
+	<param name="Local" value="enablecommnotification().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="EnableMenuItem()">
+	<param name="Local" value="enablemenuitem().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="EnableWindow()">
+	<param name="Local" value="enablewindow().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Encrypt()">
+	<param name="Local" value="encrypt().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="EndDialog()">
+	<param name="Local" value="enddialog().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="EndDoc()">
+	<param name="Local" value="enddoc().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="EndMonitor()">
+	<param name="Local" value="endmonitor().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="EndPage()">
+	<param name="Local" value="endpage().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="EndPaint()">
+	<param name="Local" value="endpaint().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="EnumFontFamilies()">
+	<param name="Local" value="enumfontfamilies().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Escape()">
+	<param name="Local" value="escape().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="EscapeCommFunction()">
+	<param name="Local" value="escapecommfunction().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ExitWindowsExec()">
+	<param name="Local" value="exitwindowsexec().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ExitWnd()">
+	<param name="Local" value="exitwnd().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ExtDrawIcon()">
+	<param name="Local" value="extdrawicon().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ExtFloodFill()">
+	<param name="Local" value="extfloodfill().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ExtractIcon()">
+	<param name="Local" value="extracticon().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ExtractLine()">
+	<param name="Local" value="extractline().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ExtTextOut()">
+	<param name="Local" value="exttextout().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="FAttrib()">
+	<param name="Local" value="fattrib().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="FCommit()">
+	<param name="Local" value="fcommit().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="FDate()">
+	<param name="Local" value="fdate().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ffMimeDec()">
+	<param name="Local" value="ffmimedec().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ffMimeEnc()">
+	<param name="Local" value="ffmimeenc().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Field()">
+	<param name="Local" value="field().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="FieldType()">
+	<param name="Local" value="fieldtype().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="FieldWbloc()">
+	<param name="Local" value="topic215.htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="FileTimeToDate()">
+	<param name="Local" value="filetimetodate().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="FileTimeToTime()">
+	<param name="Local" value="filetimetotime().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="FillEvent()">
+	<param name="Local" value="fillevent().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="FillRect()">
+	<param name="Local" value="fillrect().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="FindExecutable()">
+	<param name="Local" value="findexecutable().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="FindIcon()">
+	<param name="Local" value="findicon().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="FindResource()">
+	<param name="Local" value="findresource().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="FindText()">
+	<param name="Local" value="findtext().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="FindWindow()">
+	<param name="Local" value="findwindow().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="FloodFill()">
+	<param name="Local" value="floodfill().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="FlushComm()">
+	<param name="Local" value="flushcomm().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="fMimeDec()">
+	<param name="Local" value="fmimedec().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="fMimeEnc()">
+	<param name="Local" value="fmimeenc().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="FoldPaint()">
+	<param name="Local" value="foldpaint().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="FormatFLine()">
+	<param name="Local" value="formatfline().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="FrameDot()">
+	<param name="Local" value="framedot().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="FreeLib32()">
+	<param name="Local" value="freelib32().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="FreeLibrary()">
+	<param name="Local" value="freelibrary().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="FreeResources()">
+	<param name="Local" value="freeresources().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="FSize()">
+	<param name="Local" value="fsize().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="FTime()">
+	<param name="Local" value="ftime().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="FWBitmap()">
+	<param name="Local" value="fwbitmap().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="FWBrushes()">
+	<param name="Local" value="fwbrushes().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="FWDispBegin()">
+	<param name="Local" value="fwdispbegin().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="FWDispEnd()">
+	<param name="Local" value="fwdispend().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetActiveWindow()">
+	<param name="Local" value="getactivewindow().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetAllWin()">
+	<param name="Local" value="getallwin().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetAsyncKey()">
+	<param name="Local" value="getasynckey().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetBkColor()">
+	<param name="Local" value="getbkcolor().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetCapture()">
+	<param name="Local" value="getcapture().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetCaretPos()">
+	<param name="Local" value="getcaretpos().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetClassInfo()">
+	<param name="Local" value="getclassinfo().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetClassName()">
+	<param name="Local" value="getclassname().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetClientRect()">
+	<param name="Local" value="getclientrect().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetClpData()">
+	<param name="Local" value="getclpdata().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetCommError()">
+	<param name="Local" value="getcommerror().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetCoors()">
+	<param name="Local" value="getcoors().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetCPU()">
+	<param name="Local" value="getcpu().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetCPUSpeed()">
+	<param name="Local" value="getcpuspeed().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetCtrlId()">
+	<param name="Local" value="getctrlid().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetCurDir()">
+	<param name="Local" value="getcurdir().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetCursorDrag()">
+	<param name="Local" value="getcursordrag().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetCursorHand()">
+	<param name="Local" value="getcursorhand().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetCursorPos()">
+	<param name="Local" value="getcursorpos().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetCursorStop()">
+	<param name="Local" value="getcursorstop().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetDatas()">
+	<param name="Local" value="getdatas().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetDatePick()">
+	<param name="Local" value="getdatepick().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetDC()">
+	<param name="Local" value="getdc().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetDesktopWindow()">
+	<param name="Local" value="getdesktopwindow().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetDeviceCaps()">
+	<param name="Local" value="getdevicecaps().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetDialogBaseUnits()">
+	<param name="Local" value="getdialogbaseunits().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetDlgBaseUnits()">
+	<param name="Local" value="getdlgbaseunits().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetDlgItem()">
+	<param name="Local" value="getdlgitem().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetDrawItem()">
+	<param name="Local" value="getdrawitem().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetDrawMenu()">
+	<param name="Local" value="getdrawmenu().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetDropInfo()">
+	<param name="Local" value="getdropinfo().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetEnhMetaFile()">
+	<param name="Local" value="getenhmetafile().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetErrMsg()">
+	<param name="Local" value="geterrmsg().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetFClipData()">
+	<param name="Local" value="getfclipdata().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetFirstInZip()">
+	<param name="Local" value="getfirstinzip().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetFocus()">
+	<param name="Local" value="getfocus().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetFontInfor()">
+	<param name="Local" value="getfontinfor().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetFontNames()">
+	<param name="Local" value="getfontnames().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetFrameProc()">
+	<param name="Local" value="getframeproc().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetFreeFileHandles()">
+	<param name="Local" value="getfreefilehandles().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetFreeSpace()">
+	<param name="Local" value="getfreespace().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetFreeSystemResources()">
+	<param name="Local" value="getfreesystemresources().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetFTime()">
+	<param name="Local" value="getftime().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetGridSize()">
+	<param name="Local" value="getgridsize().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetHelpFile()">
+	<param name="Local" value="gethelpfile().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetHelpTopic()">
+	<param name="Local" value="gethelptopic().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetHostByAddress()">
+	<param name="Local" value="gethostbyaddress().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetHostByName()">
+	<param name="Local" value="gethostbyname().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetHostName()">
+	<param name="Local" value="gethostname().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GethWnd32()">
+	<param name="Local" value="gethwnd32().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetInstance()">
+	<param name="Local" value="getinstance().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetIP()">
+	<param name="Local" value="getip().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetKeyState()">
+	<param name="Local" value="getkeystate().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetKeyToggle()">
+	<param name="Local" value="getkeytoggle().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetLabelDim()">
+	<param name="Local" value="getlabeldim().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetLastError()">
+	<param name="Local" value="getlasterror().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetLocal()">
+	<param name="Local" value="getlocal().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetLogicalDrives()">
+	<param name="Local" value="getlogicaldrives().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetMapMode()">
+	<param name="Local" value="getmapmode().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetMDIChlProc()">
+	<param name="Local" value="getmdichlproc().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetMeaItem()">
+	<param name="Local" value="getmeaitem().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetMenuState()">
+	<param name="Local" value="getmenustate().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetMenuString()">
+	<param name="Local" value="getmenustring().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetMetaBit()">
+	<param name="Local" value="getmetabit().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetMetaFile()">
+	<param name="Local" value="getmetafile().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetMItemCount()">
+	<param name="Local" value="getmitemcount().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetMItemId()">
+	<param name="Local" value="getmitemid().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetModuleFileName()">
+	<param name="Local" value="getmodulefilename().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetModuleHandle()">
+	<param name="Local" value="getmodulehandle().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetNextInZip()">
+	<param name="Local" value="getnextinzip().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetNMHDRCode()">
+	<param name="Local" value="getnmhdrcode().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetNMHDRHWndFrom()">
+	<param name="Local" value="getnmhdrhwndfrom().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetNMHDRIdFrom()">
+	<param name="Local" value="getnmhdridfrom().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetNMHeaButton()">
+	<param name="Local" value="getnmheabutton().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetNMHeaItem()">
+	<param name="Local" value="getnmheaitem().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetNMListViewItem()">
+	<param name="Local" value="getnmlistviewitem().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetNumTasks()">
+	<param name="Local" value="getnumtasks().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetOrdNames()">
+	<param name="Local" value="getordnames().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetParam()">
+	<param name="Local" value="getparam().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetParent()">
+	<param name="Local" value="getparent().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetPeerName()">
+	<param name="Local" value="getpeername().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetPEnhMetaFile()">
+	<param name="Local" value="getpenhmetafile().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetPixel()">
+	<param name="Local" value="getpixel().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetPMetaFile()">
+	<param name="Local" value="getpmetafile().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetPort()">
+	<param name="Local" value="getport().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetPrintDC()">
+	<param name="Local" value="getprintdc().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetPrintDefault()">
+	<param name="Local" value="getprintdefault().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetPrinter()">
+	<param name="Local" value="getprinter().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetProc32()">
+	<param name="Local" value="getproc32().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetProcAddress()">
+	<param name="Local" value="getprocaddress().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetProfInt()">
+	<param name="Local" value="getprofint().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetProfString()">
+	<param name="Local" value="getprofstring().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetPromptRect()">
+	<param name="Local" value="getpromptrect().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetProp()">
+	<param name="Local" value="getprop().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetPvProfInt()">
+	<param name="Local" value="getpvprofint().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetPvProfString()">
+	<param name="Local" value="getpvprofstring().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetQuery()">
+	<param name="Local" value="getquery().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetResources()">
+	<param name="Local" value="getresources().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetScrollPos()">
+	<param name="Local" value="getscrollpos().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetScrollRange()">
+	<param name="Local" value="getscrollrange().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetServByName()">
+	<param name="Local" value="getservbyname().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetStockObject()">
+	<param name="Local" value="getstockobject().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetSubMenu()">
+	<param name="Local" value="getsubmenu().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetSysColor()">
+	<param name="Local" value="getsyscolor().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetSysDir()">
+	<param name="Local" value="getsysdir().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetSysFont()">
+	<param name="Local" value="getsysfont().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetSysMetrics()">
+	<param name="Local" value="getsysmetrics().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetSystemMenu()">
+	<param name="Local" value="getsystemmenu().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetTasks()">
+	<param name="Local" value="gettasks().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetTextAlign()">
+	<param name="Local" value="gettextalign().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetTextColor()">
+	<param name="Local" value="gettextcolor().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetTextHeight()">
+	<param name="Local" value="gettextheight().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetTextWidth()">
+	<param name="Local" value="gettextwidth().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetTickCount()">
+	<param name="Local" value="gettickcount().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetTimePick()">
+	<param name="Local" value="gettimepick().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetVersion()">
+	<param name="Local" value="getversion().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetViewportOrgEx()">
+	<param name="Local" value="getviewportorgex().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetWinDir()">
+	<param name="Local" value="getwindir().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetWindow()">
+	<param name="Local" value="getwindow().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetWindowDC()">
+	<param name="Local" value="getwindowdc().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetWindowLong()">
+	<param name="Local" value="getwindowlong().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetWindowOrgEx()">
+	<param name="Local" value="getwindoworgex().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetWindowsDirectory()">
+	<param name="Local" value="getwindowsdirectory().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetWindowText()">
+	<param name="Local" value="getwindowtext().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetWindowWord()">
+	<param name="Local" value="getwindowword().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetWinFlags()">
+	<param name="Local" value="getwinflags().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetWinTxtLength()">
+	<param name="Local" value="getwintxtlength().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetWinVer()">
+	<param name="Local" value="getwinver().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetWndApp()">
+	<param name="Local" value="getwndapp().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetWndDefault()">
+	<param name="Local" value="getwnddefault().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetWndFrame()">
+	<param name="Local" value="getwndframe().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetWndRect()">
+	<param name="Local" value="getwndrect().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GetWndTask()">
+	<param name="Local" value="getwndtask().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GlobalAddAtom()">
+	<param name="Local" value="globaladdatom().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GlobalAlloc()">
+	<param name="Local" value="globalalloc().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GlobalCompact()">
+	<param name="Local" value="globalcompact().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GlobalData()">
+	<param name="Local" value="globaldata().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GlobalDelAtom()">
+	<param name="Local" value="globaldelatom().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GlobalFree()">
+	<param name="Local" value="globalfree().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GlobalGetAtomName()">
+	<param name="Local" value="globalgetatomname().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GlobalLock()">
+	<param name="Local" value="globallock().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GlobalRealloc()">
+	<param name="Local" value="globalrealloc().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GlobalSize()">
+	<param name="Local" value="globalsize().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GlobalUnlock()">
+	<param name="Local" value="globalunlock().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GTFToRTF()">
+	<param name="Local" value="gtftortf().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="GTFToTxt()">
+	<param name="Local" value="gtftotxt().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="HasResources()">
+	<param name="Local" value="hasresources().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="HeaderGet()">
+	<param name="Local" value="headerget().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="HeaderIns()">
+	<param name="Local" value="headerins().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="HeaderLayout()">
+	<param name="Local" value="headerlayout().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="HeaderSet()">
+	<param name="Local" value="headerset().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="HeightFLine()">
+	<param name="Local" value="heightfline().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="HelpCtrlhWnd()">
+	<param name="Local" value="helpctrlhwnd().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="HelpIndex()">
+	<param name="Local" value="helpindex().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="HelpPopup()">
+	<param name="Local" value="helppopup().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="HelpSearch()">
+	<param name="Local" value="helpsearch().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="HelpSetPos()">
+	<param name="Local" value="helpsetpos().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="HelpSetTopic()">
+	<param name="Local" value="helpsettopic().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Hex2Str()">
+	<param name="Local" value="hex2str().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="HexToDec()">
+	<param name="Local" value="hextodec().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="HideCaret()">
+	<param name="Local" value="hidecaret().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="HiliteMenuItem()">
+	<param name="Local" value="hilitemenuitem().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="HTMLHelp()">
+	<param name="Local" value="htmlhelp().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="HToNs()">
+	<param name="Local" value="htons().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="I2Hex()">
+	<param name="Local" value="i2hex().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="IlAdd()">
+	<param name="Local" value="iladd().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="IlAddIcon()">
+	<param name="Local" value="iladdicon().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="IlAddMasked()">
+	<param name="Local" value="iladdmasked().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="IlCreate()">
+	<param name="Local" value="ilcreate().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="IlDestroy()">
+	<param name="Local" value="ildestroy().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="IlLoadImage()">
+	<param name="Local" value="illoadimage().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="IlSetBkColor()">
+	<param name="Local" value="ilsetbkcolor().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ImportRawFile()">
+	<param name="Local" value="importrawfile().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Inet_Addr()">
+	<param name="Local" value="inet_addr().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="InPortByte()">
+	<param name="Local" value="inportbyte().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="InPortWord()">
+	<param name="Local" value="inportword().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="InsertMenu()">
+	<param name="Local" value="insertmenu().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="InterruptRegister()">
+	<param name="Local" value="interruptregister().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="InterruptUnregister()">
+	<param name="Local" value="interruptunregister().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Introduction">
+	<param name="Local" value="introduction.htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="InvalidateRect()">
+	<param name="Local" value="invalidaterect().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="InvertRect()">
+	<param name="Local" value="invertrect().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="IsAnsi()">
+	<param name="Local" value="isansi().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="IsAnsiLower()">
+	<param name="Local" value="isansilower().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="IsAnsiUpper()">
+	<param name="Local" value="isansiupper().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="IsAppThemed()">
+	<param name="Local" value="isappthemed().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="IsCdRom()">
+	<param name="Local" value="iscdrom().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="IsChild()">
+	<param name="Local" value="ischild().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="IsDefButton()">
+	<param name="Local" value="isdefbutton().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="IsDiskette()">
+	<param name="Local" value="isdiskette().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="IsExeRunning()">
+	<param name="Local" value="isexerunning().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="IsGTF()">
+	<param name="Local" value="isgtf().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="IsIconic()">
+	<param name="Local" value="isiconic().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="IsInternet()">
+	<param name="Local" value="isinternet().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="IsMenu()">
+	<param name="Local" value="ismenu().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="IsOEM()">
+	<param name="Local" value="isoem().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="IsOverWnd()">
+	<param name="Local" value="isoverwnd().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="IsRTF()">
+	<param name="Local" value="isrtf().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="IsWin2000()">
+	<param name="Local" value="iswin2000().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="IsWin64()">
+	<param name="Local" value="iswin64().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="IsWin95()">
+	<param name="Local" value="iswin95().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="IsWindow()">
+	<param name="Local" value="iswindow().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="IsWindowEnabled()">
+	<param name="Local" value="iswindowenabled().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="IsWindowVisible()">
+	<param name="Local" value="iswindowvisible().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="IsWinNT()">
+	<param name="Local" value="iswinnt().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="IsWinVista()">
+	<param name="Local" value="iswinvista().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="IsWinXP()">
+	<param name="Local" value="iswinxp().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="IsZip()">
+	<param name="Local" value="iszip().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="IsZoomed()">
+	<param name="Local" value="iszoomed().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="JoyGetDevCaps()">
+	<param name="Local" value="joygetdevcaps().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="JoyGetNumDevs()">
+	<param name="Local" value="joygetnumdevs().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="JoyGetPos()">
+	<param name="Local" value="joygetpos().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="JoyGetThreshold()">
+	<param name="Local" value="joygetthreshold().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="JoyReleaseCapture()">
+	<param name="Local" value="joyreleasecapture().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="JoySetCapture()">
+	<param name="Local" value="joysetcapture().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="JoySetThreshold()">
+	<param name="Local" value="joysetthreshold().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="KeyFast()">
+	<param name="Local" value="keyfast().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="KeyToggle()">
+	<param name="Local" value="keytoggle().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="KillTimer()">
+	<param name="Local" value="killtimer().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="L2Hex()">
+	<param name="Local" value="l2hex().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="lAnd()">
+	<param name="Local" value="land().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="LargeFonts()">
+	<param name="Local" value="largefonts().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="LastItemPos()">
+	<param name="Local" value="lastitempos().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="LastMenu()">
+	<param name="Local" value="lastmenu().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="LbxDrawItem()">
+	<param name="Local" value="lbxdrawitem().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="LbxGetItem()">
+	<param name="Local" value="lbxgetitem().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="LbxGetSelItems()">
+	<param name="Local" value="lbxgetselitems().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="LbxMeasure()">
+	<param name="Local" value="lbxmeasure().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="lChDir()">
+	<param name="Local" value="lchdir().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="lClose()">
+	<param name="Local" value="lclose().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="lCreat()">
+	<param name="Local" value="lcreat().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="LenFLine()">
+	<param name="Local" value="lenfline().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Lfn2Sfn()">
+	<param name="Local" value="lfn2sfn().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="lGetTextLine()">
+	<param name="Local" value="lgettextline().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="LineTo()">
+	<param name="Local" value="lineto().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="lIsDir()">
+	<param name="Local" value="lisdir().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Listen()">
+	<param name="Local" value="listen().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="lLfnMkDir()">
+	<param name="Local" value="llfnmkdir().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="lLfnRmDir()">
+	<param name="Local" value="llfnrmdir().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="lMidiExist()">
+	<param name="Local" value="lmidiexist().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="lMidiOutOpen()">
+	<param name="Local" value="lmidioutopen().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="lMkDir()">
+	<param name="Local" value="lmkdir().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="LoadAccelerators()">
+	<param name="Local" value="loadaccelerators().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="LoadBitmap()">
+	<param name="Local" value="loadbitmap().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="LoadCursor()">
+	<param name="Local" value="loadcursor().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="LoadIcon()">
+	<param name="Local" value="loadicon().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="LoadLib32()">
+	<param name="Local" value="loadlib32().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="LoadLibrary()">
+	<param name="Local" value="loadlibrary().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="LoadMenu()">
+	<param name="Local" value="loadmenu().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="LoadResource()">
+	<param name="Local" value="loadresource().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="LoadString()">
+	<param name="Local" value="loadstring().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="LoadValue()">
+	<param name="Local" value="loadvalue().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="LocalCount()">
+	<param name="Local" value="localcount().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="LocalShrink()">
+	<param name="Local" value="localshrink().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="LogEvent()">
+	<param name="Local" value="logevent().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="LogFile()">
+	<param name="Local" value="logfile().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="LogStack()">
+	<param name="Local" value="logstack().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="LogStatics()">
+	<param name="Local" value="logstatics().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="lOpen()">
+	<param name="Local" value="lopen().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="LPToDP()">
+	<param name="Local" value="lptodp().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="lRMDir()">
+	<param name="Local" value="lrmdir().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="lSaveObject()">
+	<param name="Local" value="topic417.htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="LvInsertItem()">
+	<param name="Local" value="lvinsertitem().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="lWRunning()">
+	<param name="Local" value="lwrunning().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="lXor()">
+	<param name="Local" value="lxor().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="LZCopyFile()">
+	<param name="Local" value="lzcopyfile().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MakeIntResource()">
+	<param name="Local" value="makeintresource().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MakeWin()">
+	<param name="Local" value="makewin().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MapDialogRect()">
+	<param name="Local" value="mapdialogrect().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MAPIAddress()">
+	<param name="Local" value="mapiaddress().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MAPIDeleteMail()">
+	<param name="Local" value="mapideletemail().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MAPIFindNext()">
+	<param name="Local" value="mapifindnext().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MAPILogoff()">
+	<param name="Local" value="mapilogoff().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MAPILogon()">
+	<param name="Local" value="mapilogon().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MAPIReadMail()">
+	<param name="Local" value="mapireadmail().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MAPIResolveName()">
+	<param name="Local" value="mapiresolvename().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MAPISendDocuments()">
+	<param name="Local" value="mapisenddocuments().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MAPISendMail()">
+	<param name="Local" value="mapisendmail().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MCIGetErrorString()">
+	<param name="Local" value="mcigeterrorstring().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MCISendCommand()">
+	<param name="Local" value="mcisendcommand().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MCISendString()">
+	<param name="Local" value="mcisendstring().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MdiCtrlAdjust()">
+	<param name="Local" value="mdictrladjust().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MDIRecEdit()">
+	<param name="Local" value="mdirecedit().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MeasureItem()">
+	<param name="Local" value="measureitem().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MemoEdit()">
+	<param name="Local" value="memoedit().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MemStat()">
+	<param name="Local" value="memstat().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MenuAddItem()">
+	<param name="Local" value="menuadditem().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MenuBegin()">
+	<param name="Local" value="menubegin().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MenuDrawItem()">
+	<param name="Local" value="menudrawitem().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MenuEnd()">
+	<param name="Local" value="menuend().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MenuMeasureItem()">
+	<param name="Local" value="menumeasureitem().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MessageBeep()">
+	<param name="Local" value="messagebeep().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MessageBox()">
+	<param name="Local" value="messagebox().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MeterPaint()">
+	<param name="Local" value="meterpaint().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MGetCreate()">
+	<param name="Local" value="mgetcreate().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MGetLine()">
+	<param name="Local" value="mgetline().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MGetReplace()">
+	<param name="Local" value="mgetreplace().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MidiNoteOff()">
+	<param name="Local" value="midinoteoff().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MidiNoteOn()">
+	<param name="Local" value="midinoteon().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MidiSetPatch()">
+	<param name="Local" value="midisetpatch().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MimeExt()">
+	<param name="Local" value="mimeext().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ModifyMenu()">
+	<param name="Local" value="modifymenu().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MoreHeap()">
+	<param name="Local" value="moreheap().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MoveCalendar()">
+	<param name="Local" value="movecalendar().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MoveFile()">
+	<param name="Local" value="movefile().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MoveGet()">
+	<param name="Local" value="moveget().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MoveTo()">
+	<param name="Local" value="moveto().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MoveWindow()">
+	<param name="Local" value="movewindow().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MsgAbout()">
+	<param name="Local" value="msgabout().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MsgAlert()">
+	<param name="Local" value="msgalert().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MsgBeep()">
+	<param name="Local" value="msgbeep().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MsgCalc()">
+	<param name="Local" value="msgcalc().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MsgDate()">
+	<param name="Local" value="msgdate().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MsgGet()">
+	<param name="Local" value="msgget().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MsgInfo()">
+	<param name="Local" value="msginfo().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MsgList()">
+	<param name="Local" value="msglist().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MsgLogo()">
+	<param name="Local" value="msglogo().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MsgMeter()">
+	<param name="Local" value="msgmeter().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MsgNoYes()">
+	<param name="Local" value="msgnoyes().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MsgPaint()">
+	<param name="Local" value="msgpaint().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MsgRetryCancel()">
+	<param name="Local" value="msgretrycancel().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MsgRun()">
+	<param name="Local" value="msgrun().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MsgSound()">
+	<param name="Local" value="msgsound().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MsgStop()">
+	<param name="Local" value="msgstop().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MsgToolBar()">
+	<param name="Local" value="msgtoolbar().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MsgWait()">
+	<param name="Local" value="msgwait().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="MsgYesNo()">
+	<param name="Local" value="msgyesno().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="nAnd()">
+	<param name="Local" value="nand().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="nArgC()">
+	<param name="Local" value="nargc().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="nBmpColors()">
+	<param name="Local" value="nbmpcolors().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="nBmpHeight()">
+	<param name="Local" value="nbmpheight().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="nBmpWidth()">
+	<param name="Local" value="nbmpwidth().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="nColorToN()">
+	<param name="Local" value="ncolorton().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="nDbl2Flt()">
+	<param name="Local" value="ndbl2flt().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="NDdeGetErrorString()">
+	<param name="Local" value="nddegeterrorstring().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="NDdeShareAdd()">
+	<param name="Local" value="nddeshareadd().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="NDdeShareDel()">
+	<param name="Local" value="nddesharedel().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="NDdeShareSetInfo()">
+	<param name="Local" value="nddesharesetinfo().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="nDlgBox()">
+	<param name="Local" value="ndlgbox().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="NetSerialNumber()">
+	<param name="Local" value="netserialnumber().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="NextDlgTabItem()">
+	<param name="Local" value="nextdlgtabitem().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="nExtMem()">
+	<param name="Local" value="nextmem().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="nFileCrc()">
+	<param name="Local" value="nfilecrc().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="nGetBackRGB()">
+	<param name="Local" value="ngetbackrgb().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="nGetFileFilter()">
+	<param name="Local" value="ngetfilefilter().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="nGetFilter32()">
+	<param name="Local" value="ngetfilter32().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="nGetForeRGB()">
+	<param name="Local" value="ngetforergb().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="nHex()">
+	<param name="Local" value="nhex().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="nHiByte()">
+	<param name="Local" value="nhibyte().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="nHiWord()">
+	<param name="Local" value="nhiword().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="nIcons()">
+	<param name="Local" value="nicons().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="nLoByte()">
+	<param name="Local" value="nlobyte().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="nLoWord()">
+	<param name="Local" value="nloword().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="nMakeLong()">
+	<param name="Local" value="nmakelong().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="nMciOpen()">
+	<param name="Local" value="nmciopen().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="nMciPlay()">
+	<param name="Local" value="nmciplay().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="nMciWindow()">
+	<param name="Local" value="nmciwindow().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="nMidiDevices()">
+	<param name="Local" value="nmididevices().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="nMsgBox()">
+	<param name="Local" value="nmsgbox().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="nNot()">
+	<param name="Local" value="nnot().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="nOr()">
+	<param name="Local" value="nor().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="nPtrWord()">
+	<param name="Local" value="nptrword().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="nRandom()">
+	<param name="Local" value="nrandom().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="nRGB()">
+	<param name="Local" value="nrgb().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="nRGBBlue()">
+	<param name="Local" value="nrgbblue().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="nRGBGreen()">
+	<param name="Local" value="nrgbgreen().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="nRGBRed()">
+	<param name="Local" value="nrgbred().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="nSerialA()">
+	<param name="Local" value="nseriala().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="nSerialHD()">
+	<param name="Local" value="nserialhd().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="nStatics()">
+	<param name="Local" value="nstatics().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="nStrCrc()">
+	<param name="Local" value="nstrcrc().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="nStrHash()">
+	<param name="Local" value="nstrhash().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="nTcwRow()">
+	<param name="Local" value="ntcwrow().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="nToBin()">
+	<param name="Local" value="ntobin().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="NtxPos()">
+	<param name="Local" value="ntxpos().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="nTxtLines()">
+	<param name="Local" value="ntxtlines().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="nWindows()">
+	<param name="Local" value="nwindows().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="nWndChrHeight()">
+	<param name="Local" value="nwndchrheight().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="nWRow()">
+	<param name="Local" value="nwrow().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="nWRows()">
+	<param name="Local" value="nwrows().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="nXOr()">
+	<param name="Local" value="nxor().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="OClone()">
+	<param name="Local" value="oclone().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="OdbcDsnEntries()">
+	<param name="Local" value="odbcdsnentries().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="OemToAnsi()">
+	<param name="Local" value="oemtoansi().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="OpenClipboard()">
+	<param name="Local" value="openclipboard().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="OpenComm()">
+	<param name="Local" value="opencomm().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ORead()">
+	<param name="Local" value="oread().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="OSend()">
+	<param name="Local" value="osend().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="OutPortByte()">
+	<param name="Local" value="outportbyte().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="OutPortWord()">
+	<param name="Local" value="outportword().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="OutputDebugString()">
+	<param name="Local" value="outputdebugstring().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="oWndFromhWnd()">
+	<param name="Local" value="owndfromhwnd().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="PageBegin()">
+	<param name="Local" value="pagebegin().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="PageEnd()">
+	<param name="Local" value="pageend().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="PageGetMargins()">
+	<param name="Local" value="pagegetmargins().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="PageSetup()">
+	<param name="Local" value="pagesetup().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Paint3D()">
+	<param name="Local" value="paint3d().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="PalBmpDraw()">
+	<param name="Local" value="palbmpdraw().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="PalBmpLoad()">
+	<param name="Local" value="palbmpload().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="PalBmpRead()">
+	<param name="Local" value="palbmpread().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="PalBmpRealize()">
+	<param name="Local" value="palbmprealize().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="PalBtnPaint()">
+	<param name="Local" value="palbtnpaint().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ParamCount()">
+	<param name="Local" value="paramcount().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="pBmpColors()">
+	<param name="Local" value="pbmpcolors().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="pBmpHeigh()">
+	<param name="Local" value="pbmpheigh().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="pBmpWidth()">
+	<param name="Local" value="pbmpwidth().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="PeekByte()">
+	<param name="Local" value="peekbyte().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="PeekMessage()">
+	<param name="Local" value="peekmessage().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="PeekWord()">
+	<param name="Local" value="peekword().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Pie()">
+	<param name="Local" value="pie().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="PlayEnhMetaFile()">
+	<param name="Local" value="playenhmetafile().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="PlayMetafile()">
+	<param name="Local" value="playmetafile().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="PokeByte()">
+	<param name="Local" value="pokebyte().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="PokeWord()">
+	<param name="Local" value="pokeword().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="PolyPolygon()">
+	<param name="Local" value="polypolygon().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="PostMessage()">
+	<param name="Local" value="postmessage().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="PostQuitMessage()">
+	<param name="Local" value="postquitmessage().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="PrintBegin()">
+	<param name="Local" value="printbegin().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="PrintEnd()">
+	<param name="Local" value="printend().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="PrinterEsc()">
+	<param name="Local" value="printeresc().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="PrinterInit()">
+	<param name="Local" value="printerinit().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="PrinterSetUp()">
+	<param name="Local" value="printersetup().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="PrnBinSource()">
+	<param name="Local" value="prnbinsource().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="PrnDuplex()">
+	<param name="Local" value="prnduplex().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="PrnGetCollate()">
+	<param name="Local" value="prngetcollate().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="PrnGetCopies()">
+	<param name="Local" value="prngetcopies().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="PrnGetDrive()">
+	<param name="Local" value="prngetdrive().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="PrnGetName()">
+	<param name="Local" value="prngetname().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="PrnGetOrientation()">
+	<param name="Local" value="prngetorientation().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="PrnGetPages()">
+	<param name="Local" value="prngetpages().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="PrnGetPagNums()">
+	<param name="Local" value="prngetpagnums().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="PrnGetPort()">
+	<param name="Local" value="prngetport().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="PrnGetSelection()">
+	<param name="Local" value="prngetselection().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="PrnGetSize()">
+	<param name="Local" value="prngetsize().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="PrnLandscape()">
+	<param name="Local" value="prnlandscape().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="PrnOffset()">
+	<param name="Local" value="prnoffset().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="PrnPortrait()">
+	<param name="Local" value="prnportrait().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="PrnSetCollate()">
+	<param name="Local" value="prnsetcollate().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="PrnSetCopies()">
+	<param name="Local" value="prnsetcopies().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="PrnSetPage()">
+	<param name="Local" value="prnsetpage().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="PrnSetSize()">
+	<param name="Local" value="prnsetsize().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="PrnStatus()">
+	<param name="Local" value="prnstatus().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="PropSheet()">
+	<param name="Local" value="propsheet().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="RaConst()">
+	<param name="Local" value="raconst().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="RaDial()">
+	<param name="Local" value="radial().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="RaEnumConnections()">
+	<param name="Local" value="raenumconnections().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="RaEnumEntries()">
+	<param name="Local" value="raenumentries().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="RaGetConSt()">
+	<param name="Local" value="ragetconst().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="RaGetError()">
+	<param name="Local" value="rageterror().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="RaHangUp()">
+	<param name="Local" value="rahangup().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Ras_dialEntry()">
+	<param name="Local" value="ras_dialentry().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="RasDialDlg()">
+	<param name="Local" value="rasdialdlg().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="RddEvent()">
+	<param name="Local" value="rddevent().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ReadBitmap()">
+	<param name="Local" value="readbitmap().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ReadComm()">
+	<param name="Local" value="readcomm().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ReadEvent()">
+	<param name="Local" value="readevent().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ReadVar()">
+	<param name="Local" value="readvar().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="RealizePalette()">
+	<param name="Local" value="realizepalette().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Rectangle()">
+	<param name="Local" value="rectangle().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="RectDotted()">
+	<param name="Local" value="rectdotted().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Recv()">
+	<param name="Local" value="recv().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="RegCloseKey()">
+	<param name="Local" value="regclosekey().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="RegCreateKey()">
+	<param name="Local" value="regcreatekey().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="RegDeleteKey()">
+	<param name="Local" value="regdeletekey().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="RegEnumKey()">
+	<param name="Local" value="regenumkey().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="RegEnumValue()">
+	<param name="Local" value="regenumvalue().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="RegisterClass()">
+	<param name="Local" value="registerclass().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="RegOpenKey()">
+	<param name="Local" value="regopenkey().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="RegQueryValue()">
+	<param name="Local" value="regqueryvalue().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="RegSetValue()">
+	<param name="Local" value="regsetvalue().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ReleaseCapture()">
+	<param name="Local" value="releasecapture().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ReleaseDC()">
+	<param name="Local" value="releasedc().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="RemoveFontResource()">
+	<param name="Local" value="removefontresource().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="RemoveMenu()">
+	<param name="Local" value="removemenu().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="RemoveProp()">
+	<param name="Local" value="removeprop().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Report()">
+	<param name="Local" value="report().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ResetDC()">
+	<param name="Local" value="resetdc().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ResourceFree()">
+	<param name="Local" value="resourcefree().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="RestoreDC()">
+	<param name="Local" value="restoredc().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="RestProc()">
+	<param name="Local" value="restproc().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="RLCheck()">
+	<param name="Local" value="rlcheck().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="RLNew()">
+	<param name="Local" value="rlnew().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="RLQuery()">
+	<param name="Local" value="rlquery().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="RLSet()">
+	<param name="Local" value="rlset().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="RoundRect()">
+	<param name="Local" value="roundrect().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="RPreview()">
+	<param name="Local" value="rpreview().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="RptAddColumn()">
+	<param name="Local" value="rptaddcolumn().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="RptAddGroup()">
+	<param name="Local" value="rptaddgroup().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="RptBegin()">
+	<param name="Local" value="rptbegin().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="RptEnd()">
+	<param name="Local" value="rptend().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="RTFToGTF()">
+	<param name="Local" value="rtftogtf().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SaveDC()">
+	<param name="Local" value="savedc().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Say3D()">
+	<param name="Local" value="say3d().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Scan()">
+	<param name="Local" value="scan().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ScreenToClient()">
+	<param name="Local" value="screentoclient().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ScrollWindow()">
+	<param name="Local" value="scrollwindow().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ScrResolution()">
+	<param name="Local" value="scrresolution().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SelectObject()">
+	<param name="Local" value="selectobject().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SelectPalette()">
+	<param name="Local" value="selectpalette().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SendBinary()">
+	<param name="Local" value="sendbinary().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SendMessage()">
+	<param name="Local" value="sendmessage().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ServerIP()">
+	<param name="Local" value="serverip().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Set3DLook()">
+	<param name="Local" value="set3dlook().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetAccTable()">
+	<param name="Local" value="setacctable().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetActiveWindow()">
+	<param name="Local" value="setactivewindow().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetBalloon()">
+	<param name="Local" value="setballoon().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetBkColor()">
+	<param name="Local" value="setbkcolor().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetBkMode()">
+	<param name="Local" value="setbkmode().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetBlackPen()">
+	<param name="Local" value="setblackpen().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetBrushOrg()">
+	<param name="Local" value="setbrushorg().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetCapture()">
+	<param name="Local" value="setcapture().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetCaretPos()">
+	<param name="Local" value="setcaretpos().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetClassWord()">
+	<param name="Local" value="setclassword().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetClipboardData()">
+	<param name="Local" value="setclipboarddata().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetClpData()">
+	<param name="Local" value="setclpdata().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetCommState()">
+	<param name="Local" value="setcommstate().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetCurdrive()">
+	<param name="Local" value="setcurdrive().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetCursor()">
+	<param name="Local" value="setcursor().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetCursorPos()">
+	<param name="Local" value="setcursorpos().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetDate()">
+	<param name="Local" value="setdate().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetDatePick()">
+	<param name="Local" value="setdatepick().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetDeskWallPaper()">
+	<param name="Local" value="setdeskwallpaper().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetDropInfo()">
+	<param name="Local" value="setdropinfo().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetFClipData()">
+	<param name="Local" value="setfclipdata().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetFocus()">
+	<param name="Local" value="setfocus().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetForegroundWindow()">
+	<param name="Local" value="setforegroundwindow().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetFTime()">
+	<param name="Local" value="setftime().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetGetColorFocus()">
+	<param name="Local" value="setgetcolorfocus().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetGridSize()">
+	<param name="Local" value="setgridsize().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetHandleCount()">
+	<param name="Local" value="sethandlecount().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetHelpFile()">
+	<param name="Local" value="sethelpfile().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetIdleAction()">
+	<param name="Local" value="setidleaction().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetLayeredWindowAttributes()">
+	<param name="Local" value="setlayeredwindowattributes().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetMapMode()">
+	<param name="Local" value="setmapmode().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetMenu()">
+	<param name="Local" value="setmenu().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetMinMax()">
+	<param name="Local" value="setminmax().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetMultiple()">
+	<param name="Local" value="setmultiple().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetParent()">
+	<param name="Local" value="setparent().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetPixel()">
+	<param name="Local" value="setpixel().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetPolyFillMode()">
+	<param name="Local" value="setpolyfillmode().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetPrintDefault()">
+	<param name="Local" value="setprintdefault().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetProp()">
+	<param name="Local" value="setprop().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetResources()">
+	<param name="Local" value="setresources().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetScrollInfo()">
+	<param name="Local" value="setscrollinfo().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetScrollPos()">
+	<param name="Local" value="setscrollpos().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetScrollRange()">
+	<param name="Local" value="setscrollrange().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetSockOpt()">
+	<param name="Local" value="setsockopt().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetTaskManager()">
+	<param name="Local" value="settaskmanager().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetTextAlign()">
+	<param name="Local" value="settextalign().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetTextColor()">
+	<param name="Local" value="settextcolor().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetTextJustification()">
+	<param name="Local" value="settextjustification().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetTime()">
+	<param name="Local" value="settime().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetTimePick()">
+	<param name="Local" value="settimepick().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetTimer()">
+	<param name="Local" value="settimer().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetViewOrg()">
+	<param name="Local" value="setvieworg().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetViewPortExt()">
+	<param name="Local" value="setviewportext().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetWhitePen()">
+	<param name="Local" value="setwhitepen().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetWin95Look()">
+	<param name="Local" value="setwin95look().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetWindowExt()">
+	<param name="Local" value="setwindowext().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetWindowLong()">
+	<param name="Local" value="setwindowlong().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetWindowOrg()">
+	<param name="Local" value="setwindoworg().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetWindowPos()">
+	<param name="Local" value="setwindowpos().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetWindowText()">
+	<param name="Local" value="setwindowtext().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetWindowWord()">
+	<param name="Local" value="setwindowword().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SetWndDefault()">
+	<param name="Local" value="setwnddefault().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Sfn2Lfn()">
+	<param name="Local" value="sfn2lfn().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ShellAbout()">
+	<param name="Local" value="shellabout().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ShellExecute()">
+	<param name="Local" value="shellexecute().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ShowCaret()">
+	<param name="Local" value="showcaret().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ShowCursor()">
+	<param name="Local" value="showcursor().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ShowIP()">
+	<param name="Local" value="showip().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ShowWindow()">
+	<param name="Local" value="showwindow().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Sin()">
+	<param name="Local" value="sin().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SndPlayResource()">
+	<param name="Local" value="sndplayresource().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SndPlaySound()">
+	<param name="Local" value="sndplaysound().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Socket()">
+	<param name="Local" value="socket().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SocketSelect()">
+	<param name="Local" value="socketselect().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SocketSend()">
+	<param name="Local" value="socketsend().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SpoolFile()">
+	<param name="Local" value="spoolfile().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLAllocConnect()">
+	<param name="Local" value="sqlallocconnect().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLAllocEnv()">
+	<param name="Local" value="sqlallocenv().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLAllocStmt()">
+	<param name="Local" value="sqlallocstmt().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLCancel()">
+	<param name="Local" value="sqlcancel().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLCol()">
+	<param name="Local" value="sqlcol().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLColumns()">
+	<param name="Local" value="sqlcolumns().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLCommit()">
+	<param name="Local" value="sqlcommit().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLConnect()">
+	<param name="Local" value="sqlconnect().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLDesc32()">
+	<param name="Local" value="sqldesc32().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLDescribeCol()">
+	<param name="Local" value="sqldescribecol().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLDisconnect()">
+	<param name="Local" value="sqldisconnect().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLDriverConnect()">
+	<param name="Local" value="sqldriverconnect().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLDrvC32()">
+	<param name="Local" value="sqldrvc32().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLError()">
+	<param name="Local" value="sqlerror().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLExecDirect()">
+	<param name="Local" value="sqlexecdirect().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLExecute()">
+	<param name="Local" value="sqlexecute().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLExtendedFetch()">
+	<param name="Local" value="sqlextendedfetch().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLFetch()">
+	<param name="Local" value="sqlfetch().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLFile()">
+	<param name="Local" value="sqlfile().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLFreeConnect()">
+	<param name="Local" value="sqlfreeconnect().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLFreeEnv()">
+	<param name="Local" value="sqlfreeenv().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLFreeStmt()">
+	<param name="Local" value="sqlfreestmt().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLGetConnectOption()">
+	<param name="Local" value="sqlgetconnectoption().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLGetCurName()">
+	<param name="Local" value="sqlgetcurname().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLGetCursorName()">
+	<param name="Local" value="sqlgetcursorname().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLGetD32()">
+	<param name="Local" value="sqlgetd32().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLGetData()">
+	<param name="Local" value="sqlgetdata().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLGetDiagRec()">
+	<param name="Local" value="sqlgetdiagrec().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLGetIn32()">
+	<param name="Local" value="sqlgetin32().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLGetInfo()">
+	<param name="Local" value="sqlgetinfo().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLGetStmtOption()">
+	<param name="Local" value="sqlgetstmtoption().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLGetTextData()">
+	<param name="Local" value="sqlgettextdata().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLIndex()">
+	<param name="Local" value="sqlindex().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLNumResultCols()">
+	<param name="Local" value="sqlnumresultcols().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLParamData()">
+	<param name="Local" value="sqlparamdata().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLPrep32()">
+	<param name="Local" value="sqlprep32().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLPrepare()">
+	<param name="Local" value="sqlprepare().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLPrimaryKeys()">
+	<param name="Local" value="sqlprimarykeys().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLPutData()">
+	<param name="Local" value="sqlputdata().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLRollBack()">
+	<param name="Local" value="sqlrollback().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLRowCount()">
+	<param name="Local" value="sqlrowcount().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLSCol()">
+	<param name="Local" value="sqlscol().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLSetConnectOption()">
+	<param name="Local" value="sqlsetconnectoption().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLSetCurName()">
+	<param name="Local" value="sqlsetcurname().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLSetCursorName()">
+	<param name="Local" value="sqlsetcursorname().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLSetParam()">
+	<param name="Local" value="sqlsetparam().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLSetPos()">
+	<param name="Local" value="sqlsetpos().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLSetStmt()">
+	<param name="Local" value="sqlsetstmt().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLStatistics()">
+	<param name="Local" value="sqlstatistics().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLTables()">
+	<param name="Local" value="sqltables().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SQLTransact()">
+	<param name="Local" value="sqltransact().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="StartDoc()">
+	<param name="Local" value="startdoc().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="StartMonitor()">
+	<param name="Local" value="startmonitor().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="StartPage()">
+	<param name="Local" value="startpage().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="StartPlayback()">
+	<param name="Local" value="startplayback().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="StartRecording()">
+	<param name="Local" value="startrecording().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SToD()">
+	<param name="Local" value="stod().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="StopPlayBack()">
+	<param name="Local" value="stopplayback().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="StopRecording()">
+	<param name="Local" value="stoprecording().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="StopUntil()">
+	<param name="Local" value="stopuntil().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Str2Hex()">
+	<param name="Local" value="str2hex().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="StrByte()">
+	<param name="Local" value="strbyte().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="StrCapFirst()">
+	<param name="Local" value="strcapfirst().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="StrChar()">
+	<param name="Local" value="strchar().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="StrCharCount()">
+	<param name="Local" value="strcharcount().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="StrCpy()">
+	<param name="Local" value="strcpy().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="StretchBlt()">
+	<param name="Local" value="stretchblt().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="StrPtr()">
+	<param name="Local" value="strptr().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="StrToken()">
+	<param name="Local" value="strtoken().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SymName()">
+	<param name="Local" value="symname().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SymStat()">
+	<param name="Local" value="symstat().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SymTblAt()">
+	<param name="Local" value="symtblat().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SymTblLen()">
+	<param name="Local" value="symtbllen().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SysRefresh()">
+	<param name="Local" value="sysrefresh().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SysTime()">
+	<param name="Local" value="systime().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="SysWait()">
+	<param name="Local" value="syswait().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TabCtrl_AdjustRect()">
+	<param name="Local" value="tabctrl_adjustrect().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TabCtrl_GetCurSel()">
+	<param name="Local" value="tabctrl_getcursel().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TabCtrl_HitTest()">
+	<param name="Local" value="tabctrl_hittest().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TabCtrl_SetCurSel()">
+	<param name="Local" value="tabctrl_setcursel().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TabCtrlAdd()">
+	<param name="Local" value="tabctrladd().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TabDelAllItems()">
+	<param name="Local" value="tabdelallitems().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TabGetRowCount()">
+	<param name="Local" value="tabgetrowcount().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TabsPaint()">
+	<param name="Local" value="tabspaint().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Tang()">
+	<param name="Local" value="tang().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TaskAddIcon()">
+	<param name="Local" value="taskaddicon().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TaskChangeIcon()">
+	<param name="Local" value="taskchangeicon().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TaskDelIcon()">
+	<param name="Local" value="taskdelicon().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TCBrwScroll()">
+	<param name="Local" value="tcbrwscroll().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TcDrawCell()">
+	<param name="Local" value="tcdrawcell().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TerminateApp()">
+	<param name="Local" value="terminateapp().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TextOut()">
+	<param name="Local" value="textout().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ThisStruct()">
+	<param name="Local" value="thisstruct().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="Time()">
+	<param name="Local" value="time().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TimeFromStart()">
+	<param name="Local" value="timefromstart().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TimerCount()">
+	<param name="Local" value="timercount().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TimerEvent()">
+	<param name="Local" value="timerevent().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TimeZone()">
+	<param name="Local" value="timezone().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TrackPopUpMenu()">
+	<param name="Local" value="trackpopupmenu().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TransBmp()">
+	<param name="Local" value="transbmp().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TreeBegin()">
+	<param name="Local" value="treebegin().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TreeEnd()">
+	<param name="Local" value="treeend().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TvDelAllItems()">
+	<param name="Local" value="tvdelallitems().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TvDeleteItem()">
+	<param name="Local" value="tvdeleteitem().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TvGetCheck()">
+	<param name="Local" value="tvgetcheck().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TvGetParent()">
+	<param name="Local" value="tvgetparent().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TvGetSelected()">
+	<param name="Local" value="tvgetselected().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TvGetSelText()">
+	<param name="Local" value="tvgetseltext().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TvHitTest()">
+	<param name="Local" value="tvhittest().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TvInsertItem()">
+	<param name="Local" value="tvinsertitem().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TvIParam()">
+	<param name="Local" value="tviparam().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TvSelect()">
+	<param name="Local" value="tvselect().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TvSetCheck()">
+	<param name="Local" value="tvsetcheck().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TvSetColor()">
+	<param name="Local" value="tvsetcolor().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TvSetImageList()">
+	<param name="Local" value="tvsetimagelist().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TvSetItemText()">
+	<param name="Local" value="tvsetitemtext().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TvSetTextImage()">
+	<param name="Local" value="tvsettextimage().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="TxtToGTF()">
+	<param name="Local" value="txttogtf().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="uCharToVal()">
+	<param name="Local" value="uchartoval().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="uLoadStruct()">
+	<param name="Local" value="uloadstruct().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="UnEscape()">
+	<param name="Local" value="unescape().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="UnZipFile()">
+	<param name="Local" value="unzipfile().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="UpdateWindow()">
+	<param name="Local" value="updatewindow().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="UToS()">
+	<param name="Local" value="utos().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="uValBlank()">
+	<param name="Local" value="uvalblank().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="VirtualRdd()">
+	<param name="Local" value="virtualrdd().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="VolumeName()">
+	<param name="Local" value="volumename().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WaitMessage()">
+	<param name="Local" value="waitmessage().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WaitSeconds()">
+	<param name="Local" value="waitseconds().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WatiRun()">
+	<param name="Local" value="watirun().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WBrwLIne()">
+	<param name="Local" value="wbrwline().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WBrwPane()">
+	<param name="Local" value="wbrwpane().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WBrwScroll()">
+	<param name="Local" value="wbrwscroll().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WBrwSelBox()">
+	<param name="Local" value="wbrwselbox().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WideToAnsi()">
+	<param name="Local" value="widetoansi().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WidthFLine()">
+	<param name="Local" value="widthfline().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WindowFromPoint()">
+	<param name="Local" value="windowfrompoint().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WinExec()">
+	<param name="Local" value="winexec().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WinHelp()">
+	<param name="Local" value="winhelp().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WinUser()">
+	<param name="Local" value="winuser().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WndAdjBottom()">
+	<param name="Local" value="wndadjbottom().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WndAdjClient()">
+	<param name="Local" value="wndadjclient().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WndAdjLeft()">
+	<param name="Local" value="wndadjleft().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WndAdjRight()">
+	<param name="Local" value="wndadjright().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WndAdjTop()">
+	<param name="Local" value="wndadjtop().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WndBitmap()">
+	<param name="Local" value="wndbitmap().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WndBottom()">
+	<param name="Local" value="wndbottom().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WndBox()">
+	<param name="Local" value="wndbox().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WndBox2007()">
+	<param name="Local" value="wndbox2007().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WndBoxIn()">
+	<param name="Local" value="wndboxin().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WndBoxRaised()">
+	<param name="Local" value="wndboxraised().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WndBrush()">
+	<param name="Local" value="wndbrush().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WndCenter()">
+	<param name="Local" value="wndcenter().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WndCopy()">
+	<param name="Local" value="wndcopy().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WndHasScrolls()">
+	<param name="Local" value="wndhasscrolls().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WndHeight()">
+	<param name="Local" value="wndheight().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WndHlineRaised()">
+	<param name="Local" value="wndhlineraised().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WndHRaised()">
+	<param name="Local" value="wndhraised().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WndInset()">
+	<param name="Local" value="wndinset().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WndLeft()">
+	<param name="Local" value="wndleft().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WndMain()">
+	<param name="Local" value="wndmain().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WndParents()">
+	<param name="Local" value="wndparents().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WndPrint()">
+	<param name="Local" value="wndprint().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WndRaised()">
+	<param name="Local" value="wndraised().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WndSetSize()">
+	<param name="Local" value="wndsetsize().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WndTop()">
+	<param name="Local" value="wndtop().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WndVLineRaised()">
+	<param name="Local" value="wndvlineraised().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WndVRaised()">
+	<param name="Local" value="wndvraised().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WndWidth()">
+	<param name="Local" value="wndwidth().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WNetAddConnection()">
+	<param name="Local" value="wnetaddconnection().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WNetBrowseDialog()">
+	<param name="Local" value="wnetbrowsedialog().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WNetConnect()">
+	<param name="Local" value="wnetconnect().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WNetDelConnection()">
+	<param name="Local" value="wnetdelconnection().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WNetDisconnectDialog()">
+	<param name="Local" value="wnetdisconnectdialog().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WNetError()">
+	<param name="Local" value="wneterror().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WNetGetConnection()">
+	<param name="Local" value="wnetgetconnection().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WNetGetErrorText()">
+	<param name="Local" value="wnetgeterrortext().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WNetGetUser()">
+	<param name="Local" value="wnetgetuser().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WorkSheet()">
+	<param name="Local" value="worksheet().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WQOut()">
+	<param name="Local" value="wqout().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WriteComm()">
+	<param name="Local" value="writecomm().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WritePProString()">
+	<param name="Local" value="writepprostring().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WrtieProfString()">
+	<param name="Local" value="wrtieprofstring().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WSAAsyncSelect()">
+	<param name="Local" value="wsaasyncselect().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WSACleanUp()">
+	<param name="Local" value="wsacleanup().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WSAGetLastError()">
+	<param name="Local" value="wsagetlasterror().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WSAStartUp()">
+	<param name="Local" value="wsastartup().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WSay()">
+	<param name="Local" value="wsay().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WSayRect()">
+	<param name="Local" value="wsayrect().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="WScroll()">
+	<param name="Local" value="wscroll().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="xBrJustify()">
+	<param name="Local" value="xbrjustify().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="xBrowseNew()">
+	<param name="Local" value="xbrowsenew().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="xBrwAddColumn()">
+	<param name="Local" value="xbrwaddcolumn().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="xPadC()">
+	<param name="Local" value="xpadc().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="xPadL()">
+	<param name="Local" value="xpadl().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="xPadR()">
+	<param name="Local" value="xpadr().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ZipBlock()">
+	<param name="Local" value="zipblock().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ZipFile()">
+	<param name="Local" value="zipfile().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ZipMsg()">
+	<param name="Local" value="zipmsg().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ZipName()">
+	<param name="Local" value="zipname().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ZipSize()">
+	<param name="Local" value="zipsize().htm">
+	</OBJECT>
+<LI><OBJECT type="text/sitemap">
+	<param name="Name" value="ZipType()">
+	<param name="Local" value="ziptype().htm">
+	</OBJECT>
+</UL>
+</BODY></HTML>

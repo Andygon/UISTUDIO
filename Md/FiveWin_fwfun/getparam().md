@@ -1,0 +1,97 @@
+**
+****
+**[](getordnames().htm)[](introduction.htm)[](getparent().htm)
+| GetParam() | PreviousTopNext |
+| --- | --- |
+
+**
+****
+****
+**
+
+****
+
+|  | GetParam( <nStackLevel>, <nIndex> ) --> uParameter |
+| --- | --- |
+
+|  |  |
+| --- | --- |
+
+|  |  |
+| --- | --- |
+
+**
+****
+****
+****
+
+********
+
+|  | <nStackLevel>The depth of the activation level to query. (Similar to Clipper ProcName(...) parameters). A 0 value means the current one. 1 means the previous, 2 the previous of that one, etc... By default it is 0. |
+| --- | --- |
+
+|  |  |
+| --- | --- |
+
+|  |  |
+| --- | --- |
+
+******
+
+|  | <nIndex>The order in which the parameter values were provided to that stack level function. |
+| --- | --- |
+
+|  |  |
+| --- | --- |
+
+|  |  |
+| --- | --- |
+
+**
+****
+****
+****
+
+********
+
+|  | <uParameter>The value of the parameter requested. |
+| --- | --- |
+
+|  |  |
+| --- | --- |
+
+|  |  |
+| --- | --- |
+
+****
+
+|  | Not provided. |
+| --- | --- |
+
+|  |  |
+| --- | --- |
+
+|  |  |
+| --- | --- |
+
+****
+
+|  | See SOURCE\\FUNCTION\\ErrorSysW.prg |
+| --- | --- |
+
+|  |  |
+| --- | --- |
+
+|  |  |
+| --- | --- |
+
+****
+
+|  | GetLocal() |
+| --- | --- |
+
+|  |  |
+| --- | --- |
+
+|  |  |
+| --- | --- |

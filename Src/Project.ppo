@@ -1,0 +1,3051 @@
+#line 127 "C:\PRG\FWH\fwh2605\fwh64\include\fivewin.ch"
+EXTERNAL FW_GT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+extern errorsys
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+static aFwStack      := {}
+static _fwhtmp_      := nil
+#line 8 "Project.prg"
+_HB_CLASS Project ; function Project ( ... ) ; STATIC s_oClass ; LOCAL nScope, oClass, oInstance ; IF s_oClass == NIL .AND. __clsLockDef( @s_oClass ) ; BEGIN SEQUENCE ; nScope := 1 ; ( ( nScope ) ) ; oClass := iif( .F.,, HBClass():new( "Project", iif( .F., { }, { @HBObject() } ), @Project() ) ) ;
+
+
+   _HB_MEMBER { cName } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"cName"}, .F. )
+   _HB_MEMBER { cType } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"cType"}, .F. )
+   _HB_MEMBER { cTarget } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"cTarget"}, .F. )
+   _HB_MEMBER { cMainFile } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"cMainFile"}, .F. )
+   _HB_MEMBER { cHarbourFlavor } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"cHarbourFlavor"}, .F. )
+
+
+   _HB_MEMBER { cProjectDir } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"cProjectDir"}, .F. )
+   _HB_MEMBER { cHarbourRoot } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"cHarbourRoot"}, .F. )
+   _HB_MEMBER { cFiveWinRoot } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"cFiveWinRoot"}, .F. )
+   _HB_MEMBER { cMSVCRoot } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"cMSVCRoot"}, .F. )
+   _HB_MEMBER { cOutputDir } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"cOutputDir"}, .F. )
+   _HB_MEMBER { cIntermediateDir } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"cIntermediateDir"}, .F. )
+
+
+   _HB_MEMBER { cCompiler } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"cCompiler"}, .F. )
+   _HB_MEMBER { cArchitecture } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"cArchitecture"}, .F. )
+   _HB_MEMBER { cProfile } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"cProfile"}, .F. )
+   _HB_MEMBER { lIncremental } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"lIncremental"}, .F. )
+   _HB_MEMBER { nThreads } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"nThreads"}, .F. )
+
+
+   _HB_MEMBER { aIncludePaths } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"aIncludePaths"}, .F. )
+
+
+   _HB_MEMBER { aLibraries } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"aLibraries"}, .F. )
+
+
+   _HB_MEMBER { aDefines } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"aDefines"}, .F. )
+
+
+   _HB_MEMBER { aFiles } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"aFiles"}, .F. )
+
+
+   _HB_MEMBER { lModified } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"lModified"}, .F. )
+   _HB_MEMBER { cFileName } ; oClass:AddMultiData(,, nScope + iif( .F., 16, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ), {"cFileName"}, .F. )
+
+
+
+
+
+   _HB_MEMBER New( cProjectDir, cName); oClass:AddMethod( "New", @Project_New(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+
+   _HB_MEMBER GetName(); oClass:AddMethod( "GetName", @Project_GetName(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetType(); oClass:AddMethod( "GetType", @Project_GetType(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetTarget(); oClass:AddMethod( "GetTarget", @Project_GetTarget(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetMainFile(); oClass:AddMethod( "GetMainFile", @Project_GetMainFile(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetHarbourFlavor(); oClass:AddMethod( "GetHarbourFlavor", @Project_GetHarbourFlavor(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetHarbourRoot(); oClass:AddMethod( "GetHarbourRoot", @Project_GetHarbourRoot(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetFiveWinRoot(); oClass:AddMethod( "GetFiveWinRoot", @Project_GetFiveWinRoot(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetMSVCRoot(); oClass:AddMethod( "GetMSVCRoot", @Project_GetMSVCRoot(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetOutputDir(); oClass:AddMethod( "GetOutputDir", @Project_GetOutputDir(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetIntermediateDir(); oClass:AddMethod( "GetIntermediateDir", @Project_GetIntermediateDir(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetCompiler(); oClass:AddMethod( "GetCompiler", @Project_GetCompiler(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetArchitecture(); oClass:AddMethod( "GetArchitecture", @Project_GetArchitecture(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetProfile(); oClass:AddMethod( "GetProfile", @Project_GetProfile(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetIncremental(); oClass:AddMethod( "GetIncremental", @Project_GetIncremental(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetThreads(); oClass:AddMethod( "GetThreads", @Project_GetThreads(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+
+   _HB_MEMBER GetFiles(); oClass:AddMethod( "GetFiles", @Project_GetFiles(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER AddFile( cFile); oClass:AddMethod( "AddFile", @Project_AddFile(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER RemoveFile( cFile); oClass:AddMethod( "RemoveFile", @Project_RemoveFile(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER HasFile( cFile); oClass:AddMethod( "HasFile", @Project_HasFile(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetFileCount(); oClass:AddMethod( "GetFileCount", @Project_GetFileCount(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+
+   _HB_MEMBER GetProjectDir(); oClass:AddMethod( "GetProjectDir", @Project_GetProjectDir(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetIncludePaths(); oClass:AddMethod( "GetIncludePaths", @Project_GetIncludePaths(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetLibraries(); oClass:AddMethod( "GetLibraries", @Project_GetLibraries(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetDefines(); oClass:AddMethod( "GetDefines", @Project_GetDefines(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+
+   _HB_MEMBER AddIncludePath( cPath); oClass:AddMethod( "AddIncludePath", @Project_AddIncludePath(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER RemoveIncludePath( cPath); oClass:AddMethod( "RemoveIncludePath", @Project_RemoveIncludePath(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER AddLibrary( cLib); oClass:AddMethod( "AddLibrary", @Project_AddLibrary(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER RemoveLibrary( cLib); oClass:AddMethod( "RemoveLibrary", @Project_RemoveLibrary(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER AddDefine( cDefine); oClass:AddMethod( "AddDefine", @Project_AddDefine(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER RemoveDefine( cDefine); oClass:AddMethod( "RemoveDefine", @Project_RemoveDefine(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+
+   _HB_MEMBER SetModified( lModified); oClass:AddMethod( "SetModified", @Project_SetModified(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER IsModified(); oClass:AddMethod( "IsModified", @Project_IsModified(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER SetName( cName); oClass:AddMethod( "SetName", @Project_SetName(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER SetType( cType); oClass:AddMethod( "SetType", @Project_SetType(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER SetTarget( cTarget); oClass:AddMethod( "SetTarget", @Project_SetTarget(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER SetMainFile( cFile); oClass:AddMethod( "SetMainFile", @Project_SetMainFile(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER SetHarbourFlavor( cFlavor); oClass:AddMethod( "SetHarbourFlavor", @Project_SetHarbourFlavor(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER SetHarbourRoot( cPath); oClass:AddMethod( "SetHarbourRoot", @Project_SetHarbourRoot(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER SetFiveWinRoot( cPath); oClass:AddMethod( "SetFiveWinRoot", @Project_SetFiveWinRoot(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER SetMSVCRoot( cPath); oClass:AddMethod( "SetMSVCRoot", @Project_SetMSVCRoot(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER SetOutputDir( cPath); oClass:AddMethod( "SetOutputDir", @Project_SetOutputDir(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER SetIntermediateDir( cPath); oClass:AddMethod( "SetIntermediateDir", @Project_SetIntermediateDir(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER SetCompiler( cCompiler); oClass:AddMethod( "SetCompiler", @Project_SetCompiler(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER SetArchitecture( cArch); oClass:AddMethod( "SetArchitecture", @Project_SetArchitecture(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER SetProfile( cProfile); oClass:AddMethod( "SetProfile", @Project_SetProfile(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER SetIncremental( lInc); oClass:AddMethod( "SetIncremental", @Project_SetIncremental(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER SetThreads( nThreads); oClass:AddMethod( "SetThreads", @Project_SetThreads(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+
+   _HB_MEMBER ResolvePath( cRelativePath); oClass:AddMethod( "ResolvePath", @Project_ResolvePath(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetAbsolutePath( cRelativePath); oClass:AddMethod( "GetAbsolutePath", @Project_GetAbsolutePath(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetRelativePath( cAbsolutePath); oClass:AddMethod( "GetRelativePath", @Project_GetRelativePath(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+
+   _HB_MEMBER Save(); oClass:AddMethod( "Save", @Project_Save(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER SaveAs( cFileName); oClass:AddMethod( "SaveAs", @Project_SaveAs(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+
+   _HB_MEMBER GetHbmk2CommandLine(); oClass:AddMethod( "GetHbmk2CommandLine", @Project_GetHbmk2CommandLine(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetHbmk2Config(); oClass:AddMethod( "GetHbmk2Config", @Project_GetHbmk2Config(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+
+   _HB_MEMBER EnsureDirs(); oClass:AddMethod( "EnsureDirs", @Project_EnsureDirs(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER MakeDir( cDir); oClass:AddMethod( "MakeDir", @Project_MakeDir(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER DetectMSVC(); oClass:AddMethod( "DetectMSVC", @Project_DetectMSVC(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER GetCmdOutput( cCmd); oClass:AddMethod( "GetCmdOutput", @Project_GetCmdOutput(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER Load( cFileName); oClass:AddMethod( "Load", @Project_Load(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER LoadStatic( cFileName); oClass:AddMethod( "LoadStatic", @Project_LoadStatic(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+   _HB_MEMBER Directory( cDir); oClass:AddMethod( "Directory", @Project_Directory(), nScope + iif( .F., 8, 0 ) + iif( .F., 256, 0 ) + iif( .F., 2048, 0 ) )
+
+
+
+oClass:Create() ; ; ALWAYS ; __clsUnlockDef( @s_oClass, oClass ) ; end ; oInstance := oClass:Instance() ; IF __objHasMsg( oInstance, "InitClass" ) ; oInstance:InitClass( ... ) ; END ; RETURN oInstance ; END ; RETURN s_oClass:Instance() AS CLASS Project ;
+
+
+
+
+
+static FUNCTION Project_New( cProjectDir, cName ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+   ::cProjectDir     := cProjectDir
+   ::cName           := cName
+   ::cType           := "GUI"
+   ::cTarget         := cName + ".exe"
+   ::cMainFile       := "main.prg"
+   ::cHarbourFlavor  := "harbour"
+   ::cHarbourRoot    := GetEnv( "HB_ROOT" )
+   ::cFiveWinRoot    := GetEnv( "FWH_ROOT" )
+   ::cMSVCRoot       := ""
+   ::cOutputDir      := ".in"
+   ::cIntermediateDir:= ".\obj"
+   ::cCompiler       := "msvc"
+   ::cArchitecture   := "x64"
+   ::cProfile        := "Debug"
+   ::lIncremental    := .T.
+   ::nThreads        := 4
+   ::aIncludePaths   := { ".\include", ".\src" }
+   ::aLibraries      := { "FiveH64", "FiveHC64", "hbhpdf64", "libhpdf64" }
+   ::aDefines        := { "__64__", "_WIN64", "_WIN32_WINNT=0x0601" }
+   ::aFiles          := {}
+   ::lModified       := .F.
+   ::cFileName       := cProjectDir + "\" + cName + ".uip"
+
+
+   IF Empty( ::cMSVCRoot )
+      ::cMSVCRoot := ::DetectMSVC()
+   ENDIF
+
+
+   ::EnsureDirs()
+
+RETURN Self
+
+
+
+
+
+static FUNCTION Project_GetName( ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+RETURN ::cName
+
+static FUNCTION Project_GetType( ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+RETURN ::cType
+
+static FUNCTION Project_GetTarget( ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+RETURN ::cTarget
+
+static FUNCTION Project_GetMainFile( ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+RETURN ::cMainFile
+
+static FUNCTION Project_GetHarbourFlavor( ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+RETURN ::cHarbourFlavor
+
+static FUNCTION Project_GetHarbourRoot( ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+RETURN ::cHarbourRoot
+
+static FUNCTION Project_GetFiveWinRoot( ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+RETURN ::cFiveWinRoot
+
+static FUNCTION Project_GetMSVCRoot( ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+RETURN ::cMSVCRoot
+
+static FUNCTION Project_GetOutputDir( ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+RETURN ::cOutputDir
+
+static FUNCTION Project_GetIntermediateDir( ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+RETURN ::cIntermediateDir
+
+static FUNCTION Project_GetCompiler( ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+RETURN ::cCompiler
+
+static FUNCTION Project_GetArchitecture( ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+RETURN ::cArchitecture
+
+static FUNCTION Project_GetProfile( ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+RETURN ::cProfile
+
+static FUNCTION Project_GetIncremental( ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+RETURN ::lIncremental
+
+static FUNCTION Project_GetThreads( ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+RETURN ::nThreads
+
+static FUNCTION Project_GetIncludePaths( ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+RETURN ::aIncludePaths
+
+static FUNCTION Project_GetLibraries( ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+RETURN ::aLibraries
+
+static FUNCTION Project_GetDefines( ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+RETURN ::aDefines
+
+static FUNCTION Project_GetFiles( ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+RETURN ::aFiles
+
+static FUNCTION Project_GetFileCount( ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+RETURN Len( ::aFiles )
+
+static FUNCTION Project_GetProjectDir( ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+RETURN ::cProjectDir
+
+
+
+
+
+static FUNCTION Project_AddFile( cFile ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+   LOCAL cRel := ::GetRelativePath( cFile )
+
+   IF !::HasFile( cRel )
+      AAdd( ::aFiles, cRel )
+      ::lModified := .T.
+   ENDIF
+RETURN Self
+
+static FUNCTION Project_RemoveFile( cFile ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+   LOCAL cRel := ::GetRelativePath( cFile )
+   LOCAL nPos := AScan( ::aFiles, { |x| Upper(x) == Upper(cRel) } )
+
+   IF nPos > 0
+      ADel( ::aFiles, nPos )
+      ::lModified := .T.
+   ENDIF
+RETURN Self
+
+static FUNCTION Project_HasFile( cFile ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+   LOCAL cRel := ::GetRelativePath( cFile )
+RETURN AScan( ::aFiles, { |x| Upper(x) == Upper(cRel) } ) > 0
+
+
+
+
+
+static FUNCTION Project_SetModified( lModified ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+   ::lModified := lModified
+RETURN Self
+
+static FUNCTION Project_IsModified( ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+RETURN ::lModified
+
+static FUNCTION Project_SetName( cName ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+   IF ::cName <> cName
+      ::cName := cName
+      ::cTarget := cName + ".exe"
+      ::cFileName := ::cProjectDir + "\" + cName + ".uip"
+      ::lModified := .T.
+   ENDIF
+RETURN Self
+
+static FUNCTION Project_SetType( cType ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+   IF ::cType <> cType
+      ::cType := cType
+      ::lModified := .T.
+   ENDIF
+RETURN Self
+
+static FUNCTION Project_SetTarget( cTarget ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+   IF ::cTarget <> cTarget
+      ::cTarget := cTarget
+      ::lModified := .T.
+   ENDIF
+RETURN Self
+
+static FUNCTION Project_SetMainFile( cFile ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+   IF ::cMainFile <> cFile
+      ::cMainFile := cFile
+      ::lModified := .T.
+   ENDIF
+RETURN Self
+
+static FUNCTION Project_SetHarbourFlavor( cFlavor ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+   IF ::cHarbourFlavor <> cFlavor
+      ::cHarbourFlavor := cFlavor
+      ::lModified := .T.
+   ENDIF
+RETURN Self
+
+static FUNCTION Project_SetHarbourRoot( cPath ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+   IF ::cHarbourRoot <> cPath
+      ::cHarbourRoot := cPath
+      ::lModified := .T.
+   ENDIF
+RETURN Self
+
+static FUNCTION Project_SetFiveWinRoot( cPath ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+   IF ::cFiveWinRoot <> cPath
+      ::cFiveWinRoot := cPath
+      ::lModified := .T.
+   ENDIF
+RETURN Self
+
+static FUNCTION Project_SetMSVCRoot( cPath ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+   IF ::cMSVCRoot <> cPath
+      ::cMSVCRoot := cPath
+      ::lModified := .T.
+   ENDIF
+RETURN Self
+
+static FUNCTION Project_SetOutputDir( cPath ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+   IF ::cOutputDir <> cPath
+      ::cOutputDir := cPath
+      ::lModified := .T.
+   ENDIF
+RETURN Self
+
+static FUNCTION Project_SetIntermediateDir( cPath ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+   IF ::cIntermediateDir <> cPath
+      ::cIntermediateDir := cPath
+      ::lModified := .T.
+   ENDIF
+RETURN Self
+
+static FUNCTION Project_SetCompiler( cCompiler ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+   IF ::cCompiler <> cCompiler
+      ::cCompiler := cCompiler
+      ::lModified := .T.
+   ENDIF
+RETURN Self
+
+static FUNCTION Project_SetArchitecture( cArch ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+   IF ::cArchitecture <> cArch
+      ::cArchitecture := cArch
+      ::lModified := .T.
+   ENDIF
+RETURN Self
+
+static FUNCTION Project_SetProfile( cProfile ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+   IF ::cProfile <> cProfile
+      ::cProfile := cProfile
+      ::lModified := .T.
+   ENDIF
+RETURN Self
+
+static FUNCTION Project_SetIncremental( lInc ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+   IF ::lIncremental <> lInc
+      ::lIncremental := lInc
+      ::lModified := .T.
+   ENDIF
+RETURN Self
+
+static FUNCTION Project_SetThreads( nThreads ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+   IF ::nThreads <> nThreads
+      ::nThreads := nThreads
+      ::lModified := .T.
+   ENDIF
+RETURN Self
+
+
+
+
+
+static FUNCTION Project_AddIncludePath( cPath ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+   IF AScan( ::aIncludePaths, { |x| Upper(x) == Upper(cPath) } ) == 0
+      AAdd( ::aIncludePaths, cPath )
+      ::lModified := .T.
+   ENDIF
+RETURN Self
+
+static FUNCTION Project_RemoveIncludePath( cPath ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+   LOCAL nPos := AScan( ::aIncludePaths, { |x| Upper(x) == Upper(cPath) } )
+   IF nPos > 0
+      ADel( ::aIncludePaths, nPos )
+      ::lModified := .T.
+   ENDIF
+RETURN Self
+
+static FUNCTION Project_AddLibrary( cLib ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+   IF AScan( ::aLibraries, { |x| Upper(x) == Upper(cLib) } ) == 0
+      AAdd( ::aLibraries, cLib )
+      ::lModified := .T.
+   ENDIF
+RETURN Self
+
+static FUNCTION Project_RemoveLibrary( cLib ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+   LOCAL nPos := AScan( ::aLibraries, { |x| Upper(x) == Upper(cLib) } )
+   IF nPos > 0
+      ADel( ::aLibraries, nPos )
+      ::lModified := .T.
+   ENDIF
+RETURN Self
+
+static FUNCTION Project_AddDefine( cDefine ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+   IF AScan( ::aDefines, { |x| Upper(x) == Upper(cDefine) } ) == 0
+      AAdd( ::aDefines, cDefine )
+      ::lModified := .T.
+   ENDIF
+RETURN Self
+
+static FUNCTION Project_RemoveDefine( cDefine ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+   LOCAL nPos := AScan( ::aDefines, { |x| Upper(x) == Upper(cDefine) } )
+   IF nPos > 0
+      ADel( ::aDefines, nPos )
+      ::lModified := .T.
+   ENDIF
+RETURN Self
+
+
+
+
+
+static FUNCTION Project_ResolvePath( cRelativePath ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+   LOCAL cAbs := ::GetAbsolutePath( cRelativePath )
+RETURN IIf( File( cAbs ), cAbs, cRelativePath )
+
+static FUNCTION Project_GetAbsolutePath( cRelativePath ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+
+   IF Left( cRelativePath, 2 ) == ":\" .OR. Left( cRelativePath, 2 ) == "\"
+      RETURN cRelativePath
+   ENDIF
+
+
+   RETURN ::cProjectDir + "\" + cRelativePath
+
+static FUNCTION Project_GetRelativePath( cAbsolutePath ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+   LOCAL cProjDir := ::cProjectDir
+   LOCAL cRel
+
+
+   cProjDir := Upper( cProjDir )
+   cAbsolutePath := Upper( cAbsolutePath )
+
+
+   IF Left( cAbsolutePath, Len( cProjDir ) ) == cProjDir
+      cRel := SubStr( cAbsolutePath, Len( cProjDir ) + 2 )
+      RETURN cRel
+   ENDIF
+
+
+   RETURN cAbsolutePath
+
+
+
+
+
+static FUNCTION Project_EnsureDirs( ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+   LOCAL cDir
+
+   FOR EACH cDir IN { ::cOutputDir, ::cIntermediateDir }
+      IF !Empty( cDir ) .AND. !hb_DirExists( cDir )
+         ::MakeDir( cDir )
+      ENDIF
+   NEXT
+RETURN Self
+
+static FUNCTION Project_MakeDir( cDir ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+   LOCAL cPath := ""
+   LOCAL cPart := ""
+   LOCAL i := 1
+   LOCAL nLen := Len( cDir )
+
+
+   FOR i := 1 TO nLen
+      IF SubStr( cDir, i, 1 ) == "\"
+         cPath += cPart + "\"
+         cPart := ""
+         IF !hb_DirExists( cPath )
+            IF !MakeDir( cPath )
+               RETURN .F.
+            ENDIF
+         ENDIF
+      ELSE
+         cPart += SubStr( cDir, i, 1 )
+      ENDIF
+   NEXT
+
+
+   IF !Empty( cPart )
+      cPath += cPart + "\"
+      IF !hb_DirExists( cPath )
+         IF !MakeDir( cPath )
+            RETURN .F.
+         ENDIF
+      ENDIF
+   ENDIF
+RETURN .T.
+
+static FUNCTION Project_DetectMSVC( ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+   LOCAL cVSWhere := GetEnv( "ProgramFiles(x86)" ) + "\Microsoft Visual Studio\Installer\vswhere.exe"
+   LOCAL cOutput
+   LOCAL cQuotedVSWhere
+
+   cQuotedVSWhere := '"' + cVSWhere + '"'
+
+   IF File( cVSWhere )
+      cOutput := ::GetCmdOutput( cQuotedVSWhere + " -latest -products * -requires Microsoft.VisualStudio.Component.VC.Tools.x86.x64 -property installationPath" )
+      IF !Empty( cOutput )
+         RETURN AllTrim( cOutput ) + "\VC\Tools\MSVC"
+      ENDIF
+   ENDIF
+RETURN ""
+
+static FUNCTION Project_GetCmdOutput( cCmd ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+   LOCAL cTempFile := "tmp_msvc_detect.tmp"
+   LOCAL cOutput
+
+   hb_Run( cCmd + " > " + cTempFile + " 2>&1" )
+   cOutput := MemoRead( cTempFile )
+   FErase( cTempFile )
+RETURN cOutput
+
+
+
+
+
+static FUNCTION Project_Save( ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+RETURN ::SaveAs( ::cFileName )
+
+static FUNCTION Project_SaveAs( cFileName ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+   LOCAL oIni := TIni():New( cFileName )
+   LOCAL i
+
+   IF Empty( oIni )
+      RETURN .F.
+   ENDIF
+
+
+   oIni:Set( "Project", "Name", ::cName )
+   oIni:Set( "Project", "Type", ::cType )
+   oIni:Set( "Project", "Target", ::cTarget )
+   oIni:Set( "Project", "MainFile", ::cMainFile )
+   oIni:Set( "Project", "HarbourFlavor", ::cHarbourFlavor )
+
+
+   oIni:Set( "Paths", "HarbourRoot", ::cHarbourRoot )
+   oIni:Set( "Paths", "FiveWinRoot", ::cFiveWinRoot )
+   oIni:Set( "Paths", "MSVCRoot", ::cMSVCRoot )
+   oIni:Set( "Paths", "OutputDir", ::cOutputDir )
+   oIni:Set( "Paths", "IntermediateDir", ::cIntermediateDir )
+
+
+   oIni:Set( "Build", "Compiler", ::cCompiler )
+   oIni:Set( "Build", "Architecture", ::cArchitecture )
+   oIni:Set( "Build", "Profile", ::cProfile )
+   oIni:Set( "Build", "Incremental", Iif( ::lIncremental, "1", "0" ) )
+   oIni:Set( "Build", "Threads", Str( ::nThreads ) )
+
+
+   FOR i := 1 TO Len( ::aIncludePaths )
+      oIni:Set( "Includes", "Path" + StrZero( i, 3 ), ::aIncludePaths[ i ] )
+   NEXT
+
+
+   FOR i := 1 TO Len( ::aLibraries )
+      oIni:Set( "Libraries", "Lib" + StrZero( i, 3 ), ::aLibraries[ i ] )
+   NEXT
+
+
+   FOR i := 1 TO Len( ::aDefines )
+      oIni:Set( "Defines", "Define" + StrZero( i, 3 ), ::aDefines[ i ] )
+   NEXT
+
+
+   FOR i := 1 TO Len( ::aFiles )
+      oIni:Set( "Files", "File" + StrZero( i, 3 ), ::aFiles[ i ] )
+   NEXT
+
+   ::cFileName := cFileName
+   ::lModified := .F.
+RETURN .T.
+
+static FUNCTION Project_Load( cFileName ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+   LOCAL oIni := TIni():New( cFileName )
+   LOCAL i, cVal
+
+   IF Empty( oIni ) .OR. !File( cFileName )
+      RETURN .F.
+   ENDIF
+
+
+   ::cName           := oIni:Get( "Project", "Name", ::cName )
+   ::cType           := oIni:Get( "Project", "Type", ::cType )
+   ::cTarget         := oIni:Get( "Project", "Target", ::cTarget )
+   ::cMainFile       := oIni:Get( "Project", "MainFile", ::cMainFile )
+   ::cHarbourFlavor  := oIni:Get( "Project", "HarbourFlavor", ::cHarbourFlavor )
+
+
+   ::cHarbourRoot    := oIni:Get( "Paths", "HarbourRoot", ::cHarbourRoot )
+   ::cFiveWinRoot    := oIni:Get( "Paths", "FiveWinRoot", ::cFiveWinRoot )
+   ::cMSVCRoot       := oIni:Get( "Paths", "MSVCRoot", ::cMSVCRoot )
+   ::cOutputDir      := oIni:Get( "Paths", "OutputDir", ::cOutputDir )
+   ::cIntermediateDir:= oIni:Get( "Paths", "IntermediateDir", ::cIntermediateDir )
+
+
+   ::cCompiler       := oIni:Get( "Build", "Compiler", ::cCompiler )
+   ::cArchitecture   := oIni:Get( "Build", "Architecture", ::cArchitecture )
+   ::cProfile        := oIni:Get( "Build", "Profile", ::cProfile )
+   ::lIncremental    := Val( oIni:Get( "Build", "Incremental", Iif( ::lIncremental, "1", "0" ) ) ) == 1
+   ::nThreads        := Val( oIni:Get( "Build", "Threads", Str( ::nThreads ) ) )
+
+
+   ::aIncludePaths := {}
+   i := 1
+   while .T.
+      cVal := oIni:Get( "Includes", "Path" + StrZero( i, 3 ), "" )
+      IF Empty( cVal )
+         EXIT
+      ENDIF
+      AAdd( ::aIncludePaths, cVal )
+      i++
+   ENDDO
+
+
+   ::aLibraries := {}
+   i := 1
+   while .T.
+      cVal := oIni:Get( "Libraries", "Lib" + StrZero( i, 3 ), "" )
+      IF Empty( cVal )
+         EXIT
+      ENDIF
+      AAdd( ::aLibraries, cVal )
+      i++
+   ENDDO
+
+
+   ::aDefines := {}
+   i := 1
+   while .T.
+      cVal := oIni:Get( "Defines", "Define" + StrZero( i, 3 ), "" )
+      IF Empty( cVal )
+         EXIT
+      ENDIF
+      AAdd( ::aDefines, cVal )
+      i++
+   ENDDO
+
+
+   ::aFiles := {}
+   i := 1
+   while .T.
+      cVal := oIni:Get( "Files", "File" + StrZero( i, 3 ), "" )
+      IF Empty( cVal )
+         EXIT
+      ENDIF
+      AAdd( ::aFiles, cVal )
+      i++
+   ENDDO
+
+   ::cFileName := cFileName
+   ::lModified := .F.
+RETURN .T.
+
+static FUNCTION Project_LoadStatic( cFileName ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+   LOCAL oProject := Project():New( GetFilePath( cFileName ), GetFileName( cFileName ) )
+   IF oProject:Load( cFileName )
+      RETURN oProject
+   ENDIF
+RETURN NIL
+
+
+
+
+
+static FUNCTION Project_GetHbmk2CommandLine( ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+   LOCAL cCmd := "hbmk2 "
+   LOCAL i
+
+
+   cCmd += ::cMainFile + " "
+
+
+   cCmd += "-o" + ::cOutputDir + "\" + ::cTarget + " "
+
+
+   FOR i := 1 TO Len( ::aIncludePaths )
+      cCmd += "-i" + ::aIncludePaths[ i ] + " "
+   NEXT
+
+
+   FOR i := 1 TO Len( ::aLibraries )
+      cCmd += "-l" + ::aLibraries[ i ] + " "
+   NEXT
+
+
+   FOR i := 1 TO Len( ::aDefines )
+      cCmd += "-d" + ::aDefines[ i ] + " "
+   NEXT
+
+
+   cCmd += "-comp=" + ::cCompiler + " "
+
+
+   cCmd += "-cpu=" + ::cArchitecture + " "
+
+
+   IF ::cProfile == "Debug"
+      cCmd += "-b "
+   ENDIF
+
+
+   IF ::cType == "CONSOLE"
+      cCmd += "-console "
+   ELSE
+      cCmd += "-gui "
+   ENDIF
+
+
+   IF ::lIncremental
+      cCmd += "-inc "
+   ENDIF
+
+
+   cCmd += "-jobs=" + Str( ::nThreads ) + " "
+
+
+   cCmd += "-winuni "
+
+
+   cCmd += "-mt "
+
+RETURN AllTrim( cCmd )
+
+static FUNCTION Project_GetHbmk2Config( ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+   LOCAL cConfig := ""
+   LOCAL i
+
+   cConfig += "[Project]" + Chr(13)+Chr(10)
+   cConfig += "Name=" + ::cName + Chr(13)+Chr(10)
+   cConfig += "Type=" + ::cType + Chr(13)+Chr(10)
+   cConfig += "Target=" + ::cTarget + Chr(13)+Chr(10)
+   cConfig += "MainFile=" + ::cMainFile + Chr(13)+Chr(10)
+   cConfig += "HarbourFlavor=" + ::cHarbourFlavor + Chr(13)+Chr(10)
+   cConfig += Chr(13)+Chr(10)
+
+   cConfig += "[Paths]" + Chr(13)+Chr(10)
+   cConfig += "HarbourRoot=" + ::cHarbourRoot + Chr(13)+Chr(10)
+   cConfig += "FiveWinRoot=" + ::cFiveWinRoot + Chr(13)+Chr(10)
+   cConfig += "MSVCRoot=" + ::cMSVCRoot + Chr(13)+Chr(10)
+   cConfig += "OutputDir=" + ::cOutputDir + Chr(13)+Chr(10)
+   cConfig += "IntermediateDir=" + ::cIntermediateDir + Chr(13)+Chr(10)
+   cConfig += Chr(13)+Chr(10)
+
+   cConfig += "[Build]" + Chr(13)+Chr(10)
+   cConfig += "Compiler=" + ::cCompiler + Chr(13)+Chr(10)
+   cConfig += "Architecture=" + ::cArchitecture + Chr(13)+Chr(10)
+   cConfig += "Profile=" + ::cProfile + Chr(13)+Chr(10)
+   cConfig += "Incremental=" + Iif( ::lIncremental, "1", "0" ) + Chr(13)+Chr(10)
+   cConfig += "Threads=" + Str( ::nThreads ) + Chr(13)+Chr(10)
+   cConfig += Chr(13)+Chr(10)
+
+   cConfig += "[Includes]" + Chr(13)+Chr(10)
+   FOR i := 1 TO Len( ::aIncludePaths )
+      cConfig += "Path" + StrZero( i, 3 ) + "=" + ::aIncludePaths[ i ] + Chr(13)+Chr(10)
+   NEXT
+   cConfig += Chr(13)+Chr(10)
+
+   cConfig += "[Libraries]" + Chr(13)+Chr(10)
+   FOR i := 1 TO Len( ::aLibraries )
+      cConfig += "Lib" + StrZero( i, 3 ) + "=" + ::aLibraries[ i ] + Chr(13)+Chr(10)
+   NEXT
+   cConfig += Chr(13)+Chr(10)
+
+   cConfig += "[Defines]" + Chr(13)+Chr(10)
+   FOR i := 1 TO Len( ::aDefines )
+      cConfig += "Define" + StrZero( i, 3 ) + "=" + ::aDefines[ i ] + Chr(13)+Chr(10)
+   NEXT
+   cConfig += Chr(13)+Chr(10)
+
+   cConfig += "[Files]" + Chr(13)+Chr(10)
+   FOR i := 1 TO Len( ::aFiles )
+      cConfig += "File" + StrZero( i, 3 ) + "=" + ::aFiles[ i ] + Chr(13)+Chr(10)
+   NEXT
+
+RETURN cConfig
+
+
+
+
+
+static FUNCTION Project_Directory( cDir ) ; local Self AS CLASS Project := QSelf() AS CLASS Project
+RETURN hb_DirExists( cDir )

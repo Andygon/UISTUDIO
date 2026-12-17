@@ -1,0 +1,84 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<script type="text/javascript" src="helpman_topicinit.js"></script>
+
+   <title>Printer</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="Printer" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+</head>
+<body style="margin:0px 0px 0px 0px; background:#FFFFE1;">
+
+
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%; background:#D4D0C8;">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <p><span class="f_Heading1">Printer</span><span style="font-weight: bold;">  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span></p>
+
+    </td>
+    <td style="text-align:right">
+     <span style="font-size:9pt">
+     <a href="introduction.htm">Top</a>&nbsp;
+     <a href="pen.htm">Previous</a>&nbsp;
+     <a href="radiobuttons.htm">Next</a>
+     </span>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p><span style="font-weight: bold;">Using the Printer&nbsp; </span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">PRINT | PRINTER </span>[ <span style="font-weight: bold;">&lt;oPrint&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ TITLE | NAME | DOC <span style="font-weight: bold;">&lt;cDocument&gt;</span> ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ FROM USER ] ;</p>
+<p style="margin: 0px 0px 0px 94px;">[ PREVIEW [ MODAL]];</p>
+<p style="margin: 0px 0px 0px 94px;">[ TO <span style="font-weight: bold;">&lt;xModel&gt;</span> ]</p>
+<p>&nbsp;</p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">PAGE</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">ENDPAGE</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">ENDPRINT</span></p>
+<p style="margin: 0px 0px 0px 57px;"><span style="color: #0000ff;">ENDPRINTER</span></p>
+<p><span style="color: #0000ff;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oPrint&gt;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A reference to the Printer Object. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cDocument&gt;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;</span>The name of the document to be generated. It is the name that appears at the Spooler. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nRow&gt;, &lt;Ncol&gt; &nbsp; &nbsp; &nbsp; &nbsp;</span>The starting coordinates of the print measured in printer resolution units. This means that different printers will generate different looking reports. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;In order to avoid this (you want the same looking printout with different printers!) you need first to calculate the resolution of the printer, and then, divide those dimensions by the number of rows and columns that you want: &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;See SAMPLES\TestPrn2.prg &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cText&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The value to print. It may be of any type. FiveWin will automatically convert it into a string expression. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oFont&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A font object to use when printing the &lt;cText&gt; value. See the FONT xBase commands to properly build a font. It is an optional parameter. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="color: #0000ff;">&nbsp;</span></p>
+<div style="text-align: left; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 0px 1px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="74"><span style="font-weight: bold; color: #ff0000;">Important</span>:</td><td>If <span style="text-decoration: underline;"> </span><span style="font-weight: bold; text-decoration: underline;">you want a specific dimension</span> for that font independently from the printer used, you must specify the OF ... clause when creating the font, and after the printer object has been created:</td></tr></table></div><p style="text-indent: -74px; margin: 0px 0px 0px 75px;">&nbsp;</p>
+<p style="margin: 0px 0px 0px 75px;"><span style="font-family: 'Courier New'; color: #800000;">local oPrn, oFont</span></p>
+<p style="margin: 0px 0px 0px 75px;"><span style="font-family: 'Courier New'; font-weight: bold; color: #800000;">PRINT</span><span style="font-family: 'Courier New'; color: #800000;"> oPrn</span></p>
+<p style="margin: 0px 0px 0px 75px;"><span style="font-family: 'Courier New'; font-weight: bold; color: #800000;">DEFINE</span><span style="font-family: 'Courier New'; color: #800000;"> </span><span style="font-family: 'Courier New'; font-weight: bold; color: #800000;">FONT</span><span style="font-family: 'Courier New'; color: #800000;"> oFont </span><span style="font-family: 'Courier New'; font-weight: bold; color: #800000;">NAME</span><span style="font-family: 'Courier New'; color: #800000;"> &quot;Arial&quot; </span><span style="font-family: 'Courier New'; font-weight: bold; color: #800000;">SIZE</span><span style="font-family: 'Courier New'; color: #800000;"> 0, -8 OF oPrn</span></p>
+<p style="margin: 0px 0px 0px 75px;"><span style="font-family: 'Courier New'; font-weight: bold; color: #800000;">PAGE</span></p>
+<p style="margin: 0px 0px 0px 75px;"><span style="font-family: 'Courier New'; color: #800000;">...</span></p>
+<p style="margin: 0px 0px 0px 75px;"><span style="font-family: 'Courier New'; font-weight: bold; color: #800000;">ENDPAGE</span></p>
+<p style="margin: 0px 0px 0px 75px;"><span style="font-family: 'Courier New'; font-weight: bold; color: #800000;">ENDPRINT</span></p>
+<p style="margin: 0px 0px 0px 75px;"><span style="font-family: 'Courier New'; color: #800000;">oFont:End()</span></p>
+<p><span style="font-family: 'Courier New'; color: #800000;">&nbsp;</span></p>
+<div style="text-align: left; text-indent: 0px; padding: 0px 0px 0px 0px; margin: 0px 0px 0px 1px;"><table border="0" cellpadding="0" cellspacing="0" style="line-height: normal;"><tr style="vertical-align:baseline" valign="baseline"><td width="74"><span style="font-weight: bold; color: #ff0000;">Important:</span></td><td>You have to :End() the font object once you have finished and completed your printout work.</td></tr></table></div><p>&nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nWidth&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A specific printer units width to use when printing the &lt;cText&gt; value. It is an optional parameter. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nClrText&gt;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An optional color to use when printing the &lt;cText&gt; value. It is an optional parameter. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold; color: #000080;">CLAUSES</span></p>
+<p><span style="font-weight: bold; color: #000080;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #800000;">PAGE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Starts a new page &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">ENDPAGE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;</span>Ends the current printed page &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">ENDPRINT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;</span>Ends printing &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">FROM USER&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;</span>Lets the user interactively select the printer to use. If you don't specify this clause, FiveWin will use the default printer installed in your system. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">PREVIEW&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;</span>Invokes the FiveWin preview system, which lets the user interactively preview the printout before sending it to the printer. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">MODAL &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Stop the flow of the program until the preview window is closed &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p>&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>

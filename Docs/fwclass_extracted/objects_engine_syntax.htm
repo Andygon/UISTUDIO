@@ -1,0 +1,134 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<html>
+<head>
+   <title>Objects engine syntax</title>
+   <meta name="generator" content="Help & Manual">
+   <meta name="keywords" content="Objects engine syntax">
+</head>
+
+
+
+<body bgcolor="#FFFFE1">
+
+
+<table width="100%" border="0" cellspacing="0" cellpadding="2" bgcolor="#C0C0C0">
+  <tr>
+    <td align="left">
+      
+<span style="font-family:Courier New; font-size:12pt; color:#000000"><b>Objects engine syntax
+<br>
+</b></span>
+    </td>
+    <td align="right">
+     <font face="Arial" size="2">
+     <a href="topic184.htm">Previous</a>&nbsp;
+     <a href="tacctable.htm">Top</a>&nbsp;
+     
+     </font>
+    </td>
+  </tr>
+</table>
+<br>
+
+
+<span style="font-family:Courier New; font-size:12pt; color:#000000"><b>
+<br>
+</b><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000">#include&nbsp;"Objects.ch"
+<br>
+
+<br>
+CLASS&nbsp;&lt;TMyClass&gt;&nbsp;[&nbsp;FROM&nbsp;&lt;TParentClass&gt;&nbsp;]
+<br>
+
+<br>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="51"></td><td><span style="font-family:Courier New; font-size:10pt; color:#800000"></span></span></span></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000">//&nbsp;Scope&nbsp;clauses
+&nbsp;<br>
+</span></span></span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="51"></td><td><span style="font-family:Courier New; font-size:10pt; color:#800000">[&nbsp;EXPORT&nbsp;|&nbsp;PUBLIC&nbsp;]
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="51"></td><td><span style="font-family:Courier New; font-size:10pt; color:#800000">[&nbsp;PROTECTED&nbsp;|&nbsp;READONLY&nbsp;]
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="51"></td><td><span style="font-family:Courier New; font-size:10pt; color:#800000">[&nbsp;LOCAL&nbsp;|&nbsp;HIDDEN&nbsp;]&nbsp;
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="51"></td><td><span style="font-family:Courier New; font-size:10pt; color:#800000"></span></td></tr></table><span style="font-family:Courier New; font-size:10pt; color:#800000"></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000">
+<br>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="51"></td><td><span style="font-family:Courier New; font-size:10pt; color:#800000"></span></span></span></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000">DATA&nbsp;&lt;DataName&gt;&nbsp;&nbsp;[&nbsp;AS&nbsp;CHARACTER&nbsp;|&nbsp;NUMERIC&nbsp;|&nbsp;DATE&nbsp;|&nbsp;LOGICAL&nbsp;|;
+&nbsp;<br>
+</span></span></span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="51"></td><td><span style="font-family:Courier New; font-size:10pt; color:#800000"></span></td></tr></table><span style="font-family:Courier New; font-size:10pt; color:#800000"><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="102"></td><td><span style="font-family:Courier New; font-size:10pt; color:#800000"></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000">CODEBLOCK&nbsp;|&nbsp;NIL&nbsp;]
+&nbsp;<br>
+</span></span></span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="102"></td><td><span style="font-family:Courier New; font-size:10pt; color:#800000"></span></td></tr></table><span style="font-family:Courier New; font-size:10pt; color:#800000"><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="51"></td><td><span style="font-family:Courier New; font-size:10pt; color:#800000"></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000">...
+&nbsp;<br>
+</span></span></span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="51"></td><td><span style="font-family:Courier New; font-size:10pt; color:#800000"></span></td></tr></table><span style="font-family:Courier New; font-size:10pt; color:#800000"></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000">
+<br>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="51"></td><td><span style="font-family:Courier New; font-size:10pt; color:#800000"></span></span></span></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000">METHOD&nbsp;&lt;MethodName&gt;(&nbsp;[&nbsp;&lt;params,...&gt;&nbsp;]&nbsp;)&nbsp;;
+&nbsp;<br>
+</span></span></span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="51"></td><td><span style="font-family:Courier New; font-size:10pt; color:#800000"></span></td></tr></table><span style="font-family:Courier New; font-size:10pt; color:#800000"><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="102"></td><td><span style="font-family:Courier New; font-size:10pt; color:#800000"></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000">[&nbsp;CONSTRUCTOR&nbsp;|&nbsp;SETGET&nbsp;|&nbsp;VIRTUAL&nbsp;|&nbsp;BLOCK&nbsp;]
+&nbsp;<br>
+</span></span></span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="102"></td><td><span style="font-family:Courier New; font-size:10pt; color:#800000"></span></td></tr></table><span style="font-family:Courier New; font-size:10pt; color:#800000"></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000">
+<br>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="51"></td><td><span style="font-family:Courier New; font-size:10pt; color:#800000"></span></span></span></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000">METHOD&nbsp;&lt;MethodName&gt;(&nbsp;[&nbsp;&lt;params,...&gt;&nbsp;]&nbsp;)&nbsp;;
+&nbsp;<br>
+</span></span></span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="51"></td><td><span style="font-family:Courier New; font-size:10pt; color:#800000"></span></td></tr></table><span style="font-family:Courier New; font-size:10pt; color:#800000"><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="102"></td><td><span style="font-family:Courier New; font-size:10pt; color:#800000"></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000">INLINE&nbsp;&lt;uCode,&nbsp;...&gt;
+&nbsp;<br>
+</span></span></span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="102"></td><td><span style="font-family:Courier New; font-size:10pt; color:#800000"></span></td></tr></table><span style="font-family:Courier New; font-size:10pt; color:#800000"></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000">
+<br>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="51"></td><td><span style="font-family:Courier New; font-size:10pt; color:#800000"></span></span></span></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000">MESSAGE&nbsp;&lt;cMsgName&gt;&nbsp;METHOD&nbsp;&lt;MethodName&gt;
+&nbsp;<br>
+</span></span></span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="51"></td><td><span style="font-family:Courier New; font-size:10pt; color:#800000"></span></td></tr></table><span style="font-family:Courier New; font-size:10pt; color:#800000"></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000">
+<br>
+ENDCLASS
+<br>
+
+<br>
+</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><b>&lt;TMyClass&gt;</b> Is the name of the new Class we are going to create. It may not exceed from ten characters.
+<br>
+
+<br>
+<b>&lt;TParentClass&gt;</b> Is the name of the Class from which we want to inherit a new Class.
+<br>
+
+<br>
+<b>&lt;DataName&gt;</b> They are the name of the Data elements (instance variables) we want to have for the Objects of this new Class.
+<br>
+
+<br>
+<b>&lt;MethodName&gt;</b> Is the name of the Methods of the Objects &lt;params,...&gt;    Is an optional list of elements to be passed as parameters to the methods.
+<br>
+
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#0000FF"><b>CLAUSES
+<br>
+
+<br>
+</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000"><b>CONSTRUCTOR  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"> When we are going to initialize an Object and we want to automatically return a reference to self. It is a good practice to first specify the methods that allows you to build an object (constructors).&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>SETGET&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">They are for calculated Data. This means we will manipulate this name of a method like a Data.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>VIRTUAL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Methods that do nothing. Very useful for inheritances and when you are starting creating and testing a Class.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>BLOCK&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Extremely fast and easy to code, use this clause when you want to declare 'inline' methods just from the definition of the Class. We use a lot of them in FiveWin Classes. You have to specify as first parameter 'Self'. All methods automatically require a first parameter which it is the 'Self'. Objects.ch automatically provides 'Self' in standard METHODs, but in BLOCK Methods you must specify it. So, BLOCK require to specify 'Self' and the codeblock parameters: </span><span style="font-family:Courier New; font-size:8pt; color:#000000"><span style="font-family:Courier New; font-size:8pt; color:#800000">&nbsp;METHOD&nbsp;&lt;MethodName&gt;&nbsp;BLOCK&nbsp;{|Self,&lt;arg1&gt;,&lt;arg2&gt;,&nbsp;...,&lt;argN&gt;|...&nbsp;}&nbsp;</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"> The advantadge of BLOCK methods over standard METHODs is that they don't require to write the related code, as it is included in the same declaration. So it reduces the number of required Clipper symbols, but it has the disadvantadge that always a codeblock must be evaluated. On a standard METHOD a codeblock evaluation is not necessary, so we avoid one execution step&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#800000"><b>INLINE &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"> The same functionality than the BLOCK clause, but it is much more easy to use as it is not necessary to build the codeblock -it is automatically built- It is better xBase! We plan in next versions of FiveWin to convert all our BLOCK methods into INLINE clauses INLINE Methods get automatically converted into BLOCK methods definition. It is just an easier and faster way to code a BLOCK method. We recommend you to use INLINE methods instead of BLOCK methods.  As INLINE methods get automatically preprocessed into BLOCK methods, the 'self' is automatically provided so it is not needed to specify it.&nbsp;&nbsp;&nbsp;
+<br>
+<span style="font-family:Courier New; font-size:10pt; color:#0000FF"><b>
+<br>
+METHODS CODIFICATION
+<br>
+
+<br>
+</b></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000">METHOD&nbsp;&lt;MethodName&gt;(&nbsp;[&lt;params,...&gt;]&nbsp;)&nbsp;CLASS&nbsp;&lt;TMyClass&gt;
+<br>
+<table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="51"></td><td><span style="font-family:Courier New; font-size:10pt; color:#800000"></span></span></span></span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000">-we&nbsp;have&nbsp;a&nbsp;local&nbsp;'Self'&nbsp;ready&nbsp;to&nbsp;use&nbsp;here.
+&nbsp;<br>
+</span></span></span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="51"></td><td><span style="font-family:Courier New; font-size:10pt; color:#800000">-use&nbsp;::&lt;Data&gt;&nbsp;for&nbsp;accessing&nbsp;Self:&lt;Data&gt;.
+&nbsp;<br>
+</span></td></tr></table><table width="100%" border="0" cellpadding="0" cellspacing="0"><tr valign="top"><td width="51"></td><td><span style="font-family:Courier New; font-size:10pt; color:#800000"></span></td></tr></table><span style="font-family:Courier New; font-size:10pt; color:#800000"></span><span style="font-family:Courier New; font-size:10pt; color:#000000"><span style="font-family:Courier New; font-size:10pt; color:#800000">return
+<br>
+
+<br>
+</span></span></span><span style="font-family:Courier New; font-size:10pt; color:#000000">Include only ONE class per .PRG.
+<br>
+</span></span></span>
+
+</body>
+</html>
+

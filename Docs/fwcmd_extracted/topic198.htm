@@ -1,0 +1,115 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<script type="text/javascript" src="helpman_topicinit.js"></script>
+
+   <title>Format Get</title>
+   <meta name="generator" content="Help &amp; Manual" />
+   <meta name="keywords" content="Format Get" />
+   <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+   <meta http-equiv="Content-Style-Type" content="text/css" />
+   <link type="text/css" href="default.css" rel="stylesheet" />
+</head>
+<body style="margin:0px 0px 0px 0px; background:#FFFFE1;">
+
+
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%; background:#D4D0C8;">
+  <tr style="vertical-align:middle">
+    <td style="text-align:left">
+      <p class="p_Heading1"><span class="f_Heading1">Format Get</span></p>
+
+    </td>
+    <td style="text-align:right">
+     <span style="font-size:9pt">
+     <a href="introduction.htm">Top</a>&nbsp;
+     <a href="topic200.htm">Previous</a>&nbsp;
+     <a href="folders.htm">Next</a>
+     </span>
+    </td>
+  </tr>
+</table>
+
+
+<!-- Placeholder for topic body. -->
+<table border="0" cellspacing="0" cellpadding="5" style="width:100%"><tr style="vertical-align:top"><td style="text-align:left">
+<p>&nbsp;</p>
+<p>The format Get control is a enhanced TMulitGet control with extended features like alignment, colors, use of diferent fonts on the same control and no memory limitations.</p>
+<p>&nbsp;</p>
+<p><img src="_bm3.gif" width="32" height="32" border="0" alt="_bm3"></p>
+<p>&nbsp;</p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p><span style="font-weight: bold;">Defining a FORMAT GET object from source code:</span> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p>&nbsp;</p>
+<p style="margin: 0px 0px 0px 17px;">@ &lt;<span style="font-weight: bold;">nRow</span>&gt;, &lt;<span style="font-weight: bold;">nCol</span>&gt;<span style="color: #0000ff;"> FORMAT GET </span>[ &lt;<span style="font-weight: bold;">oFGet</span>&gt; VAR ] &lt;uVar&gt; ;</p>
+<p style="margin: 0px 0px 0px 75px;">[ OF, WINDOW, DIALOG &lt;<span style="font-weight: bold;">oWnd</span>&gt; ] ;</p>
+<p style="margin: 0px 0px 0px 75px;">[ MULTILINE, MEMO, TEXT ] ;</p>
+<p style="margin: 0px 0px 0px 75px;">[ COLOR,COLORS&gt; &lt;<span style="font-weight: bold;">nClrFore</span>&gt; [,&lt;<span style="font-weight: bold;">nClrBack</span>&gt;] ] ;</p>
+<p style="margin: 0px 0px 0px 75px;">[ SIZE &lt;<span style="font-weight: bold;">nWidth</span>&gt;, &lt;<span style="font-weight: bold;">nHeight</span>&gt; ] ;</p>
+<p style="margin: 0px 0px 0px 75px;">[ FONT &lt;<span style="font-weight: bold;">oFont</span>&gt; ] ;</p>
+<p style="margin: 0px 0px 0px 75px;">[ HSCROLL ] ;</p>
+<p style="margin: 0px 0px 0px 75px;">[ CURSOR &lt;<span style="font-weight: bold;">oCursor</span>&gt; ] ;</p>
+<p style="margin: 0px 0px 0px 75px;">[ PIXEL ] ;</p>
+<p style="margin: 0px 0px 0px 75px;">[ MESSAGE &lt;<span style="font-weight: bold;">cMsg</span>&gt; ] ;</p>
+<p style="margin: 0px 0px 0px 75px;">[ UPDATE ] ;</p>
+<p style="margin: 0px 0px 0px 75px;">[ WHEN &lt;<span style="font-weight: bold;">uWhen</span>&gt; ] ;</p>
+<p style="margin: 0px 0px 0px 75px;">[ CENTER, CENTERED ] ;</p>
+<p style="margin: 0px 0px 0px 75px;">[ RIGHT ] ;</p>
+<p style="margin: 0px 0px 0px 75px;">[ READONLY, NO MODIFY ] ;</p>
+<p style="margin: 0px 0px 0px 75px;">[ VALID &lt;<span style="font-weight: bold;">uValid</span>&gt; ] ;</p>
+<p style="margin: 0px 0px 0px 75px;">[ ON CHANGE &lt;<span style="font-weight: bold;">uChange</span>&gt; ] ;</p>
+<p style="margin: 0px 0px 0px 75px;">[ DESIGN ] ;</p>
+<p style="margin: 0px 0px 0px 75px;">[ NO BORDER, NOBORDER ] ;</p>
+<p style="margin: 0px 0px 0px 75px;">[ NO VSCROLL ] </p>
+<p style="margin: 0px 0px 0px 94px;">&nbsp;</p>
+<p><span style="font-weight: bold;">Redefining a FORMAT GET object from resources:</span></p>
+<p><span style="font-weight: bold;">&nbsp;</span></p>
+<p style="margin: 0px 0px 0px 19px;"><span style="color: #0000ff;">REDEFINE</span> <span style="color: #0000ff;">FORMAT GET</span> [ &lt;<span style="font-weight: bold;">oFGet</span>&gt; VAR ] &lt;<span style="font-weight: bold;">uVar</span>&gt; ;</p>
+<p style="margin: 0px 0px 0px 75px;">[ MULTILINE, MEMO, TEXT ] ;</p>
+<p style="margin: 0px 0px 0px 75px;">[ ID &lt;<span style="font-weight: bold;">nId</span>&gt; ] ;</p>
+<p style="margin: 0px 0px 0px 75px;">[ OF, WINDOW, DIALOG &lt;<span style="font-weight: bold;">oDlg</span>&gt; ] ;</p>
+<p style="margin: 0px 0px 0px 75px;">[ HELPID, HELP ID &lt;<span style="font-weight: bold;">nHelpId</span>&gt; ] ;</p>
+<p style="margin: 0px 0px 0px 75px;">[ COLOR,COLORS &lt;<span style="font-weight: bold;">nClrFore</span>&gt; [,&lt;<span style="font-weight: bold;">nClrBack</span>&gt;] ] ;</p>
+<p style="margin: 0px 0px 0px 75px;">[ FONT &lt;<span style="font-weight: bold;">oFont</span>&gt; ] ;</p>
+<p style="margin: 0px 0px 0px 75px;">[ CURSOR &lt;<span style="font-weight: bold;">oCursor</span>&gt; ] ;</p>
+<p style="margin: 0px 0px 0px 75px;">[ MESSAGE &lt;<span style="font-weight: bold;">cMsg</span>&gt; ] ;</p>
+<p style="margin: 0px 0px 0px 75px;">[ UPDATE ] ;</p>
+<p style="margin: 0px 0px 0px 75px;">[ WHEN &lt;<span style="font-weight: bold;">uWhen</span>&gt; ] ;</p>
+<p style="margin: 0px 0px 0px 75px;">[ READONLY, NO MODIFY ] ;</p>
+<p style="margin: 0px 0px 0px 75px;">[ VALID &lt;<span style="font-weight: bold;">uValid</span>&gt; ] ;</p>
+<p style="margin: 0px 0px 0px 75px;">[ ON CHANGE &lt;<span style="font-weight: bold;">uChange</span>&gt; ]  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p style="margin: 0px 0px 0px 95px;">&nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nRow&gt;, &lt;nCol&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The coordinates of the object. We simulate Text coordinates. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oFGet&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>A reference to the Format Get Object. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nClrFore&gt;, &lt;nClrBack&gt;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Selector foreground and background colors &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oWnd&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The container dialog of the control. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cMsg&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The associated message of this control &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nWidth&gt;,&nbsp; &lt;nHeigth&gt;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The dimensions of the control. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oFont&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The default font of the object &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;oCursor&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Cursor Object attached to the control &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uValid&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An expression to validate when the control is going to lose the focus. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uWhen&gt;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>It is an expression to evaluate indicating if the control is or not enable. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;cMsg&gt;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The associated message of this control &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nId&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The numeric resource identifier of the object. Is has to be assigned from the resource editor. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;nHelpId&gt;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>The help topic identifier of the control &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">&lt;uChange&gt; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>An action to be performed when the control changes &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #000080;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #000080;">CLAUSES</span></p>
+<p><span style="font-weight: bold; color: #000080;">&nbsp;</span></p>
+<p><span style="font-weight: bold; color: #800000;">MULTILINE, MEMO, TEXT &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>To use a multiple lines Format Get control to allow memo editing. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">UPDATE&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>This control may be updated from TDialog:Update() METHOD &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">CENTER, CENTERED &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>If the Format Get containts has to appear centered &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">RIGHT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>If the Format Get containts has to appear right justified. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">PIXEL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>To use pixel coordinates instead of Text coordinates. &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">HSCROLL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Control has an horizontal scroll bar &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">DESIGN&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Allows the user to move and resize with the mouse &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">READONLY,&nbsp; NO MODIFY &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Edit is not allowed &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">NO BORDER, NOBORDER &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Control has no borders &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-weight: bold; color: #800000;">NO VSCROLL &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</span>Control has not a vertical scroll bar &nbsp; &nbsp; &nbsp; &nbsp;</p>
+<p><span style="font-size: 12pt; font-family: 'Times New Roman';">&nbsp;</span></p>
+<p><span style="font-weight: bold;">Samples</span>: fw\samples\testfget.prg</p>
+<p>&nbsp;</p>
+
+</td></tr></table>
+
+</body>
+</html>
